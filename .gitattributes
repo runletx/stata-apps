@@ -1,1 +1,14 @@
 tests/data/*.csv -text
+# The frontend build inlines source text verbatim (HTML templates, multi-line template literals, the font licence),
+# so these files are checked out with LF on every OS (Git for Windows defaults to CRLF). Otherwise a Windows checkout
+# builds panels that differ from the committed ones and the CI consistency check fails.
+frontend/**/*.ts text eol=lf
+frontend/**/*.tsx text eol=lf
+frontend/**/*.css text eol=lf
+frontend/**/*.html text eol=lf
+frontend/**/*.mjs text eol=lf
+frontend/**/*.js text eol=lf
+frontend/**/*.json text eol=lf
+frontend/**/*.txt text eol=lf
+src/stata_apps/ui/*.html text eol=lf
+src/stata_apps/licenses/*.txt text eol=lf
