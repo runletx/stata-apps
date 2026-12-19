@@ -43,7 +43,9 @@ dev = [
 ]
 
 [build-system]
-requires = ["hatchling"]
+# hatchling 1.32+ writes Metadata-Version 2.5, which PyPI's upload tooling rejected for 0.1.0; 1.27+ is needed for
+# PEP 639 license-files. The bounds keep local and CI builds on Metadata-Version 2.4 (checked in release.yml).
+requires = ["hatchling>=1.27,<1.32"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]

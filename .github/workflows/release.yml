@@ -43,6 +43,15 @@ jobs:
           import glob, zipfile
           whl = glob.glob("dist/*.whl")[0]
           names = {i.filename: i.file_size for i in zipfile.ZipFile(whl).infolist()}
+          # core metadata version: PyPI and the publish action must accept it (2.4; the build backend is pinned)
+          import tarfile
+          sd = glob.glob("dist/*.tar.gz")[0]
+          for label, text in (
+              (whl, zipfile.ZipFile(whl).read(next(n for n in names if n.endswith(".dist-info/METADATA"))).decode()),
+              (sd, tarfile.open(sd).extractfile(next(m for m in tarfile.open(sd).getmembers() if m.name.count("/") == 1 and m.name.endswith("/PKG-INFO"))).read().decode()),
+          ):
+              mv = next(l.split(":", 1)[1].strip() for l in text.splitlines() if l.startswith("Metadata-Version:"))
+              assert mv == "2.4", f"{label}: Metadata-Version {mv}, expected 2.4"
           for f in ("stata_apps/ui/chart.html", "stata_apps/ui/event_study.html"):
               assert f in names, f"{f} missing from {whl}"
           for f in ("stata_apps/ui/chart.html", "stata_apps/ui/event_study.html"):
@@ -84,4 +93,4 @@ jobs:
           path: dist/
 
       - name: Publish to PyPI
-        uses: pypa/gh-action-pypi-publish@76f52bc884231f62b9a034ebfe128415bbaabdfc   # v1.12.4
+        uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086   # v1.14.3 (twine 7.0.0, packaging 26.2)
