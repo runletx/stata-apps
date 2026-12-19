@@ -198,8 +198,9 @@ are listed in [docs/demo/gallery](docs/demo/gallery/README.md).
   </tr>
 </table>
 
-**Tour (67 s):** [watch Event Study Lab, Chart Kit, Table Kit and Graph Viewer with live Stata](docs/demo/tour.mp4).
-<!-- On release, replace this link with the video uploaded to GitHub so it plays inline. -->
+**Tour (67 s):** Watch Event Study Lab, Chart Kit, Table Kit and Graph Viewer with live Stata.
+
+https://github.com/user-attachments/assets/575317ee-6ae3-47ad-af2e-859004a582f2
 
 ## Features
 
@@ -324,7 +325,7 @@ Click a cover to play the demo.
 | [![Event Study Lab embedded in the MCP Apps reference host](docs/demo/main-reference-host.png)](docs/demo/main-reference-host.gif) |
 | Event Study Lab embedded in the official MCP Apps reference host ([`basic-host`](https://github.com/modelcontextprotocol/ext-apps/tree/main/examples/basic-host)). The tools are called from the host's tool form; there is no AI model in it. |
 
-The mediation re-fit and the Word export are shown in the [67-second tour](docs/demo/tour.mp4).
+The mediation re-fit and the Word export are shown in the [67-second tour](https://github.com/user-attachments/assets/575317ee-6ae3-47ad-af2e-859004a582f2).
 
 | Chat card, light | Chat card, dark |
 |---|---|

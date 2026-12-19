@@ -171,8 +171,9 @@ STATA_APPS_EDITION = "mp"
   </tr>
 </table>
 
-**完整导览（67 秒）：** [看 Event Study Lab、Chart Kit、Table Kit 和 Graph Viewer 连着真实 Stata 的操作](docs/demo/tour.mp4)。
-<!-- 发布时把这个链接换成上传到 GitHub 的视频地址，这样能在页面里直接播放。 -->
+**完整导览（67 秒）：** 看 Event Study Lab、Chart Kit、Table Kit 和 Graph Viewer 连着真实 Stata 的操作。
+
+https://github.com/user-attachments/assets/575317ee-6ae3-47ad-af2e-859004a582f2
 
 ## 功能
 
@@ -272,7 +273,7 @@ Claude Desktop、**Codex（桌面应用）** 和 Antigravity 已实测可内嵌�
 | [![MCP Apps 参考宿主里内嵌的 Event Study Lab](docs/demo/main-reference-host.png)](docs/demo/main-reference-host.gif) |
 | 内嵌在 MCP Apps 官方参考宿主（[`basic-host`](https://github.com/modelcontextprotocol/ext-apps/tree/main/examples/basic-host)）里的 Event Study Lab。工具由宿主自带的表单直接调用，宿主里没有 AI 模型。 |
 
-中介效应换变量重估和 Word 导出见 [67 秒完整导览](docs/demo/tour.mp4)。
+中介效应换变量重估和 Word 导出见 [67 秒完整导览](https://github.com/user-attachments/assets/575317ee-6ae3-47ad-af2e-859004a582f2)。
 
 | 聊天卡片，浅色 | 聊天卡片，深色 |
 |---|---|
