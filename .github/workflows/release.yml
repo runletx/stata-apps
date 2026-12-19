@@ -1,0 +1,87 @@
+# Release: on a pushed v* tag, build the wheel and the sdist, check them, and publish to PyPI with Trusted Publishing
+# (OIDC; no token is stored in the repository). Publishing runs in the `pypi` environment, which the maintainer
+# protects with required reviewers on GitHub. The tagged commit first passes the same checks as ci.yml.
+# Third-party actions are pinned to commit SHAs.
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    uses: ./.github/workflows/ci.yml
+
+  build:
+    needs: ci
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683   # v4.2.2
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@e92bafb6253dcd438e0484186d7669ea7a8ca1cc   # v6.4.3
+
+      - name: Tag matches the package version
+        run: |
+          version=$(uv run --no-project python -c "import tomllib; print(tomllib.load(open('pyproject.toml','rb'))['project']['version'])")
+          tag="${GITHUB_REF_NAME#v}"
+          echo "package $version, tag $tag"
+          test "$version" = "$tag"
+
+      - name: Build wheel and sdist
+        run: uv build
+
+      - name: Check the distributions
+        run: |
+          uvx twine check --strict dist/*
+          # the panels are shipped inside the wheel; refuse a wheel without them or with an oversized panel
+          uv run --no-project python - <<'EOF'
+          import glob, zipfile
+          whl = glob.glob("dist/*.whl")[0]
+          names = {i.filename: i.file_size for i in zipfile.ZipFile(whl).infolist()}
+          for f in ("stata_apps/ui/chart.html", "stata_apps/ui/event_study.html"):
+              assert f in names, f"{f} missing from {whl}"
+          for f in ("stata_apps/ui/chart.html", "stata_apps/ui/event_study.html"):
+              assert names[f] <= int(1.5 * 1024 * 1024), f"{f} is larger than 1.5 MB"
+          # license texts in both distributions; the PyPI description has no relative links
+          import re, tarfile
+          for f in ("stata_apps/licenses/THIRD_PARTY_NOTICES.txt", "stata_apps/licenses/OFL-1.1-Inter.txt"):
+              assert f in names, f"{f} missing from {whl}"
+          sdist = glob.glob("dist/*.tar.gz")[0]
+          snames = tarfile.open(sdist).getnames()
+          for f in ("src/stata_apps/licenses/THIRD_PARTY_NOTICES.txt", "src/stata_apps/licenses/OFL-1.1-Inter.txt",
+                    "NOTICE", "LICENSE", "README.pypi.md"):
+              assert any(n.endswith("/" + f) for n in snames), f"{f} missing from {sdist}"
+          meta = zipfile.ZipFile(whl).read(next(n for n in names if n.endswith(".dist-info/METADATA"))).decode()
+          rel = re.findall(r"\]\((?!https://)[^)]+\)|src=\"(?!https://)[^\"]+\"", meta)
+          assert not rel, f"relative links in the long description: {rel}"
+          print(whl, "ok:", len(names), "files;", sdist, len(snames), "files")
+          EOF
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02   # v4.6.2
+        with:
+          name: dist
+          path: dist/
+          if-no-files-found: error
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: pypi
+      url: https://pypi.org/project/stata-apps/
+    permissions:
+      id-token: write   # Trusted Publishing (OIDC) only; nothing else is granted
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093   # v4.3.0
+        with:
+          name: dist
+          path: dist/
+
+      - name: Publish to PyPI
+        uses: pypa/gh-action-pypi-publish@76f52bc884231f62b9a034ebfe128415bbaabdfc   # v1.12.4

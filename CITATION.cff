@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use stata-apps in your research, please cite it as below."
+type: software
+title: "stata-apps: interactive Stata MCP Apps for AI agents"
+version: 0.1.0
+date-released: 2026-12-19
+authors:
+  - alias: runletx
+license: MIT
+repository-code: "https://github.com/runletx/stata-apps"
+url: "https://github.com/runletx/stata-apps"
+abstract: >-
+  stata-apps is an MCP server that connects AI agents to a local, licensed Stata: it runs commands in a persistent
+  session and opens interactive panels (event studies, charts, regression and descriptive tables, native Stata
+  graphs) whose numbers all come from Stata, with paper-ready exports and reproducible do-files.
+keywords:
+  - stata
+  - mcp
+  - mcp-apps
+  - econometrics
+  - data-visualization
+  - reproducible-research
+  - ai-agents

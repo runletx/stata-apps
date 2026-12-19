@@ -1,0 +1,196 @@
+/* stata-apps design tokens — C3 "Scientific Minimalism".
+ *
+ * One design, two brightness levels. Theme: light by default; dark when the MCP Apps host says so
+ * (data-theme="dark" on <html>) or, without a host theme, when the OS prefers dark. data-theme="light" forces light.
+ * Every text/background pair below meets WCAG AA (4.5:1 text, 3:1 control boundaries and chart marks);
+ * theme.test.ts checks it. No external font URLs (host CSPs block them): an embedded Inter subset for Latin,
+ * Greek, Cyrillic, digits and symbols (fonts.css), system Chinese faces; tabular numbers.
+ *
+ * Colour has three jobs only: ink / greys = data and text; brand indigo = the current model in charts and
+ * "you can act here / selected"; status colours = state of the software or the method. No colour judges a
+ * research result (significance, sign and the pre-trend outcome are told by words and glyphs).
+ *
+ * Brand palette (ref-2): Primary #5B57E6 · Primary Light #EDEBFF · Baseline #9CA3AF · Grid #E5E7EB ·
+ * Bg (post-treatment) #F8F7FF. The baseline grey is one step darker on screen (#858B98) so the comparison
+ * series keeps 3:1 against white.
+ */
+:root {
+  /* brand */
+  --brand: #5b57e6;
+  --brand-light: #edebff;
+  /* surfaces: canvas (behind cards / workbench page), card, wells */
+  --canvas: #f6f6f9;
+  --bg: #ffffff;
+  --bg-subtle: #f7f7fa;
+  --bg-raised: #ffffff;
+  --bg-hover: #f1f1f5;
+  --bg-active: #e8e8ee;
+  --bg-well: #f5f5f8;        /* pre-trend box, notes */
+  --card-border: #ececf1;
+  --border: #e5e7eb;
+  --border-strong: #d6d8de;
+  --control-border: #8a8e9a; /* boundary of inputs: 3:1 (WCAG 1.4.11) */
+  --pill-border: #d9dbe2;
+  /* text: primary / secondary / tertiary */
+  --text: #111118;
+  --text-2: #4b4f5c;
+  --text-3: #666b7a;
+  /* interactive */
+  --primary: #5b57e6;        /* primary button fill */
+  --primary-hover: #4a46d6;
+  --on-primary: #ffffff;
+  --accent: #4f4bd8;         /* accent text, focus, selected borders */
+  --accent-hover: #403cc4;
+  --accent-weak: #edebff;
+  --focus: #5b57e6;
+  --seg-track: #efeff3;
+  --seg-thumb: #ffffff;
+  --switch-off: #8a8e9a;
+  /* status (software / method state): text / background / border */
+  --err: #b3261e;  --err-bg: #fdf3f2;  --err-border: #f1c9c5;
+  --warn: #965800; --warn-bg: #fdf8ec; --warn-border: #ecd7a6;
+  --info: #3d3ab8; --info-bg: #f4f3fe; --info-border: #d8d6f8;
+  --ok: #1d6b3f;   --ok-bg: #eff8f2;   --ok-border: #bfe0cb;
+  /* Mock marker: unmistakable, never mistaken for a status colour */
+  --mock: #b54708; --mock-ink: #ffffff; --mock-stripe: rgba(255, 255, 255, 0.12);
+  --mock-bg: #fff6ef; --mock-text: #8a3505;   /* C3.1: tinted strip + filled badge, no stripes */
+  /* chart (interactive panel chart; paper figures are always black on white) */
+  --chart-main: #5b57e6;
+  --chart-main-band: rgba(91, 87, 230, 0.14);
+  --chart-main-green: #1d7a4d;
+  --chart-main-mono: #17171a;
+  --chart-base: #858b98;
+  --chart-axis: #666b7a;
+  --chart-grid: #e5e7eb;
+  --chart-ref: #9ca3af;
+  --chart-post: #f6f5ff;
+  --chart-post-fill: rgba(91, 87, 230, 0.05); /* = --chart-post over white, translucent so the grid shows through */
+  --chart-text: #4b4f5c;
+  --chart-region: #6b7080;
+  --chart-tooltip-bg: #ffffff;
+  --chart-s2: #3f4350;        /* Chart Kit series 3 and 4: neutral greys after indigo (series 1) and --chart-base (2) */
+  --chart-s3: #b3b7c2;
+  /* categorical colours (pie slices; any chart that needs more than four category colours): indigo first,
+   * then alternating light / dark hues so neighbours differ in lightness and hue for normal, deutan, protan and
+   * tritan vision (OKLab distance >= 0.12, kit.test.ts); no red / green pair, no meaning attached to any hue. */
+  --cat-1: #5b57e6; --cat-2: #f0b54a; --cat-3: #157f7a; --cat-4: #f2a7c3; --cat-5: #7a4a2a; --cat-6: #8fcbea;
+  --cat-7: #3f4350; --cat-8: #d9cc9e; --cat-9: #9b3d84; --cat-10: #b3b7c2; --cat-11: #8a6a1e; --cat-12: #c9b8f0;
+  /* heat cells (Table Kit correlation heatmap, Chart Kit heatmap; reference tk-4): diverging scale,
+   * negative = warm brown, 0 = neutral grey, positive = indigo-violet; three steps each side. Ink is black or
+   * white per cell (chartkit/heat.ts). Colour shows sign and size only, never significance. */
+  --heat-n3: #b4785c; --heat-n2: #d8ad97; --heat-n1: #efdcd2; --heat-0: #ececf1;
+  --heat-p1: #d9d8fa; --heat-p2: #aeabf2; --heat-p3: #6763e3;
+  /* glyphs drawn by CSS (select chevron, checkbox tick) */
+  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M5 6.5l3 3 3-3' fill='none' stroke='%23666b7a' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  --tick: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.3l2.6 2.6L12 5.3' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+
+  /* type (ref-2 "字体层级"): title 28–32 bold · metric 24–28 bold · subtitle 14–16 regular ·
+   * labels 12–13 medium. Interface body 14, small 13, caption / ticks 12. */
+  /* interface faces: Latin, digits and punctuation from the embedded Inter subset (fonts.css), so every
+   * host draws them alike; Chinese from the system Chinese faces, named before system-ui so a host's UI font or
+   * locale never picks a Japanese face for Hanzi; the system Latin faces stay as the fallback when a host blocks the
+   * embedded font. Monospace is only used for code-like strings (do-file, paths). */
+  --font-cjk: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans SC",
+    "Noto Sans CJK SC", "Source Han Sans SC", "WenQuanYi Micro Hei";
+  --font: "stata-apps Inter", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI Variable Text", "Segoe UI",
+    var(--font-cjk), system-ui, sans-serif;
+  --font-display: "stata-apps Inter", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI",
+    var(--font-cjk), system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", "Cascadia Code", Consolas, "Liberation Mono", "Noto Sans Mono",
+    monospace;
+  --fs-title: 28px;
+  --fs-title-sm: 22px;
+  --fs-subtitle: 15px;
+  --fs-metric: 26px;
+  --fs-metric-sm: 19px;
+  --fs-body: 14px;
+  --fs-label: 13px;
+  --fs-xs: 12px;
+  --fs-sm: 13px;
+  --fs-md: 14px;
+  --fs-lg: 16px;
+  --fs-num: 26px;
+  --fs-num-2: 15px;
+  --lh: 1.5;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* space (4 px grid), radius, elevation */
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px; --sp-6: 32px; --sp-7: 40px;
+  --r-sm: 6px; --r-md: 8px; --r-lg: 12px; --r-xl: 16px; --r-pill: 999px;
+  --shadow-1: 0 1px 2px rgba(16, 16, 24, 0.04);
+  --shadow-2: 0 1px 2px rgba(16, 16, 24, 0.05), 0 8px 24px rgba(16, 16, 24, 0.08);
+  --shadow-thumb: 0 0 0 0.5px rgba(16, 16, 20, 0.10), 0 1px 2px rgba(16, 16, 20, 0.12);
+  --control-h: 30px;
+  --pill-h: 34px;
+  --btn-h: 36px;
+
+  /* motion: short and quiet; off under prefers-reduced-motion */
+  --dur: 150ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+
+  color-scheme: light;
+}
+
+/* dark: host theme first, then the OS preference (only when the host did not force light) */
+:root[data-theme="dark"] {
+  --brand: #5b57e6; --brand-light: #26244a;
+  --canvas: #0c0c0f;
+  --bg: #17171c; --bg-subtle: #1b1b21; --bg-raised: #17171c; --bg-hover: #24242c; --bg-active: #2c2c35; --bg-well: #212129;
+  --card-border: #2c2c35; --border: #2a2a33; --border-strong: #3a3a45; --control-border: #727684; --pill-border: #3b3b47;
+  --text: #f2f2f5; --text-2: #b8bac5; --text-3: #9799a6;
+  --primary: #5b57e6; --primary-hover: #6c68f0; --on-primary: #ffffff;
+  --accent: #aba8ff; --accent-hover: #c2c0ff; --accent-weak: #26244a; --focus: #8f8cff;
+  --seg-track: #0f0f13; --seg-thumb: #2e2e37; --switch-off: #727684;
+  --err: #ff9b8f;  --err-bg: #2a1513;  --err-border: #5b2a25;
+  --warn: #f2c063; --warn-bg: #241c0e; --warn-border: #574217;
+  --info: #b4b2ff; --info-bg: #1b1a33; --info-border: #36346a;
+  --ok: #7fd6a2;   --ok-bg: #102419;   --ok-border: #24523a;
+  --mock: #c2560f; --mock-ink: #ffffff; --mock-stripe: rgba(255, 255, 255, 0.1);
+  --mock-bg: #2a1a10; --mock-text: #f6b183;
+  --chart-main: #8e8bff; --chart-main-band: rgba(142, 139, 255, 0.16); --chart-main-green: #6fcf97; --chart-main-mono: #f2f2f5;
+  --chart-base: #7d8190; --chart-axis: #8f919e; --chart-grid: #2a2a33; --chart-ref: #6a6d7a; --chart-post: #1f1e2c; --chart-post-fill: rgba(142, 139, 255, 0.07);
+  --chart-text: #b8bac5; --chart-region: #9799a6; --chart-tooltip-bg: #1f1f26; --chart-s2: #d0d2da; --chart-s3: #5c606c;
+  --heat-n3: #c08a6f; --heat-n2: #7d5442; --heat-n1: #3b2d27; --heat-0: #26262e; --heat-p1: #2f2d5a; --heat-p2: #4a46a8; --heat-p3: #7f7bf2;
+  --cat-1: #8e8bff; --cat-2: #f0c060; --cat-3: #2a9d96; --cat-4: #f5b8cf; --cat-5: #b07a4f; --cat-6: #a6dcf5; --cat-7: #6c7080; --cat-8: #e6dcb4; --cat-9: #c25aa6; --cat-10: #d0d2da; --cat-11: #a8862a; --cat-12: #d4c8ff;
+  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M5 6.5l3 3 3-3' fill='none' stroke='%239799a6' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  --tick: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.3l2.6 2.6L12 5.3' fill='none' stroke='%2317171c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-2: 0 1px 2px rgba(0, 0, 0, 0.4), 0 10px 28px rgba(0, 0, 0, 0.45);
+  --shadow-thumb: 0 0 0 0.5px rgba(255, 255, 255, 0.08), 0 1px 2px rgba(0, 0, 0, 0.5);
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --brand: #5b57e6; --brand-light: #26244a;
+    --canvas: #0c0c0f;
+    --bg: #17171c; --bg-subtle: #1b1b21; --bg-raised: #17171c; --bg-hover: #24242c; --bg-active: #2c2c35; --bg-well: #212129;
+    --card-border: #2c2c35; --border: #2a2a33; --border-strong: #3a3a45; --control-border: #727684; --pill-border: #3b3b47;
+    --text: #f2f2f5; --text-2: #b8bac5; --text-3: #9799a6;
+    --primary: #5b57e6; --primary-hover: #6c68f0; --on-primary: #ffffff;
+    --accent: #aba8ff; --accent-hover: #c2c0ff; --accent-weak: #26244a; --focus: #8f8cff;
+    --seg-track: #0f0f13; --seg-thumb: #2e2e37; --switch-off: #727684;
+    --err: #ff9b8f;  --err-bg: #2a1513;  --err-border: #5b2a25;
+    --warn: #f2c063; --warn-bg: #241c0e; --warn-border: #574217;
+    --info: #b4b2ff; --info-bg: #1b1a33; --info-border: #36346a;
+    --ok: #7fd6a2;   --ok-bg: #102419;   --ok-border: #24523a;
+    --mock: #c2560f; --mock-ink: #ffffff; --mock-stripe: rgba(255, 255, 255, 0.1);
+    --mock-bg: #2a1a10; --mock-text: #f6b183;
+  --mock-bg: #2a1a10; --mock-text: #f6b183;
+    --chart-main: #8e8bff; --chart-main-band: rgba(142, 139, 255, 0.16); --chart-main-green: #6fcf97; --chart-main-mono: #f2f2f5;
+    --chart-base: #7d8190; --chart-axis: #8f919e; --chart-grid: #2a2a33; --chart-ref: #6a6d7a; --chart-post: #1f1e2c; --chart-post-fill: rgba(142, 139, 255, 0.07);
+    --chart-text: #b8bac5; --chart-region: #9799a6; --chart-tooltip-bg: #1f1f26; --chart-s2: #d0d2da; --chart-s3: #5c606c;
+  --heat-n3: #c08a6f; --heat-n2: #7d5442; --heat-n1: #3b2d27; --heat-0: #26262e; --heat-p1: #2f2d5a; --heat-p2: #4a46a8; --heat-p3: #7f7bf2;
+  --cat-1: #8e8bff; --cat-2: #f0c060; --cat-3: #2a9d96; --cat-4: #f5b8cf; --cat-5: #b07a4f; --cat-6: #a6dcf5; --cat-7: #6c7080; --cat-8: #e6dcb4; --cat-9: #c25aa6; --cat-10: #d0d2da; --cat-11: #a8862a; --cat-12: #d4c8ff;
+    --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M5 6.5l3 3 3-3' fill='none' stroke='%239799a6' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    --tick: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.3l2.6 2.6L12 5.3' fill='none' stroke='%2317171c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow-2: 0 1px 2px rgba(0, 0, 0, 0.4), 0 10px 28px rgba(0, 0, 0, 0.45);
+    --shadow-thumb: 0 0 0 0.5px rgba(255, 255, 255, 0.08), 0 1px 2px rgba(0, 0, 0, 0.5);
+    color-scheme: dark;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur: 0ms; }
+}

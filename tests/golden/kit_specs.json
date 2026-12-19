@@ -1,0 +1,6254 @@
+[
+{
+"spec_version": 1,
+"kind": "table.grid",
+"id": "golden-0",
+"recipe": "summary",
+"title": {
+"en": "Summary statistics",
+"zh": "描述性统计"
+},
+"subtitle": null,
+"notes": [
+{
+"en": "Each variable uses its own non-missing observations (N column).",
+"zh": "每个变量使用各自的非缺失观测（见 N 列）。"
+}
+],
+"warnings": [],
+"provenance": {
+"session_id": "golden",
+"epoch": 1,
+"stata_version": "18",
+"data": {
+"file": null,
+"datasignature": "1920:20(78027):3803361300:2798570935",
+"changed": true,
+"frame": "default",
+"N": 1920
+},
+"commands": [
+"tabstat resilience slack size lev roa kz, statistics(n mean sd min max) columns(statistics) save"
+],
+"source": "tabstat",
+"sample": {
+"rule": "per-variable",
+"if": null,
+"n": null,
+"n_range": [
+1810.0,
+1920.0
+]
+}
+},
+"columns": [
+{
+"key": "n",
+"stat": "n",
+"label": {
+"en": "N",
+"zh": "N"
+},
+"fmt": "int",
+"group": null
+},
+{
+"key": "mean",
+"stat": "mean",
+"label": {
+"en": "Mean",
+"zh": "均值"
+},
+"fmt": "dec",
+"group": null
+},
+{
+"key": "sd",
+"stat": "sd",
+"label": {
+"en": "SD",
+"zh": "标准差"
+},
+"fmt": "dec",
+"group": null
+},
+{
+"key": "min",
+"stat": "min",
+"label": {
+"en": "Min",
+"zh": "最小值"
+},
+"fmt": "dec",
+"group": null
+},
+{
+"key": "max",
+"stat": "max",
+"label": {
+"en": "Max",
+"zh": "最大值"
+},
+"fmt": "dec",
+"group": null
+}
+],
+"col_groups": null,
+"row_groups": null,
+"rows": [
+{
+"key": "resilience",
+"var": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+},
+"cells": {
+"n": 1920.0,
+"mean": 0.14887753802083334,
+"sd": 0.0891364598986275,
+"min": -0.146697,
+"max": 0.451946
+}
+},
+{
+"key": "slack",
+"var": "slack",
+"label": {
+"en": "Slack",
+"zh": "Slack"
+},
+"cells": {
+"n": 1920.0,
+"mean": 0.3513913895833333,
+"sd": 0.19105638420105878,
+"min": -0.2,
+"max": 1.045988
+}
+},
+{
+"key": "size",
+"var": "size",
+"label": {
+"en": "Size",
+"zh": "Size"
+},
+"cells": {
+"n": 1920.0,
+"mean": 22.621111374999998,
+"sd": 1.2702941980565672,
+"min": 19.201017,
+"max": 26.359313
+}
+},
+{
+"key": "lev",
+"var": "lev",
+"label": {
+"en": "Leverage",
+"zh": "Leverage"
+},
+"cells": {
+"n": 1854.0,
+"mean": 0.46069947141316075,
+"sd": 0.20252378012031924,
+"min": 0.02,
+"max": 0.98
+}
+},
+{
+"key": "roa",
+"var": "roa",
+"label": {
+"en": "ROA",
+"zh": "ROA"
+},
+"cells": {
+"n": 1905.0,
+"mean": 0.04980049343832021,
+"sd": 0.0353834131215509,
+"min": -0.089666,
+"max": 0.159123
+}
+},
+{
+"key": "kz",
+"var": "kz",
+"label": {
+"en": "KZ",
+"zh": "KZ"
+},
+"cells": {
+"n": 1810.0,
+"mean": 1.347214267403315,
+"sd": 0.9089787856766492,
+"min": -1.5448,
+"max": 4.360894
+}
+}
+],
+"args": {
+"vars": [
+"resilience",
+"slack",
+"size",
+"lev",
+"roa",
+"kz"
+],
+"stats": [
+"n",
+"mean",
+"sd",
+"min",
+"max"
+],
+"by": null,
+"sample": "per-variable",
+"if_": null
+},
+"by": null
+},
+{
+"spec_version": 1,
+"kind": "table.grid",
+"id": "golden-1",
+"recipe": "summary",
+"title": {
+"en": "Summary statistics",
+"zh": "描述性统计"
+},
+"subtitle": null,
+"notes": [
+{
+"en": "Each variable uses its own non-missing observations (N column).",
+"zh": "每个变量使用各自的非缺失观测（见 N 列）。"
+},
+{
+"en": "Groups by SOE; observations with a missing soe are not in any group but are in Total.",
+"zh": "按 SOE 分组；soe 缺失的观测不属于任何组，但计入合计。"
+}
+],
+"warnings": [],
+"provenance": {
+"session_id": "golden",
+"epoch": 1,
+"stata_version": "18",
+"data": {
+"file": null,
+"datasignature": "1920:20(78027):3803361300:2798570935",
+"changed": true,
+"frame": "default",
+"N": 1920
+},
+"commands": [
+"tabstat resilience slack size lev roa kz, statistics(n mean sd min max) columns(statistics) by(soe) save"
+],
+"source": "tabstat",
+"sample": {
+"rule": "per-variable",
+"if": null,
+"n": null,
+"n_range": [
+1810.0,
+1920.0
+]
+}
+},
+"columns": [
+{
+"key": "g1:n",
+"stat": "n",
+"label": {
+"en": "N",
+"zh": "N"
+},
+"fmt": "int",
+"group": "g1"
+},
+{
+"key": "g1:mean",
+"stat": "mean",
+"label": {
+"en": "Mean",
+"zh": "均值"
+},
+"fmt": "dec",
+"group": "g1"
+},
+{
+"key": "g1:sd",
+"stat": "sd",
+"label": {
+"en": "SD",
+"zh": "标准差"
+},
+"fmt": "dec",
+"group": "g1"
+},
+{
+"key": "g1:min",
+"stat": "min",
+"label": {
+"en": "Min",
+"zh": "最小值"
+},
+"fmt": "dec",
+"group": "g1"
+},
+{
+"key": "g1:max",
+"stat": "max",
+"label": {
+"en": "Max",
+"zh": "最大值"
+},
+"fmt": "dec",
+"group": "g1"
+},
+{
+"key": "g2:n",
+"stat": "n",
+"label": {
+"en": "N",
+"zh": "N"
+},
+"fmt": "int",
+"group": "g2"
+},
+{
+"key": "g2:mean",
+"stat": "mean",
+"label": {
+"en": "Mean",
+"zh": "均值"
+},
+"fmt": "dec",
+"group": "g2"
+},
+{
+"key": "g2:sd",
+"stat": "sd",
+"label": {
+"en": "SD",
+"zh": "标准差"
+},
+"fmt": "dec",
+"group": "g2"
+},
+{
+"key": "g2:min",
+"stat": "min",
+"label": {
+"en": "Min",
+"zh": "最小值"
+},
+"fmt": "dec",
+"group": "g2"
+},
+{
+"key": "g2:max",
+"stat": "max",
+"label": {
+"en": "Max",
+"zh": "最大值"
+},
+"fmt": "dec",
+"group": "g2"
+},
+{
+"key": "total:n",
+"stat": "n",
+"label": {
+"en": "N",
+"zh": "N"
+},
+"fmt": "int",
+"group": "total"
+},
+{
+"key": "total:mean",
+"stat": "mean",
+"label": {
+"en": "Mean",
+"zh": "均值"
+},
+"fmt": "dec",
+"group": "total"
+},
+{
+"key": "total:sd",
+"stat": "sd",
+"label": {
+"en": "SD",
+"zh": "标准差"
+},
+"fmt": "dec",
+"group": "total"
+},
+{
+"key": "total:min",
+"stat": "min",
+"label": {
+"en": "Min",
+"zh": "最小值"
+},
+"fmt": "dec",
+"group": "total"
+},
+{
+"key": "total:max",
+"stat": "max",
+"label": {
+"en": "Max",
+"zh": "最大值"
+},
+"fmt": "dec",
+"group": "total"
+}
+],
+"col_groups": [
+{
+"key": "g1",
+"label": {
+"en": "Non-SOE",
+"zh": "Non-SOE"
+}
+},
+{
+"key": "g2",
+"label": {
+"en": "SOE",
+"zh": "SOE"
+}
+},
+{
+"key": "total",
+"label": {
+"en": "Total",
+"zh": "合计"
+}
+}
+],
+"row_groups": null,
+"rows": [
+{
+"key": "resilience",
+"var": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+},
+"cells": {
+"g1:n": 1256.0,
+"g1:mean": 0.14841451512738854,
+"g1:sd": 0.08957238666761114,
+"g1:min": -0.146697,
+"g1:max": 0.442359,
+"g2:n": 664.0,
+"g2:mean": 0.1497533765060241,
+"g2:sd": 0.08836658123740296,
+"g2:min": -0.116519,
+"g2:max": 0.451946,
+"total:n": 1920.0,
+"total:mean": 0.14887753802083334,
+"total:sd": 0.0891364598986275,
+"total:min": -0.146697,
+"total:max": 0.451946
+}
+},
+{
+"key": "slack",
+"var": "slack",
+"label": {
+"en": "Slack",
+"zh": "Slack"
+},
+"cells": {
+"g1:n": 1256.0,
+"g1:mean": 0.3475892547770701,
+"g1:sd": 0.1879432127860896,
+"g1:min": -0.2,
+"g1:max": 1.045988,
+"g2:n": 664.0,
+"g2:mean": 0.3585833795180723,
+"g2:sd": 0.1967532408697776,
+"g2:min": -0.15911,
+"g2:max": 0.948302,
+"total:n": 1920.0,
+"total:mean": 0.3513913895833333,
+"total:sd": 0.19105638420105878,
+"total:min": -0.2,
+"total:max": 1.045988
+}
+},
+{
+"key": "size",
+"var": "size",
+"label": {
+"en": "Size",
+"zh": "Size"
+},
+"cells": {
+"g1:n": 1256.0,
+"g1:mean": 22.667041651273887,
+"g1:sd": 1.238447559639472,
+"g1:min": 19.516125,
+"g1:max": 26.313777,
+"g2:n": 664.0,
+"g2:mean": 22.53423121385542,
+"g2:sd": 1.3250506859758158,
+"g2:min": 19.201017,
+"g2:max": 26.359313,
+"total:n": 1920.0,
+"total:mean": 22.621111374999998,
+"total:sd": 1.2702941980565672,
+"total:min": 19.201017,
+"total:max": 26.359313
+}
+},
+{
+"key": "lev",
+"var": "lev",
+"label": {
+"en": "Leverage",
+"zh": "Leverage"
+},
+"cells": {
+"g1:n": 1214.0,
+"g1:mean": 0.46411124546952226,
+"g1:sd": 0.20611708147658322,
+"g1:min": 0.02,
+"g1:max": 0.98,
+"g2:n": 640.0,
+"g2:mean": 0.45422776249999997,
+"g2:sd": 0.19552143401853256,
+"g2:min": 0.02,
+"g2:max": 0.98,
+"total:n": 1854.0,
+"total:mean": 0.46069947141316075,
+"total:sd": 0.20252378012031924,
+"total:min": 0.02,
+"total:max": 0.98
+}
+},
+{
+"key": "roa",
+"var": "roa",
+"label": {
+"en": "ROA",
+"zh": "ROA"
+},
+"cells": {
+"g1:n": 1248.0,
+"g1:mean": 0.04878792387820513,
+"g1:sd": 0.036182220637795186,
+"g1:min": -0.089666,
+"g1:max": 0.159123,
+"g2:n": 657.0,
+"g2:mean": 0.05172391324200913,
+"g2:sd": 0.03375749972964578,
+"g2:min": -0.050153,
+"g2:max": 0.139822,
+"total:n": 1905.0,
+"total:mean": 0.04980049343832021,
+"total:sd": 0.0353834131215509,
+"total:min": -0.089666,
+"total:max": 0.159123
+}
+},
+{
+"key": "kz",
+"var": "kz",
+"label": {
+"en": "KZ",
+"zh": "KZ"
+},
+"cells": {
+"g1:n": 1186.0,
+"g1:mean": 1.3787034173693087,
+"g1:sd": 0.9245129442669847,
+"g1:min": -1.5448,
+"g1:max": 4.360894,
+"g2:n": 624.0,
+"g2:mean": 1.2873646971153845,
+"g2:sd": 0.8763096183231927,
+"g2:min": -1.205518,
+"g2:max": 4.247649,
+"total:n": 1810.0,
+"total:mean": 1.347214267403315,
+"total:sd": 0.9089787856766492,
+"total:min": -1.5448,
+"total:max": 4.360894
+}
+}
+],
+"args": {
+"vars": [
+"resilience",
+"slack",
+"size",
+"lev",
+"roa",
+"kz"
+],
+"stats": [
+"n",
+"mean",
+"sd",
+"min",
+"max"
+],
+"by": "soe",
+"sample": "per-variable",
+"if_": null
+},
+"by": {
+"name": "soe",
+"label": "SOE"
+}
+},
+{
+"spec_version": 1,
+"kind": "table.grid",
+"id": "golden-2",
+"recipe": "summary",
+"title": {
+"en": "Summary statistics",
+"zh": "描述性统计"
+},
+"subtitle": null,
+"notes": [
+{
+"en": "Each variable uses its own non-missing observations (N column).",
+"zh": "每个变量使用各自的非缺失观测（见 N 列）。"
+},
+{
+"en": "Groups by Treat; observations with a missing treat are not in any group but are in Total.",
+"zh": "按 Treat 分组；treat 缺失的观测不属于任何组，但计入合计。"
+}
+],
+"warnings": [],
+"provenance": {
+"session_id": "golden",
+"epoch": 1,
+"stata_version": "18",
+"data": {
+"file": null,
+"datasignature": "1920:20(78027):3803361300:2798570935",
+"changed": true,
+"frame": "default",
+"N": 1920
+},
+"commands": [
+"tabstat resilience slack size lev roa kz, statistics(n mean sd min max) columns(statistics) by(treat) save"
+],
+"source": "tabstat",
+"sample": {
+"rule": "per-variable",
+"if": null,
+"n": null,
+"n_range": [
+1810.0,
+1920.0
+]
+}
+},
+"columns": [
+{
+"key": "g1:n",
+"stat": "n",
+"label": {
+"en": "N",
+"zh": "N"
+},
+"fmt": "int",
+"group": "g1"
+},
+{
+"key": "g1:mean",
+"stat": "mean",
+"label": {
+"en": "Mean",
+"zh": "均值"
+},
+"fmt": "dec",
+"group": "g1"
+},
+{
+"key": "g1:sd",
+"stat": "sd",
+"label": {
+"en": "SD",
+"zh": "标准差"
+},
+"fmt": "dec",
+"group": "g1"
+},
+{
+"key": "g1:min",
+"stat": "min",
+"label": {
+"en": "Min",
+"zh": "最小值"
+},
+"fmt": "dec",
+"group": "g1"
+},
+{
+"key": "g1:max",
+"stat": "max",
+"label": {
+"en": "Max",
+"zh": "最大值"
+},
+"fmt": "dec",
+"group": "g1"
+},
+{
+"key": "g2:n",
+"stat": "n",
+"label": {
+"en": "N",
+"zh": "N"
+},
+"fmt": "int",
+"group": "g2"
+},
+{
+"key": "g2:mean",
+"stat": "mean",
+"label": {
+"en": "Mean",
+"zh": "均值"
+},
+"fmt": "dec",
+"group": "g2"
+},
+{
+"key": "g2:sd",
+"stat": "sd",
+"label": {
+"en": "SD",
+"zh": "标准差"
+},
+"fmt": "dec",
+"group": "g2"
+},
+{
+"key": "g2:min",
+"stat": "min",
+"label": {
+"en": "Min",
+"zh": "最小值"
+},
+"fmt": "dec",
+"group": "g2"
+},
+{
+"key": "g2:max",
+"stat": "max",
+"label": {
+"en": "Max",
+"zh": "最大值"
+},
+"fmt": "dec",
+"group": "g2"
+},
+{
+"key": "total:n",
+"stat": "n",
+"label": {
+"en": "N",
+"zh": "N"
+},
+"fmt": "int",
+"group": "total"
+},
+{
+"key": "total:mean",
+"stat": "mean",
+"label": {
+"en": "Mean",
+"zh": "均值"
+},
+"fmt": "dec",
+"group": "total"
+},
+{
+"key": "total:sd",
+"stat": "sd",
+"label": {
+"en": "SD",
+"zh": "标准差"
+},
+"fmt": "dec",
+"group": "total"
+},
+{
+"key": "total:min",
+"stat": "min",
+"label": {
+"en": "Min",
+"zh": "最小值"
+},
+"fmt": "dec",
+"group": "total"
+},
+{
+"key": "total:max",
+"stat": "max",
+"label": {
+"en": "Max",
+"zh": "最大值"
+},
+"fmt": "dec",
+"group": "total"
+}
+],
+"col_groups": [
+{
+"key": "g1",
+"label": {
+"en": "Control",
+"zh": "Control"
+}
+},
+{
+"key": "g2",
+"label": {
+"en": "Treated",
+"zh": "Treated"
+}
+},
+{
+"key": "total",
+"label": {
+"en": "Total",
+"zh": "合计"
+}
+}
+],
+"row_groups": null,
+"rows": [
+{
+"key": "resilience",
+"var": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+},
+"cells": {
+"g1:n": 1016.0,
+"g1:mean": 0.1440615029527559,
+"g1:sd": 0.08787783764091685,
+"g1:min": -0.098444,
+"g1:max": 0.451946,
+"g2:n": 904.0,
+"g2:mean": 0.15429025,
+"g2:sd": 0.0902724111570895,
+"g2:min": -0.146697,
+"g2:max": 0.442359,
+"total:n": 1920.0,
+"total:mean": 0.14887753802083334,
+"total:sd": 0.0891364598986275,
+"total:min": -0.146697,
+"total:max": 0.451946
+}
+},
+{
+"key": "slack",
+"var": "slack",
+"label": {
+"en": "Slack",
+"zh": "Slack"
+},
+"cells": {
+"g1:n": 1016.0,
+"g1:mean": 0.3529923602362205,
+"g1:sd": 0.19112432160600548,
+"g1:min": -0.2,
+"g1:max": 1.045988,
+"g2:n": 904.0,
+"g2:mean": 0.34959206858407077,
+"g2:sd": 0.19106976693105956,
+"g2:min": -0.145924,
+"g2:max": 0.948302,
+"total:n": 1920.0,
+"total:mean": 0.3513913895833333,
+"total:sd": 0.19105638420105878,
+"total:min": -0.2,
+"total:max": 1.045988
+}
+},
+{
+"key": "size",
+"var": "size",
+"label": {
+"en": "Size",
+"zh": "Size"
+},
+"cells": {
+"g1:n": 1016.0,
+"g1:mean": 22.64973716929134,
+"g1:sd": 1.1884604632158573,
+"g1:min": 19.675493,
+"g1:max": 26.313777,
+"g2:n": 904.0,
+"g2:mean": 22.588939022123892,
+"g2:sd": 1.3563338049671987,
+"g2:min": 19.201017,
+"g2:max": 26.359313,
+"total:n": 1920.0,
+"total:mean": 22.621111374999998,
+"total:sd": 1.2702941980565672,
+"total:min": 19.201017,
+"total:max": 26.359313
+}
+},
+{
+"key": "lev",
+"var": "lev",
+"label": {
+"en": "Leverage",
+"zh": "Leverage"
+},
+"cells": {
+"g1:n": 987.0,
+"g1:mean": 0.4573089493414387,
+"g1:sd": 0.20288009106044683,
+"g1:min": 0.02,
+"g1:max": 0.98,
+"g2:n": 867.0,
+"g2:mean": 0.4645592698961938,
+"g2:sd": 0.20216518220239948,
+"g2:min": 0.02,
+"g2:max": 0.98,
+"total:n": 1854.0,
+"total:mean": 0.46069947141316075,
+"total:sd": 0.20252378012031924,
+"total:min": 0.02,
+"total:max": 0.98
+}
+},
+{
+"key": "roa",
+"var": "roa",
+"label": {
+"en": "ROA",
+"zh": "ROA"
+},
+"cells": {
+"g1:n": 1006.0,
+"g1:mean": 0.050091996023856854,
+"g1:sd": 0.035555800581326936,
+"g1:min": -0.089666,
+"g1:max": 0.14673,
+"g2:n": 899.0,
+"g2:mean": 0.04947429588431591,
+"g2:sd": 0.03520642322563028,
+"g2:min": -0.050153,
+"g2:max": 0.159123,
+"total:n": 1905.0,
+"total:mean": 0.04980049343832021,
+"total:sd": 0.0353834131215509,
+"total:min": -0.089666,
+"total:max": 0.159123
+}
+},
+{
+"key": "kz",
+"var": "kz",
+"label": {
+"en": "KZ",
+"zh": "KZ"
+},
+"cells": {
+"g1:n": 963.0,
+"g1:mean": 1.3536051889927312,
+"g1:sd": 0.9165515555579081,
+"g1:min": -1.5448,
+"g1:max": 4.360894,
+"g2:n": 847.0,
+"g2:mean": 1.3399480838252655,
+"g2:sd": 0.9007773708262998,
+"g2:min": -1.112907,
+"g2:max": 4.015655,
+"total:n": 1810.0,
+"total:mean": 1.347214267403315,
+"total:sd": 0.9089787856766492,
+"total:min": -1.5448,
+"total:max": 4.360894
+}
+}
+],
+"args": {
+"vars": [
+"resilience",
+"slack",
+"size",
+"lev",
+"roa",
+"kz"
+],
+"stats": [
+"n",
+"mean",
+"sd",
+"min",
+"max"
+],
+"by": "treat",
+"sample": "per-variable",
+"if_": null
+},
+"by": {
+"name": "treat",
+"label": "Treat"
+}
+},
+{
+"spec_version": 1,
+"kind": "table.grid",
+"id": "golden-3",
+"recipe": "summary",
+"title": {
+"en": "Summary statistics",
+"zh": "描述性统计"
+},
+"subtitle": null,
+"notes": [
+{
+"en": "Statistics use the 1,735 observations with no missing value in any of these variables (casewise).",
+"zh": "统计量只用所有变量都不缺失的 1,735 个观测（统一样本，casewise）。"
+}
+],
+"warnings": [],
+"provenance": {
+"session_id": "golden",
+"epoch": 1,
+"stata_version": "18",
+"data": {
+"file": null,
+"datasignature": "1920:20(78027):3803361300:2798570935",
+"changed": true,
+"frame": "default",
+"N": 1920
+},
+"commands": [
+"tabstat resilience slack size lev roa kz, statistics(n mean sd min max) columns(statistics) casewise save"
+],
+"source": "tabstat",
+"sample": {
+"rule": "listwise",
+"if": null,
+"n": 1735.0,
+"n_range": [
+1735.0,
+1735.0
+]
+}
+},
+"columns": [
+{
+"key": "n",
+"stat": "n",
+"label": {
+"en": "N",
+"zh": "N"
+},
+"fmt": "int",
+"group": null
+},
+{
+"key": "mean",
+"stat": "mean",
+"label": {
+"en": "Mean",
+"zh": "均值"
+},
+"fmt": "dec",
+"group": null
+},
+{
+"key": "sd",
+"stat": "sd",
+"label": {
+"en": "SD",
+"zh": "标准差"
+},
+"fmt": "dec",
+"group": null
+},
+{
+"key": "min",
+"stat": "min",
+"label": {
+"en": "Min",
+"zh": "最小值"
+},
+"fmt": "dec",
+"group": null
+},
+{
+"key": "max",
+"stat": "max",
+"label": {
+"en": "Max",
+"zh": "最大值"
+},
+"fmt": "dec",
+"group": null
+}
+],
+"col_groups": null,
+"row_groups": null,
+"rows": [
+{
+"key": "resilience",
+"var": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+},
+"cells": {
+"n": 1735.0,
+"mean": 0.14848040518731986,
+"sd": 0.0895271277033637,
+"min": -0.146697,
+"max": 0.442359
+}
+},
+{
+"key": "slack",
+"var": "slack",
+"label": {
+"en": "Slack",
+"zh": "Slack"
+},
+"cells": {
+"n": 1735.0,
+"mean": 0.3510403884726225,
+"sd": 0.1918785870543164,
+"min": -0.2,
+"max": 1.045988
+}
+},
+{
+"key": "size",
+"var": "size",
+"label": {
+"en": "Size",
+"zh": "Size"
+},
+"cells": {
+"n": 1735.0,
+"mean": 22.616421935446688,
+"sd": 1.280911597542802,
+"min": 19.201017,
+"max": 26.359313
+}
+},
+{
+"key": "lev",
+"var": "lev",
+"label": {
+"en": "Leverage",
+"zh": "Leverage"
+},
+"cells": {
+"n": 1735.0,
+"mean": 0.460360660518732,
+"sd": 0.20299751334316699,
+"min": 0.02,
+"max": 0.98
+}
+},
+{
+"key": "roa",
+"var": "roa",
+"label": {
+"en": "ROA",
+"zh": "ROA"
+},
+"cells": {
+"n": 1735.0,
+"mean": 0.05018369682997118,
+"sd": 0.03559777448573296,
+"min": -0.089666,
+"max": 0.159123
+}
+},
+{
+"key": "kz",
+"var": "kz",
+"label": {
+"en": "KZ",
+"zh": "KZ"
+},
+"cells": {
+"n": 1735.0,
+"mean": 1.3473473550432276,
+"sd": 0.9135075613420497,
+"min": -1.5448,
+"max": 4.360894
+}
+}
+],
+"args": {
+"vars": [
+"resilience",
+"slack",
+"size",
+"lev",
+"roa",
+"kz"
+],
+"stats": [
+"n",
+"mean",
+"sd",
+"min",
+"max"
+],
+"by": null,
+"sample": "listwise",
+"if_": null
+},
+"by": null
+},
+{
+"spec_version": 1,
+"kind": "table.grid",
+"id": "golden-4",
+"recipe": "summary",
+"title": {
+"en": "Summary statistics",
+"zh": "描述性统计"
+},
+"subtitle": null,
+"notes": [
+{
+"en": "Each variable uses its own non-missing observations (N column).",
+"zh": "每个变量使用各自的非缺失观测（见 N 列）。"
+}
+],
+"warnings": [],
+"provenance": {
+"session_id": "golden",
+"epoch": 1,
+"stata_version": "18",
+"data": {
+"file": null,
+"datasignature": "1920:20(78027):3803361300:2798570935",
+"changed": true,
+"frame": "default",
+"N": 1920
+},
+"commands": [
+"tabstat resilience slack size lev roa kz, statistics(n mean sd p50 min max) columns(statistics) save"
+],
+"source": "tabstat",
+"sample": {
+"rule": "per-variable",
+"if": null,
+"n": null,
+"n_range": [
+1810.0,
+1920.0
+]
+}
+},
+"columns": [
+{
+"key": "n",
+"stat": "n",
+"label": {
+"en": "N",
+"zh": "N"
+},
+"fmt": "int",
+"group": null
+},
+{
+"key": "mean",
+"stat": "mean",
+"label": {
+"en": "Mean",
+"zh": "均值"
+},
+"fmt": "dec",
+"group": null
+},
+{
+"key": "sd",
+"stat": "sd",
+"label": {
+"en": "SD",
+"zh": "标准差"
+},
+"fmt": "dec",
+"group": null
+},
+{
+"key": "p50",
+"stat": "p50",
+"label": {
+"en": "Median",
+"zh": "中位数"
+},
+"fmt": "dec",
+"group": null
+},
+{
+"key": "min",
+"stat": "min",
+"label": {
+"en": "Min",
+"zh": "最小值"
+},
+"fmt": "dec",
+"group": null
+},
+{
+"key": "max",
+"stat": "max",
+"label": {
+"en": "Max",
+"zh": "最大值"
+},
+"fmt": "dec",
+"group": null
+}
+],
+"col_groups": null,
+"row_groups": null,
+"rows": [
+{
+"key": "resilience",
+"var": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+},
+"cells": {
+"n": 1920.0,
+"mean": 0.14887753802083334,
+"sd": 0.0891364598986275,
+"p50": 0.148063,
+"min": -0.146697,
+"max": 0.451946
+}
+},
+{
+"key": "slack",
+"var": "slack",
+"label": {
+"en": "Slack",
+"zh": "Slack"
+},
+"cells": {
+"n": 1920.0,
+"mean": 0.3513913895833333,
+"sd": 0.1910563842010588,
+"p50": 0.3516785,
+"min": -0.2,
+"max": 1.045988
+}
+},
+{
+"key": "size",
+"var": "size",
+"label": {
+"en": "Size",
+"zh": "Size"
+},
+"cells": {
+"n": 1920.0,
+"mean": 22.621111374999998,
+"sd": 1.2702941980565672,
+"p50": 22.61098,
+"min": 19.201017,
+"max": 26.359313
+}
+},
+{
+"key": "lev",
+"var": "lev",
+"label": {
+"en": "Leverage",
+"zh": "Leverage"
+},
+"cells": {
+"n": 1854.0,
+"mean": 0.46069947141316075,
+"sd": 0.20252378012031924,
+"p50": 0.452087,
+"min": 0.02,
+"max": 0.98
+}
+},
+{
+"key": "roa",
+"var": "roa",
+"label": {
+"en": "ROA",
+"zh": "ROA"
+},
+"cells": {
+"n": 1905.0,
+"mean": 0.04980049343832021,
+"sd": 0.0353834131215509,
+"p50": 0.048528,
+"min": -0.089666,
+"max": 0.159123
+}
+},
+{
+"key": "kz",
+"var": "kz",
+"label": {
+"en": "KZ",
+"zh": "KZ"
+},
+"cells": {
+"n": 1810.0,
+"mean": 1.347214267403315,
+"sd": 0.9089787856766494,
+"p50": 1.351919,
+"min": -1.5448,
+"max": 4.360894
+}
+}
+],
+"args": {
+"vars": [
+"resilience",
+"slack",
+"size",
+"lev",
+"roa",
+"kz"
+],
+"stats": [
+"n",
+"mean",
+"sd",
+"p50",
+"min",
+"max"
+],
+"by": null,
+"sample": "per-variable",
+"if_": null
+},
+"by": null
+},
+{
+"spec_version": 1,
+"kind": "table.matrix",
+"id": "golden-5",
+"recipe": "correlation",
+"title": {
+"en": "Correlation matrix",
+"zh": "相关系数矩阵"
+},
+"subtitle": {
+"en": "Pearson · pairwise",
+"zh": "Pearson · 逐对样本"
+},
+"notes": [
+{
+"en": "Pearson correlation coefficients.",
+"zh": "Pearson 相关系数。"
+},
+{
+"en": "Pairwise deletion: each pair uses its own non-missing observations (N = 1,749–1,920).",
+"zh": "逐对删除缺失值：每一对变量使用各自的非缺失观测（N = 1,749–1,920）。"
+}
+],
+"warnings": [],
+"provenance": {
+"session_id": "golden",
+"epoch": 1,
+"stata_version": "18",
+"data": {
+"file": null,
+"datasignature": "1920:20(78027):3803361300:2798570935",
+"changed": true,
+"frame": "default",
+"N": 1920
+},
+"commands": [
+"pwcorr resilience slack size lev roa kz, sig obs"
+],
+"source": "pwcorr",
+"sample": {
+"rule": "pairwise",
+"if": null,
+"n": null,
+"n_range": [
+1749.0,
+1920.0
+]
+}
+},
+"method": "pearson",
+"sample": "pairwise",
+"correction": "none",
+"vars": [
+{
+"key": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+}
+},
+{
+"key": "slack",
+"label": {
+"en": "Slack",
+"zh": "Slack"
+}
+},
+{
+"key": "size",
+"label": {
+"en": "Size",
+"zh": "Size"
+}
+},
+{
+"key": "lev",
+"label": {
+"en": "Leverage",
+"zh": "Leverage"
+}
+},
+{
+"key": "roa",
+"label": {
+"en": "ROA",
+"zh": "ROA"
+}
+},
+{
+"key": "kz",
+"label": {
+"en": "KZ",
+"zh": "KZ"
+}
+}
+],
+"symmetric": true,
+"cells": [
+[
+{
+"v": 1.0,
+"p": null,
+"n": 1920.0
+},
+{
+"v": 0.037868026747839505,
+"p": 0.0971544563701556,
+"n": 1920.0
+},
+{
+"v": 0.16443140029267717,
+"p": 4.17606173336e-13,
+"n": 1920.0
+},
+{
+"v": -0.03544206663575159,
+"p": 0.127129922227344,
+"n": 1854.0
+},
+{
+"v": 0.07485417423078165,
+"p": 0.0010771816345511,
+"n": 1905.0
+},
+{
+"v": -0.02207436792176593,
+"p": 0.347936367111453,
+"n": 1810.0
+}
+],
+[
+{
+"v": 0.037868026747839505,
+"p": 0.0971544563701556,
+"n": 1920.0
+},
+{
+"v": 1.0,
+"p": null,
+"n": 1920.0
+},
+{
+"v": -0.054589268154366204,
+"p": 0.0167473503450343,
+"n": 1920.0
+},
+{
+"v": -0.31368263107886074,
+"p": 1.29943515518e-43,
+"n": 1854.0
+},
+{
+"v": 0.08877442725635228,
+"p": 0.0001045446968454,
+"n": 1905.0
+},
+{
+"v": -0.13035576355156805,
+"p": 2.60951702883e-08,
+"n": 1810.0
+}
+],
+[
+{
+"v": 0.16443140029267717,
+"p": 4.17606173336e-13,
+"n": 1920.0
+},
+{
+"v": -0.054589268154366204,
+"p": 0.0167473503450343,
+"n": 1920.0
+},
+{
+"v": 1.0000000000000002,
+"p": null,
+"n": 1920.0
+},
+{
+"v": 0.18243290376812618,
+"p": 2.44409959006e-15,
+"n": 1854.0
+},
+{
+"v": -0.03371865984553809,
+"p": 0.1412512922007041,
+"n": 1905.0
+},
+{
+"v": 0.09585408152167568,
+"p": 4.41497693668e-05,
+"n": 1810.0
+}
+],
+[
+{
+"v": -0.03544206663575159,
+"p": 0.127129922227344,
+"n": 1854.0
+},
+{
+"v": -0.31368263107886074,
+"p": 1.29943515518e-43,
+"n": 1854.0
+},
+{
+"v": 0.18243290376812618,
+"p": 2.44409959006e-15,
+"n": 1854.0
+},
+{
+"v": 0.9999999999999998,
+"p": null,
+"n": 1854.0
+},
+{
+"v": -0.21051866069829814,
+"p": 7.23441777402e-20,
+"n": 1839.0
+},
+{
+"v": 0.44002890007061496,
+"p": 9.91142326317e-84,
+"n": 1749.0
+}
+],
+[
+{
+"v": 0.07485417423078165,
+"p": 0.0010771816345511,
+"n": 1905.0
+},
+{
+"v": 0.08877442725635228,
+"p": 0.0001045446968454,
+"n": 1905.0
+},
+{
+"v": -0.03371865984553809,
+"p": 0.1412512922007041,
+"n": 1905.0
+},
+{
+"v": -0.21051866069829814,
+"p": 7.23441777402e-20,
+"n": 1839.0
+},
+{
+"v": 1.0,
+"p": null,
+"n": 1905.0
+},
+{
+"v": -0.2405650517257612,
+"p": 4.64155363004e-25,
+"n": 1796.0
+}
+],
+[
+{
+"v": -0.02207436792176593,
+"p": 0.347936367111453,
+"n": 1810.0
+},
+{
+"v": -0.13035576355156805,
+"p": 2.60951702883e-08,
+"n": 1810.0
+},
+{
+"v": 0.09585408152167568,
+"p": 4.41497693668e-05,
+"n": 1810.0
+},
+{
+"v": 0.44002890007061496,
+"p": 9.91142326317e-84,
+"n": 1749.0
+},
+{
+"v": -0.2405650517257612,
+"p": 4.64155363004e-25,
+"n": 1796.0
+},
+{
+"v": 0.9999999999999999,
+"p": null,
+"n": 1810.0
+}
+]
+],
+"scale": {
+"type": "diverging",
+"domain": [
+-1,
+1
+]
+},
+"args": {
+"vars": [
+"resilience",
+"slack",
+"size",
+"lev",
+"roa",
+"kz"
+],
+"method": "pearson",
+"sample": "pairwise",
+"correction": "none",
+"if_": null
+}
+},
+{
+"spec_version": 1,
+"kind": "table.matrix",
+"id": "golden-6",
+"recipe": "correlation",
+"title": {
+"en": "Correlation matrix",
+"zh": "相关系数矩阵"
+},
+"subtitle": {
+"en": "Spearman · pairwise",
+"zh": "Spearman · 逐对样本"
+},
+"notes": [
+{
+"en": "Spearman rank correlation coefficients.",
+"zh": "Spearman 秩相关系数。"
+},
+{
+"en": "Pairwise deletion: each pair uses its own non-missing observations (N = 1,749–1,920).",
+"zh": "逐对删除缺失值：每一对变量使用各自的非缺失观测（N = 1,749–1,920）。"
+}
+],
+"warnings": [],
+"provenance": {
+"session_id": "golden",
+"epoch": 1,
+"stata_version": "18",
+"data": {
+"file": null,
+"datasignature": "1920:20(78027):3803361300:2798570935",
+"changed": true,
+"frame": "default",
+"N": 1920
+},
+"commands": [
+"spearman resilience slack size lev roa kz, stats(rho p obs) pw"
+],
+"source": "spearman",
+"sample": {
+"rule": "pairwise",
+"if": null,
+"n": null,
+"n_range": [
+1749.0,
+1920.0
+]
+}
+},
+"method": "spearman",
+"sample": "pairwise",
+"correction": "none",
+"vars": [
+{
+"key": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+}
+},
+{
+"key": "slack",
+"label": {
+"en": "Slack",
+"zh": "Slack"
+}
+},
+{
+"key": "size",
+"label": {
+"en": "Size",
+"zh": "Size"
+}
+},
+{
+"key": "lev",
+"label": {
+"en": "Leverage",
+"zh": "Leverage"
+}
+},
+{
+"key": "roa",
+"label": {
+"en": "ROA",
+"zh": "ROA"
+}
+},
+{
+"key": "kz",
+"label": {
+"en": "KZ",
+"zh": "KZ"
+}
+}
+],
+"symmetric": true,
+"cells": [
+[
+{
+"v": 1.0,
+"p": null,
+"n": 1920.0
+},
+{
+"v": 0.04160886346137956,
+"p": 0.06833480902046807,
+"n": 1920.0
+},
+{
+"v": 0.16368873175315776,
+"p": 5.787365706620923e-13,
+"n": 1920.0
+},
+{
+"v": -0.04391876043588768,
+"p": 0.058669750108577064,
+"n": 1854.0
+},
+{
+"v": 0.061010820279904156,
+"p": 0.007738150480092462,
+"n": 1905.0
+},
+{
+"v": -0.022271352635074737,
+"p": 0.34361665239397804,
+"n": 1810.0
+}
+],
+[
+{
+"v": 0.04160886346137956,
+"p": 0.06833480902046807,
+"n": 1920.0
+},
+{
+"v": 1.0,
+"p": null,
+"n": 1920.0
+},
+{
+"v": -0.049566487596646634,
+"p": 0.029878415007653685,
+"n": 1920.0
+},
+{
+"v": -0.3101537941387165,
+"p": 3.942109312632592e-42,
+"n": 1854.0
+},
+{
+"v": 0.08266328310403205,
+"p": 0.00030547022392249124,
+"n": 1905.0
+},
+{
+"v": -0.13204775132457658,
+"p": 1.76820657156271e-08,
+"n": 1810.0
+}
+],
+[
+{
+"v": 0.16368873175315776,
+"p": 5.787365706620923e-13,
+"n": 1920.0
+},
+{
+"v": -0.049566487596646634,
+"p": 0.029878415007653685,
+"n": 1920.0
+},
+{
+"v": 1.0,
+"p": null,
+"n": 1920.0
+},
+{
+"v": 0.17578220422577695,
+"p": 2.751970644972248e-14,
+"n": 1854.0
+},
+{
+"v": -0.032188183047909574,
+"p": 0.16020499673966765,
+"n": 1905.0
+},
+{
+"v": 0.10143520600681016,
+"p": 1.5505082546845978e-05,
+"n": 1810.0
+}
+],
+[
+{
+"v": -0.04391876043588768,
+"p": 0.058669750108577064,
+"n": 1854.0
+},
+{
+"v": -0.3101537941387165,
+"p": 3.942109312632592e-42,
+"n": 1854.0
+},
+{
+"v": 0.17578220422577695,
+"p": 2.751970644972248e-14,
+"n": 1854.0
+},
+{
+"v": 1.0,
+"p": null,
+"n": 1854.0
+},
+{
+"v": -0.20295139293767855,
+"p": 1.826851564714387e-18,
+"n": 1839.0
+},
+{
+"v": 0.4365495599011392,
+"p": 3.363482710354285e-80,
+"n": 1749.0
+}
+],
+[
+{
+"v": 0.061010820279904156,
+"p": 0.007738150480092462,
+"n": 1905.0
+},
+{
+"v": 0.08266328310403205,
+"p": 0.00030547022392249124,
+"n": 1905.0
+},
+{
+"v": -0.032188183047909574,
+"p": 0.16020499673966765,
+"n": 1905.0
+},
+{
+"v": -0.20295139293767855,
+"p": 1.826851564714387e-18,
+"n": 1839.0
+},
+{
+"v": 1.0,
+"p": null,
+"n": 1905.0
+},
+{
+"v": -0.22556939182354613,
+"p": 5.004847120916391e-22,
+"n": 1796.0
+}
+],
+[
+{
+"v": -0.022271352635074737,
+"p": 0.34361665239397804,
+"n": 1810.0
+},
+{
+"v": -0.13204775132457658,
+"p": 1.76820657156271e-08,
+"n": 1810.0
+},
+{
+"v": 0.10143520600681016,
+"p": 1.5505082546845978e-05,
+"n": 1810.0
+},
+{
+"v": 0.4365495599011392,
+"p": 3.363482710354285e-80,
+"n": 1749.0
+},
+{
+"v": -0.22556939182354613,
+"p": 5.004847120916391e-22,
+"n": 1796.0
+},
+{
+"v": 1.0,
+"p": null,
+"n": 1810.0
+}
+]
+],
+"scale": {
+"type": "diverging",
+"domain": [
+-1,
+1
+]
+},
+"args": {
+"vars": [
+"resilience",
+"slack",
+"size",
+"lev",
+"roa",
+"kz"
+],
+"method": "spearman",
+"sample": "pairwise",
+"correction": "none",
+"if_": null
+}
+},
+{
+"spec_version": 1,
+"kind": "table.matrix",
+"id": "golden-7",
+"recipe": "correlation",
+"title": {
+"en": "Correlation matrix",
+"zh": "相关系数矩阵"
+},
+"subtitle": {
+"en": "Pearson · listwise",
+"zh": "Pearson · 统一样本"
+},
+"notes": [
+{
+"en": "Pearson correlation coefficients.",
+"zh": "Pearson 相关系数。"
+},
+{
+"en": "Listwise deletion: all pairs use the same 1,735 observations.",
+"zh": "统一样本（逐行删除缺失值）：所有变量对使用同样的 1,735 个观测。"
+}
+],
+"warnings": [],
+"provenance": {
+"session_id": "golden",
+"epoch": 1,
+"stata_version": "18",
+"data": {
+"file": null,
+"datasignature": "1920:20(78027):3803361300:2798570935",
+"changed": true,
+"frame": "default",
+"N": 1920
+},
+"commands": [
+"pwcorr resilience slack size lev roa kz if !missing(resilience, slack, size, lev, roa, kz), sig obs"
+],
+"source": "pwcorr",
+"sample": {
+"rule": "listwise",
+"if": null,
+"n": 1735.0,
+"n_range": [
+1735.0,
+1735.0
+]
+}
+},
+"method": "pearson",
+"sample": "listwise",
+"correction": "none",
+"vars": [
+{
+"key": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+}
+},
+{
+"key": "slack",
+"label": {
+"en": "Slack",
+"zh": "Slack"
+}
+},
+{
+"key": "size",
+"label": {
+"en": "Size",
+"zh": "Size"
+}
+},
+{
+"key": "lev",
+"label": {
+"en": "Leverage",
+"zh": "Leverage"
+}
+},
+{
+"key": "roa",
+"label": {
+"en": "ROA",
+"zh": "ROA"
+}
+},
+{
+"key": "kz",
+"label": {
+"en": "KZ",
+"zh": "KZ"
+}
+}
+],
+"symmetric": true,
+"cells": [
+[
+{
+"v": 1.0,
+"p": null,
+"n": 1735.0
+},
+{
+"v": 0.04781740261346515,
+"p": 0.0464305763839122,
+"n": 1735.0
+},
+{
+"v": 0.16095900910609057,
+"p": 1.54443389102e-11,
+"n": 1735.0
+},
+{
+"v": -0.037205517568529065,
+"p": 0.1213448968969081,
+"n": 1735.0
+},
+{
+"v": 0.06856409439798761,
+"p": 0.0042735950831298,
+"n": 1735.0
+},
+{
+"v": -0.018693862239587234,
+"p": 0.4364697144685241,
+"n": 1735.0
+}
+],
+[
+{
+"v": 0.04781740261346515,
+"p": 0.0464305763839122,
+"n": 1735.0
+},
+{
+"v": 1.0,
+"p": null,
+"n": 1735.0
+},
+{
+"v": -0.044982302922875056,
+"p": 0.0610324062450132,
+"n": 1735.0
+},
+{
+"v": -0.3111520450296555,
+"p": 2.93411774791e-40,
+"n": 1735.0
+},
+{
+"v": 0.08659201394467039,
+"p": 0.0003049826618874,
+"n": 1735.0
+},
+{
+"v": -0.13181944937799667,
+"p": 3.57155321143e-08,
+"n": 1735.0
+}
+],
+[
+{
+"v": 0.16095900910609057,
+"p": 1.54443389102e-11,
+"n": 1735.0
+},
+{
+"v": -0.044982302922875056,
+"p": 0.0610324062450132,
+"n": 1735.0
+},
+{
+"v": 0.9999999999999999,
+"p": null,
+"n": 1735.0
+},
+{
+"v": 0.18426701991406852,
+"p": 1.0248215964e-14,
+"n": 1735.0
+},
+{
+"v": -0.02809287153041243,
+"p": 0.2421824446222395,
+"n": 1735.0
+},
+{
+"v": 0.09420634056835352,
+"p": 8.49733076678e-05,
+"n": 1735.0
+}
+],
+[
+{
+"v": -0.037205517568529065,
+"p": 0.1213448968969081,
+"n": 1735.0
+},
+{
+"v": -0.3111520450296555,
+"p": 2.93411774791e-40,
+"n": 1735.0
+},
+{
+"v": 0.18426701991406852,
+"p": 1.0248215964e-14,
+"n": 1735.0
+},
+{
+"v": 1.0,
+"p": null,
+"n": 1735.0
+},
+{
+"v": -0.20385345938456975,
+"p": 9.88685883357e-18,
+"n": 1735.0
+},
+{
+"v": 0.44115020353748485,
+"p": 1.54748469068e-83,
+"n": 1735.0
+}
+],
+[
+{
+"v": 0.06856409439798761,
+"p": 0.0042735950831298,
+"n": 1735.0
+},
+{
+"v": 0.08659201394467039,
+"p": 0.0003049826618874,
+"n": 1735.0
+},
+{
+"v": -0.02809287153041243,
+"p": 0.2421824446222395,
+"n": 1735.0
+},
+{
+"v": -0.20385345938456975,
+"p": 9.88685883357e-18,
+"n": 1735.0
+},
+{
+"v": 1.0,
+"p": null,
+"n": 1735.0
+},
+{
+"v": -0.23043266855382455,
+"p": 2.4177340259e-22,
+"n": 1735.0
+}
+],
+[
+{
+"v": -0.018693862239587234,
+"p": 0.4364697144685241,
+"n": 1735.0
+},
+{
+"v": -0.13181944937799667,
+"p": 3.57155321143e-08,
+"n": 1735.0
+},
+{
+"v": 0.09420634056835352,
+"p": 8.49733076678e-05,
+"n": 1735.0
+},
+{
+"v": 0.44115020353748485,
+"p": 1.54748469068e-83,
+"n": 1735.0
+},
+{
+"v": -0.23043266855382455,
+"p": 2.4177340259e-22,
+"n": 1735.0
+},
+{
+"v": 1.0,
+"p": null,
+"n": 1735.0
+}
+]
+],
+"scale": {
+"type": "diverging",
+"domain": [
+-1,
+1
+]
+},
+"args": {
+"vars": [
+"resilience",
+"slack",
+"size",
+"lev",
+"roa",
+"kz"
+],
+"method": "pearson",
+"sample": "listwise",
+"correction": "none",
+"if_": null
+}
+},
+{
+"spec_version": 1,
+"kind": "table.matrix",
+"id": "golden-8",
+"recipe": "correlation",
+"title": {
+"en": "Correlation matrix",
+"zh": "相关系数矩阵"
+},
+"subtitle": {
+"en": "Spearman · listwise",
+"zh": "Spearman · 统一样本"
+},
+"notes": [
+{
+"en": "Spearman rank correlation coefficients.",
+"zh": "Spearman 秩相关系数。"
+},
+{
+"en": "Listwise deletion: all pairs use the same 1,735 observations.",
+"zh": "统一样本（逐行删除缺失值）：所有变量对使用同样的 1,735 个观测。"
+}
+],
+"warnings": [],
+"provenance": {
+"session_id": "golden",
+"epoch": 1,
+"stata_version": "18",
+"data": {
+"file": null,
+"datasignature": "1920:20(78027):3803361300:2798570935",
+"changed": true,
+"frame": "default",
+"N": 1920
+},
+"commands": [
+"spearman resilience slack size lev roa kz, stats(rho p obs)"
+],
+"source": "spearman",
+"sample": {
+"rule": "listwise",
+"if": null,
+"n": 1735.0,
+"n_range": [
+1735.0,
+1735.0
+]
+}
+},
+"method": "spearman",
+"sample": "listwise",
+"correction": "none",
+"vars": [
+{
+"key": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+}
+},
+{
+"key": "slack",
+"label": {
+"en": "Slack",
+"zh": "Slack"
+}
+},
+{
+"key": "size",
+"label": {
+"en": "Size",
+"zh": "Size"
+}
+},
+{
+"key": "lev",
+"label": {
+"en": "Leverage",
+"zh": "Leverage"
+}
+},
+{
+"key": "roa",
+"label": {
+"en": "ROA",
+"zh": "ROA"
+}
+},
+{
+"key": "kz",
+"label": {
+"en": "KZ",
+"zh": "KZ"
+}
+}
+],
+"symmetric": true,
+"cells": [
+[
+{
+"v": 1.0,
+"p": null,
+"n": 1735.0
+},
+{
+"v": 0.05555438972402703,
+"p": 0.020670133741786376,
+"n": 1735.0
+},
+{
+"v": 0.16146964524168925,
+"p": 1.4256499444355644e-11,
+"n": 1735.0
+},
+{
+"v": -0.045348853070523214,
+"p": 0.05895834181108726,
+"n": 1735.0
+},
+{
+"v": 0.05457560227125509,
+"p": 0.023017694862719006,
+"n": 1735.0
+},
+{
+"v": -0.020156668702027952,
+"p": 0.4013912290361121,
+"n": 1735.0
+}
+],
+[
+{
+"v": 0.05555438972402703,
+"p": 0.020670133741786376,
+"n": 1735.0
+},
+{
+"v": 1.0,
+"p": null,
+"n": 1735.0
+},
+{
+"v": -0.03753465029803134,
+"p": 0.11807677522852497,
+"n": 1735.0
+},
+{
+"v": -0.30785906784101613,
+"p": 5.88856293629658e-39,
+"n": 1735.0
+},
+{
+"v": 0.07800657612004805,
+"p": 0.0011500210812908874,
+"n": 1735.0
+},
+{
+"v": -0.13174177139680238,
+"p": 3.748228056434456e-08,
+"n": 1735.0
+}
+],
+[
+{
+"v": 0.16146964524168925,
+"p": 1.4256499444355644e-11,
+"n": 1735.0
+},
+{
+"v": -0.03753465029803134,
+"p": 0.11807677522852497,
+"n": 1735.0
+},
+{
+"v": 1.0,
+"p": null,
+"n": 1735.0
+},
+{
+"v": 0.17807791437572168,
+"p": 8.768531354059726e-14,
+"n": 1735.0
+},
+{
+"v": -0.02453574026366983,
+"p": 0.3070263165509921,
+"n": 1735.0
+},
+{
+"v": 0.10042274033863356,
+"p": 2.8091816328337297e-05,
+"n": 1735.0
+}
+],
+[
+{
+"v": -0.045348853070523214,
+"p": 0.05895834181108726,
+"n": 1735.0
+},
+{
+"v": -0.30785906784101613,
+"p": 5.88856293629658e-39,
+"n": 1735.0
+},
+{
+"v": 0.17807791437572168,
+"p": 8.768531354059726e-14,
+"n": 1735.0
+},
+{
+"v": 1.0,
+"p": null,
+"n": 1735.0
+},
+{
+"v": -0.19551140060985417,
+"p": 2.4287429465211925e-16,
+"n": 1735.0
+},
+{
+"v": 0.43819854787900986,
+"p": 3.292030258015061e-80,
+"n": 1735.0
+}
+],
+[
+{
+"v": 0.05457560227125509,
+"p": 0.023017694862719006,
+"n": 1735.0
+},
+{
+"v": 0.07800657612004805,
+"p": 0.0011500210812908874,
+"n": 1735.0
+},
+{
+"v": -0.02453574026366983,
+"p": 0.3070263165509921,
+"n": 1735.0
+},
+{
+"v": -0.19551140060985417,
+"p": 2.4287429465211925e-16,
+"n": 1735.0
+},
+{
+"v": 1.0,
+"p": null,
+"n": 1735.0
+},
+{
+"v": -0.21561451275595114,
+"p": 1.3483114003378617e-19,
+"n": 1735.0
+}
+],
+[
+{
+"v": -0.020156668702027952,
+"p": 0.4013912290361121,
+"n": 1735.0
+},
+{
+"v": -0.13174177139680238,
+"p": 3.748228056434456e-08,
+"n": 1735.0
+},
+{
+"v": 0.10042274033863356,
+"p": 2.8091816328337297e-05,
+"n": 1735.0
+},
+{
+"v": 0.43819854787900986,
+"p": 3.292030258015061e-80,
+"n": 1735.0
+},
+{
+"v": -0.21561451275595114,
+"p": 1.3483114003378617e-19,
+"n": 1735.0
+},
+{
+"v": 1.0,
+"p": null,
+"n": 1735.0
+}
+]
+],
+"scale": {
+"type": "diverging",
+"domain": [
+-1,
+1
+]
+},
+"args": {
+"vars": [
+"resilience",
+"slack",
+"size",
+"lev",
+"roa",
+"kz"
+],
+"method": "spearman",
+"sample": "listwise",
+"correction": "none",
+"if_": null
+}
+},
+{
+"spec_version": 1,
+"kind": "table.matrix",
+"id": "golden-9",
+"recipe": "correlation",
+"title": {
+"en": "Correlation matrix",
+"zh": "相关系数矩阵"
+},
+"subtitle": {
+"en": "Pearson · pairwise",
+"zh": "Pearson · 逐对样本"
+},
+"notes": [
+{
+"en": "Pearson correlation coefficients.",
+"zh": "Pearson 相关系数。"
+},
+{
+"en": "Pairwise deletion: each pair uses its own non-missing observations (N = 1,749–1,920).",
+"zh": "逐对删除缺失值：每一对变量使用各自的非缺失观测（N = 1,749–1,920）。"
+},
+{
+"en": "p-values are Bonferroni-adjusted for multiple comparisons.",
+"zh": "p 值经过 Bonferroni 多重比较校正。"
+}
+],
+"warnings": [],
+"provenance": {
+"session_id": "golden",
+"epoch": 1,
+"stata_version": "18",
+"data": {
+"file": null,
+"datasignature": "1920:20(78027):3803361300:2798570935",
+"changed": true,
+"frame": "default",
+"N": 1920
+},
+"commands": [
+"pwcorr resilience slack size lev roa kz, sig obs bonferroni"
+],
+"source": "pwcorr",
+"sample": {
+"rule": "pairwise",
+"if": null,
+"n": null,
+"n_range": [
+1749.0,
+1920.0
+]
+}
+},
+"method": "pearson",
+"sample": "pairwise",
+"correction": "bonferroni",
+"vars": [
+{
+"key": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+}
+},
+{
+"key": "slack",
+"label": {
+"en": "Slack",
+"zh": "Slack"
+}
+},
+{
+"key": "size",
+"label": {
+"en": "Size",
+"zh": "Size"
+}
+},
+{
+"key": "lev",
+"label": {
+"en": "Leverage",
+"zh": "Leverage"
+}
+},
+{
+"key": "roa",
+"label": {
+"en": "ROA",
+"zh": "ROA"
+}
+},
+{
+"key": "kz",
+"label": {
+"en": "KZ",
+"zh": "KZ"
+}
+}
+],
+"symmetric": true,
+"cells": [
+[
+{
+"v": 1.0,
+"p": null,
+"n": 1920.0
+},
+{
+"v": 0.037868026747839505,
+"p": 1.0,
+"n": 1920.0
+},
+{
+"v": 0.16443140029267717,
+"p": 6.26409260004e-12,
+"n": 1920.0
+},
+{
+"v": -0.03544206663575159,
+"p": 1.0,
+"n": 1854.0
+},
+{
+"v": 0.07485417423078165,
+"p": 0.0161577245182662,
+"n": 1905.0
+},
+{
+"v": -0.02207436792176593,
+"p": 1.0,
+"n": 1810.0
+}
+],
+[
+{
+"v": 0.037868026747839505,
+"p": 1.0,
+"n": 1920.0
+},
+{
+"v": 1.0,
+"p": null,
+"n": 1920.0
+},
+{
+"v": -0.054589268154366204,
+"p": 0.2512102551755143,
+"n": 1920.0
+},
+{
+"v": -0.31368263107886074,
+"p": 1.94915273277e-42,
+"n": 1854.0
+},
+{
+"v": 0.08877442725635228,
+"p": 0.0015681704526807,
+"n": 1905.0
+},
+{
+"v": -0.13035576355156805,
+"p": 3.91427554325e-07,
+"n": 1810.0
+}
+],
+[
+{
+"v": 0.16443140029267717,
+"p": 6.26409260004e-12,
+"n": 1920.0
+},
+{
+"v": -0.054589268154366204,
+"p": 0.2512102551755143,
+"n": 1920.0
+},
+{
+"v": 1.0000000000000002,
+"p": null,
+"n": 1920.0
+},
+{
+"v": 0.18243290376812618,
+"p": 3.66614938509e-14,
+"n": 1854.0
+},
+{
+"v": -0.03371865984553809,
+"p": 1.0,
+"n": 1905.0
+},
+{
+"v": 0.09585408152167568,
+"p": 0.0006622465405015,
+"n": 1810.0
+}
+],
+[
+{
+"v": -0.03544206663575159,
+"p": 1.0,
+"n": 1854.0
+},
+{
+"v": -0.31368263107886074,
+"p": 1.94915273277e-42,
+"n": 1854.0
+},
+{
+"v": 0.18243290376812618,
+"p": 3.66614938509e-14,
+"n": 1854.0
+},
+{
+"v": 0.9999999999999998,
+"p": null,
+"n": 1854.0
+},
+{
+"v": -0.21051866069829814,
+"p": 1.0851626661e-18,
+"n": 1839.0
+},
+{
+"v": 0.44002890007061496,
+"p": 1.48671348947e-82,
+"n": 1749.0
+}
+],
+[
+{
+"v": 0.07485417423078165,
+"p": 0.0161577245182662,
+"n": 1905.0
+},
+{
+"v": 0.08877442725635228,
+"p": 0.0015681704526807,
+"n": 1905.0
+},
+{
+"v": -0.03371865984553809,
+"p": 1.0,
+"n": 1905.0
+},
+{
+"v": -0.21051866069829814,
+"p": 1.0851626661e-18,
+"n": 1839.0
+},
+{
+"v": 1.0,
+"p": null,
+"n": 1905.0
+},
+{
+"v": -0.2405650517257612,
+"p": 6.96233044506e-24,
+"n": 1796.0
+}
+],
+[
+{
+"v": -0.02207436792176593,
+"p": 1.0,
+"n": 1810.0
+},
+{
+"v": -0.13035576355156805,
+"p": 3.91427554325e-07,
+"n": 1810.0
+},
+{
+"v": 0.09585408152167568,
+"p": 0.0006622465405015,
+"n": 1810.0
+},
+{
+"v": 0.44002890007061496,
+"p": 1.48671348947e-82,
+"n": 1749.0
+},
+{
+"v": -0.2405650517257612,
+"p": 6.96233044506e-24,
+"n": 1796.0
+},
+{
+"v": 0.9999999999999999,
+"p": null,
+"n": 1810.0
+}
+]
+],
+"scale": {
+"type": "diverging",
+"domain": [
+-1,
+1
+]
+},
+"args": {
+"vars": [
+"resilience",
+"slack",
+"size",
+"lev",
+"roa",
+"kz"
+],
+"method": "pearson",
+"sample": "pairwise",
+"correction": "bonferroni",
+"if_": null
+}
+},
+{
+"spec_version": 1,
+"kind": "table.matrix",
+"id": "golden-10",
+"recipe": "correlation",
+"title": {
+"en": "Correlation matrix",
+"zh": "相关系数矩阵"
+},
+"subtitle": {
+"en": "Pearson · pairwise",
+"zh": "Pearson · 逐对样本"
+},
+"notes": [
+{
+"en": "Pearson correlation coefficients.",
+"zh": "Pearson 相关系数。"
+},
+{
+"en": "Pairwise deletion: each pair uses its own non-missing observations (N = 1,749–1,920).",
+"zh": "逐对删除缺失值：每一对变量使用各自的非缺失观测（N = 1,749–1,920）。"
+},
+{
+"en": "p-values are Šidák-adjusted for multiple comparisons.",
+"zh": "p 值经过 Šidák 多重比较校正。"
+}
+],
+"warnings": [],
+"provenance": {
+"session_id": "golden",
+"epoch": 1,
+"stata_version": "18",
+"data": {
+"file": null,
+"datasignature": "1920:20(78027):3803361300:2798570935",
+"changed": true,
+"frame": "default",
+"N": 1920
+},
+"commands": [
+"pwcorr resilience slack size lev roa kz, sig obs sidak"
+],
+"source": "pwcorr",
+"sample": {
+"rule": "pairwise",
+"if": null,
+"n": null,
+"n_range": [
+1749.0,
+1920.0
+]
+}
+},
+"method": "pearson",
+"sample": "pairwise",
+"correction": "sidak",
+"vars": [
+{
+"key": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+}
+},
+{
+"key": "slack",
+"label": {
+"en": "Slack",
+"zh": "Slack"
+}
+},
+{
+"key": "size",
+"label": {
+"en": "Size",
+"zh": "Size"
+}
+},
+{
+"key": "lev",
+"label": {
+"en": "Leverage",
+"zh": "Leverage"
+}
+},
+{
+"key": "roa",
+"label": {
+"en": "ROA",
+"zh": "ROA"
+}
+},
+{
+"key": "kz",
+"label": {
+"en": "KZ",
+"zh": "KZ"
+}
+}
+],
+"symmetric": true,
+"cells": [
+[
+{
+"v": 1.0,
+"p": null,
+"n": 1920.0
+},
+{
+"v": 0.037868026747839505,
+"p": 0.7841252333288418,
+"n": 1920.0
+},
+{
+"v": 0.16443140029267717,
+"p": 6.26332319342e-12,
+"n": 1920.0
+},
+{
+"v": -0.03544206663575159,
+"p": 0.8699099471279458,
+"n": 1854.0
+},
+{
+"v": 0.07485417423078165,
+"p": 0.0160364577495429,
+"n": 1905.0
+},
+{
+"v": -0.02207436792176593,
+"p": 0.9983618650017663,
+"n": 1810.0
+}
+],
+[
+{
+"v": 0.037868026747839505,
+"p": 0.7841252333288418,
+"n": 1920.0
+},
+{
+"v": 1.0,
+"p": null,
+"n": 1920.0
+},
+{
+"v": -0.054589268154366204,
+"p": 0.2237942042243278,
+"n": 1920.0
+},
+{
+"v": -0.31368263107886074,
+"p": 0.0,
+"n": 1854.0
+},
+{
+"v": 0.08877442725635228,
+"p": 0.0015670233650831,
+"n": 1905.0
+},
+{
+"v": -0.13035576355156805,
+"p": 3.91427482205e-07,
+"n": 1810.0
+}
+],
+[
+{
+"v": 0.16443140029267717,
+"p": 6.26332319342e-12,
+"n": 1920.0
+},
+{
+"v": -0.054589268154366204,
+"p": 0.2237942042243278,
+"n": 1920.0
+},
+{
+"v": 1.0000000000000002,
+"p": null,
+"n": 1920.0
+},
+{
+"v": 0.18243290376812618,
+"p": 3.66373598126e-14,
+"n": 1854.0
+},
+{
+"v": -0.03371865984553809,
+"p": 0.898142866846668,
+"n": 1905.0
+},
+{
+"v": 0.09585408152167568,
+"p": 0.0006620419134291,
+"n": 1810.0
+}
+],
+[
+{
+"v": -0.03544206663575159,
+"p": 0.8699099471279458,
+"n": 1854.0
+},
+{
+"v": -0.31368263107886074,
+"p": 0.0,
+"n": 1854.0
+},
+{
+"v": 0.18243290376812618,
+"p": 3.66373598126e-14,
+"n": 1854.0
+},
+{
+"v": 0.9999999999999998,
+"p": null,
+"n": 1854.0
+},
+{
+"v": -0.21051866069829814,
+"p": 0.0,
+"n": 1839.0
+},
+{
+"v": 0.44002890007061496,
+"p": 0.0,
+"n": 1749.0
+}
+],
+[
+{
+"v": 0.07485417423078165,
+"p": 0.0160364577495429,
+"n": 1905.0
+},
+{
+"v": 0.08877442725635228,
+"p": 0.0015670233650831,
+"n": 1905.0
+},
+{
+"v": -0.03371865984553809,
+"p": 0.898142866846668,
+"n": 1905.0
+},
+{
+"v": -0.21051866069829814,
+"p": 0.0,
+"n": 1839.0
+},
+{
+"v": 1.0,
+"p": null,
+"n": 1905.0
+},
+{
+"v": -0.2405650517257612,
+"p": 0.0,
+"n": 1796.0
+}
+],
+[
+{
+"v": -0.02207436792176593,
+"p": 0.9983618650017663,
+"n": 1810.0
+},
+{
+"v": -0.13035576355156805,
+"p": 3.91427482205e-07,
+"n": 1810.0
+},
+{
+"v": 0.09585408152167568,
+"p": 0.0006620419134291,
+"n": 1810.0
+},
+{
+"v": 0.44002890007061496,
+"p": 0.0,
+"n": 1749.0
+},
+{
+"v": -0.2405650517257612,
+"p": 0.0,
+"n": 1796.0
+},
+{
+"v": 0.9999999999999999,
+"p": null,
+"n": 1810.0
+}
+]
+],
+"scale": {
+"type": "diverging",
+"domain": [
+-1,
+1
+]
+},
+"args": {
+"vars": [
+"resilience",
+"slack",
+"size",
+"lev",
+"roa",
+"kz"
+],
+"method": "pearson",
+"sample": "pairwise",
+"correction": "sidak",
+"if_": null
+}
+},
+{
+"spec_version": 1,
+"kind": "table.models",
+"id": "golden-11",
+"recipe": "regression",
+"title": {
+"en": "Regression results",
+"zh": "回归结果"
+},
+"subtitle": {
+"en": "Dependent variable: Resilience",
+"zh": "被解释变量：Resilience"
+},
+"notes": [],
+"warnings": [
+{
+"code": "sample_differs",
+"en": "The columns use different estimation samples (e(sample) compared row by row; common sample: 1,839 observations). Copy the re-estimation code to fit all models on the common sample.",
+"zh": "各列的估计样本不同（逐行比较 e(sample)；共同样本 1,839 个观测）。可以复制重新估计的代码，在统一样本上重跑所有模型。"
+}
+],
+"provenance": {
+"session_id": "golden",
+"epoch": 1,
+"stata_version": "18",
+"data": {
+"file": null,
+"datasignature": "1920:20(78027):3803361300:2798570935",
+"changed": true,
+"frame": "default",
+"N": 1920
+},
+"commands": [
+"reghdfe resilience treat_post, absorb(firm year) vce(cluster firm)",
+"reghdfe resilience treat_post size lev roa, absorb(firm year) vce(cluster firm)",
+"reghdfe resilience treat_post size lev roa slack, absorb(firm year) vce(cluster firm)"
+],
+"source": "estimates baseline controls full",
+"sample": {
+"rule": "e(sample)",
+"if": null,
+"n": null,
+"n_range": [
+1839,
+1920
+]
+}
+},
+"level": 95.0,
+"models": [
+{
+"key": "m1",
+"estimates_name": "baseline",
+"cmd": "reghdfe",
+"cmdline": "reghdfe resilience treat_post, absorb(firm year) vce(cluster firm)",
+"title": "HDFE Linear regression",
+"depvar": {
+"name": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+}
+},
+"vce": {
+"vce": "cluster",
+"vcetype": "Robust",
+"clustvar": [
+"firm"
+],
+"n_clust": 240.0
+},
+"se_desc": {
+"en": "standard errors clustered by firm",
+"zh": "聚类到 firm 层面的稳健标准误"
+},
+"dist": "t",
+"df_r": 239.0,
+"weight": null,
+"inference": "r(table)",
+"replay_ok": true,
+"tested": true,
+"eform": null,
+"eform_default": false,
+"eqs": [],
+"N": 1920.0,
+"xtset": null,
+"label": {
+"en": "baseline",
+"zh": "baseline"
+},
+"group": null
+},
+{
+"key": "m2",
+"estimates_name": "controls",
+"cmd": "reghdfe",
+"cmdline": "reghdfe resilience treat_post size lev roa, absorb(firm year) vce(cluster firm)",
+"title": "HDFE Linear regression",
+"depvar": {
+"name": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+}
+},
+"vce": {
+"vce": "cluster",
+"vcetype": "Robust",
+"clustvar": [
+"firm"
+],
+"n_clust": 240.0
+},
+"se_desc": {
+"en": "standard errors clustered by firm",
+"zh": "聚类到 firm 层面的稳健标准误"
+},
+"dist": "t",
+"df_r": 239.0,
+"weight": null,
+"inference": "r(table)",
+"replay_ok": true,
+"tested": true,
+"eform": null,
+"eform_default": false,
+"eqs": [],
+"N": 1839.0,
+"xtset": null,
+"label": {
+"en": "controls",
+"zh": "controls"
+},
+"group": null
+},
+{
+"key": "m3",
+"estimates_name": "full",
+"cmd": "reghdfe",
+"cmdline": "reghdfe resilience treat_post size lev roa slack, absorb(firm year) vce(cluster firm)",
+"title": "HDFE Linear regression",
+"depvar": {
+"name": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+}
+},
+"vce": {
+"vce": "cluster",
+"vcetype": "Robust",
+"clustvar": [
+"firm"
+],
+"n_clust": 240.0
+},
+"se_desc": {
+"en": "standard errors clustered by firm",
+"zh": "聚类到 firm 层面的稳健标准误"
+},
+"dist": "t",
+"df_r": 239.0,
+"weight": null,
+"inference": "r(table)",
+"replay_ok": true,
+"tested": true,
+"eform": null,
+"eform_default": false,
+"eqs": [],
+"N": 1839.0,
+"xtset": null,
+"label": {
+"en": "full",
+"zh": "full"
+},
+"group": null
+}
+],
+"col_groups": null,
+"rows": [
+{
+"key": "treat_post",
+"eq": "",
+"term": "treat_post",
+"label": {
+"en": "Treat × Post",
+"zh": "Treat × Post"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": {
+"b": 0.020209738398021163,
+"se": 0.0068442416386686996,
+"stat": 2.952809013030732,
+"p": 0.00346289913695179,
+"ll": 0.006726997090390043,
+"ul": 0.033692479705652284,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": {
+"b": 0.02122823817794485,
+"se": 0.006988745247409273,
+"stat": 3.0374891953336194,
+"p": 0.0026502579829855277,
+"ll": 0.007460833517158469,
+"ul": 0.03499564283873123,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m3": {
+"b": 0.02116389868693837,
+"se": 0.006998254506256982,
+"stat": 3.024168193371105,
+"p": 0.002765215718083206,
+"ll": 0.007377761362426823,
+"ul": 0.03495003601144992,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "size",
+"eq": "",
+"term": "size",
+"label": {
+"en": "Size",
+"zh": "Size"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": null,
+"m2": {
+"b": 0.012037220414993577,
+"se": 0.007225845708834607,
+"stat": 1.6658562748269579,
+"p": 0.0970521549307705,
+"ll": -0.0021972577879156643,
+"ul": 0.02627169861790282,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m3": {
+"b": 0.011935525285722098,
+"se": 0.0071910779394621675,
+"stat": 1.6597685891045668,
+"p": 0.09827251404820164,
+"ll": -0.002230462518244542,
+"ul": 0.026101513089688735,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "lev",
+"eq": "",
+"term": "lev",
+"label": {
+"en": "Leverage",
+"zh": "Leverage"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": null,
+"m2": {
+"b": -0.036793794798409066,
+"se": 0.009989115178078921,
+"stat": -3.6833887829377443,
+"p": 0.000284650229103877,
+"ll": -0.056471746417949914,
+"ul": -0.017115843178868214,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m3": {
+"b": -0.03499205509733855,
+"se": 0.010553356015436872,
+"stat": -3.3157277216985843,
+"p": 0.0010562323299106026,
+"ll": -0.05578152697681841,
+"ul": -0.014202583217858687,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "roa",
+"eq": "",
+"term": "roa",
+"label": {
+"en": "ROA",
+"zh": "ROA"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": null,
+"m2": {
+"b": 0.17971646237108177,
+"se": 0.04987208998844411,
+"stat": 3.603547844349895,
+"p": 0.00038189560374462275,
+"ll": 0.08147146704740914,
+"ul": 0.2779614576947544,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m3": {
+"b": 0.17992110530848682,
+"se": 0.049924506409491275,
+"stat": 3.603863478042951,
+"p": 0.0003814559567388763,
+"ll": 0.08157285281147625,
+"ul": 0.2782693578054974,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "slack",
+"eq": "",
+"term": "slack",
+"label": {
+"en": "Slack",
+"zh": "Slack"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": null,
+"m2": null,
+"m3": {
+"b": 0.00637377112124674,
+"se": 0.010436648911645877,
+"stat": 0.6107105044162673,
+"p": 0.5419715800072911,
+"ll": -0.014185794835524795,
+"ul": 0.026933337078018274,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "_cons",
+"eq": "",
+"term": "_cons",
+"label": {
+"en": "Constant",
+"zh": "常数项"
+},
+"role": "cons",
+"fe_of": null,
+"est": {
+"m1": {
+"b": 0.14411982877296586,
+"se": 0.0016112485524365902,
+"stat": 89.44605632385051,
+"p": 9.691935267139244e-186,
+"ll": 0.14094576675679438,
+"ul": 0.14729389078913735,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": {
+"b": -0.12023301080572399,
+"se": 0.16303810608837474,
+"stat": -0.7374534315342925,
+"p": 0.4615700324356453,
+"ll": -0.44140820065528275,
+"ul": 0.2009421790438348,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m3": {
+"b": -0.12100361662311634,
+"se": 0.16283087122548318,
+"stat": -0.7431245421241668,
+"p": 0.4581361154340714,
+"ll": -0.44177056634998524,
+"ul": 0.19976333310375258,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+}
+}
+}
+],
+"eq_labels": {},
+"indicators": [
+{
+"key": "fe:firm",
+"label": {
+"en": "Firm FE",
+"zh": "Firm 固定效应"
+},
+"values": {
+"m1": true,
+"m2": true,
+"m3": true
+},
+"source": "absorb"
+},
+{
+"key": "fe:year",
+"label": {
+"en": "Year FE",
+"zh": "Year 固定效应"
+},
+"values": {
+"m1": true,
+"m2": true,
+"m3": true
+},
+"source": "absorb"
+}
+],
+"stats": [
+{
+"key": "stat:N",
+"stat": "N",
+"label": {
+"en": "Observations",
+"zh": "观测数"
+},
+"values": {
+"m1": 1920.0,
+"m2": 1839.0,
+"m3": 1839.0
+},
+"fmt": "int"
+},
+{
+"key": "stat:r2",
+"stat": "r2",
+"label": {
+"en": "R²",
+"zh": "R²"
+},
+"values": {
+"m1": 0.4165487962782799,
+"m2": 0.4288578380155508,
+"m3": 0.4290031201722274
+},
+"fmt": "dec"
+},
+{
+"key": "stat:r2_a",
+"stat": "r2_a",
+"label": {
+"en": "Adjusted R²",
+"zh": "调整 R²"
+},
+"values": {
+"m1": 0.33035714118302584,
+"m2": 0.338942510247218,
+"m3": 0.33869422487495526
+},
+"fmt": "dec"
+},
+{
+"key": "stat:r2_within",
+"stat": "r2_within",
+"label": {
+"en": "Within R²",
+"zh": "组内 R²"
+},
+"values": {
+"m1": 0.005460770715547292,
+"m2": 0.02807012863102909,
+"m3": 0.028317359666049202
+},
+"fmt": "dec"
+},
+{
+"key": "stat:N_clust",
+"stat": "N_clust",
+"label": {
+"en": "Clusters",
+"zh": "聚类数"
+},
+"values": {
+"m1": 240.0,
+"m2": 240.0,
+"m3": 240.0
+},
+"fmt": "int"
+},
+{
+"key": "stat:F",
+"stat": "F",
+"label": {
+"en": "F",
+"zh": "F"
+},
+"values": {
+"m1": 8.719081067435525,
+"m2": 10.123205597719124,
+"m3": 8.126142218063242
+},
+"fmt": "dec"
+},
+{
+"key": "stat:ll",
+"stat": "ll",
+"label": {
+"en": "Log likelihood",
+"zh": "对数似然"
+},
+"values": {
+"m1": 2435.1475321232356,
+"m2": 2350.742144766782,
+"m3": 2350.976068901926
+},
+"fmt": "dec"
+}
+],
+"tests": [],
+"derived": [],
+"sample_check": {
+"n_esample": [
+1920,
+1839,
+1839
+],
+"same": [
+[
+true,
+false,
+false
+],
+[
+false,
+true,
+true
+],
+[
+false,
+true,
+true
+]
+],
+"intersection": [
+[
+1920,
+1839,
+1839
+],
+[
+1839,
+1839,
+1839
+],
+[
+1839,
+1839,
+1839
+]
+],
+"common": 1839,
+"known": [
+0,
+1,
+2
+]
+},
+"rerun_code": "* 统一样本：所有模型都用到的观测 / common sample of all models\ncapture drop _tk_common\ngenerate byte _tk_common = 1\nforeach m in baseline controls full {\n    estimates restore `m'\n    quietly replace _tk_common = _tk_common * e(sample)\n}\n* 在每个模型的命令里加上 if _tk_common，重新估计并保存 / re-estimate with if _tk_common:\nreghdfe resilience treat_post if _tk_common, absorb(firm year) vce(cluster firm)\nestimates store baseline_common\nreghdfe resilience treat_post size lev roa if _tk_common, absorb(firm year) vce(cluster firm)\nestimates store controls_common\nreghdfe resilience treat_post size lev roa slack if _tk_common, absorb(firm year) vce(cluster firm)\nestimates store full_common",
+"default_stats": [
+"N",
+"r2",
+"r2_within"
+],
+"eform_available": false,
+"eform_default": false,
+"args": {
+"estimates": [
+"baseline",
+"controls",
+"full"
+],
+"level": 95.0,
+"labels": null
+}
+},
+{
+"spec_version": 1,
+"kind": "table.models",
+"id": "golden-12",
+"recipe": "regression",
+"title": {
+"en": "Regression results",
+"zh": "回归结果"
+},
+"subtitle": {
+"en": "Dependent variable: Resilience",
+"zh": "被解释变量：Resilience"
+},
+"notes": [],
+"warnings": [
+{
+"code": "sample_differs",
+"en": "The columns use different estimation samples (e(sample) compared row by row; common sample: 1,839 observations). Copy the re-estimation code to fit all models on the common sample.",
+"zh": "各列的估计样本不同（逐行比较 e(sample)；共同样本 1,839 个观测）。可以复制重新估计的代码，在统一样本上重跑所有模型。"
+}
+],
+"provenance": {
+"session_id": "golden",
+"epoch": 1,
+"stata_version": "18",
+"data": {
+"file": null,
+"datasignature": "1920:20(103470):931033911:1665724486",
+"changed": true,
+"frame": "default",
+"N": 1920
+},
+"commands": [
+"reghdfe resilience treat_post, absorb(firm year) vce(cluster firm)",
+"reghdfe resilience treat_post size lev roa, absorb(firm year) vce(cluster firm)"
+],
+"source": "estimates baseline controls",
+"sample": {
+"rule": "e(sample)",
+"if": null,
+"n": null,
+"n_range": [
+1839,
+1920
+]
+}
+},
+"level": 95.0,
+"models": [
+{
+"key": "m1",
+"estimates_name": "baseline",
+"cmd": "reghdfe",
+"cmdline": "reghdfe resilience treat_post, absorb(firm year) vce(cluster firm)",
+"title": "HDFE Linear regression",
+"depvar": {
+"name": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+}
+},
+"vce": {
+"vce": "cluster",
+"vcetype": "Robust",
+"clustvar": [
+"firm"
+],
+"n_clust": 240.0
+},
+"se_desc": {
+"en": "standard errors clustered by firm",
+"zh": "聚类到 firm 层面的稳健标准误"
+},
+"dist": "t",
+"df_r": 239.0,
+"weight": null,
+"inference": "r(table)",
+"replay_ok": true,
+"tested": true,
+"eform": null,
+"eform_default": false,
+"eqs": [],
+"N": 1920.0,
+"xtset": null,
+"label": {
+"en": "baseline",
+"zh": "baseline"
+},
+"group": null
+},
+{
+"key": "m2",
+"estimates_name": "controls",
+"cmd": "reghdfe",
+"cmdline": "reghdfe resilience treat_post size lev roa, absorb(firm year) vce(cluster firm)",
+"title": "HDFE Linear regression",
+"depvar": {
+"name": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+}
+},
+"vce": {
+"vce": "cluster",
+"vcetype": "Robust",
+"clustvar": [
+"firm"
+],
+"n_clust": 240.0
+},
+"se_desc": {
+"en": "standard errors clustered by firm",
+"zh": "聚类到 firm 层面的稳健标准误"
+},
+"dist": "t",
+"df_r": 239.0,
+"weight": null,
+"inference": "r(table)",
+"replay_ok": true,
+"tested": true,
+"eform": null,
+"eform_default": false,
+"eqs": [],
+"N": 1839.0,
+"xtset": null,
+"label": {
+"en": "controls",
+"zh": "controls"
+},
+"group": null
+}
+],
+"col_groups": null,
+"rows": [
+{
+"key": "treat_post",
+"eq": "",
+"term": "treat_post",
+"label": {
+"en": "Treat × Post",
+"zh": "Treat × Post"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": {
+"b": 0.020209738398021163,
+"se": 0.0068442416386686996,
+"stat": 2.952809013030732,
+"p": 0.00346289913695179,
+"ll": 0.006726997090390043,
+"ul": 0.033692479705652284,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": {
+"b": 0.02122823817794485,
+"se": 0.006988745247409273,
+"stat": 3.0374891953336194,
+"p": 0.0026502579829855277,
+"ll": 0.007460833517158469,
+"ul": 0.03499564283873123,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "size",
+"eq": "",
+"term": "size",
+"label": {
+"en": "Size",
+"zh": "Size"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": null,
+"m2": {
+"b": 0.012037220414993577,
+"se": 0.007225845708834607,
+"stat": 1.6658562748269579,
+"p": 0.0970521549307705,
+"ll": -0.0021972577879156643,
+"ul": 0.02627169861790282,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "lev",
+"eq": "",
+"term": "lev",
+"label": {
+"en": "Leverage",
+"zh": "Leverage"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": null,
+"m2": {
+"b": -0.036793794798409066,
+"se": 0.009989115178078921,
+"stat": -3.6833887829377443,
+"p": 0.000284650229103877,
+"ll": -0.056471746417949914,
+"ul": -0.017115843178868214,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "roa",
+"eq": "",
+"term": "roa",
+"label": {
+"en": "ROA",
+"zh": "ROA"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": null,
+"m2": {
+"b": 0.17971646237108177,
+"se": 0.04987208998844411,
+"stat": 3.603547844349895,
+"p": 0.00038189560374462275,
+"ll": 0.08147146704740914,
+"ul": 0.2779614576947544,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "_cons",
+"eq": "",
+"term": "_cons",
+"label": {
+"en": "Constant",
+"zh": "常数项"
+},
+"role": "cons",
+"fe_of": null,
+"est": {
+"m1": {
+"b": 0.14411982877296586,
+"se": 0.0016112485524365902,
+"stat": 89.44605632385051,
+"p": 9.691935267139244e-186,
+"ll": 0.14094576675679438,
+"ul": 0.14729389078913735,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": {
+"b": -0.12023301080572399,
+"se": 0.16303810608837474,
+"stat": -0.7374534315342925,
+"p": 0.4615700324356453,
+"ll": -0.44140820065528275,
+"ul": 0.2009421790438348,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+}
+}
+}
+],
+"eq_labels": {},
+"indicators": [
+{
+"key": "fe:firm",
+"label": {
+"en": "Firm FE",
+"zh": "Firm 固定效应"
+},
+"values": {
+"m1": true,
+"m2": true
+},
+"source": "absorb"
+},
+{
+"key": "fe:year",
+"label": {
+"en": "Year FE",
+"zh": "Year 固定效应"
+},
+"values": {
+"m1": true,
+"m2": true
+},
+"source": "absorb"
+}
+],
+"stats": [
+{
+"key": "stat:N",
+"stat": "N",
+"label": {
+"en": "Observations",
+"zh": "观测数"
+},
+"values": {
+"m1": 1920.0,
+"m2": 1839.0
+},
+"fmt": "int"
+},
+{
+"key": "stat:r2",
+"stat": "r2",
+"label": {
+"en": "R²",
+"zh": "R²"
+},
+"values": {
+"m1": 0.4165487962782799,
+"m2": 0.4288578380155508
+},
+"fmt": "dec"
+},
+{
+"key": "stat:r2_a",
+"stat": "r2_a",
+"label": {
+"en": "Adjusted R²",
+"zh": "调整 R²"
+},
+"values": {
+"m1": 0.33035714118302584,
+"m2": 0.338942510247218
+},
+"fmt": "dec"
+},
+{
+"key": "stat:r2_within",
+"stat": "r2_within",
+"label": {
+"en": "Within R²",
+"zh": "组内 R²"
+},
+"values": {
+"m1": 0.005460770715547292,
+"m2": 0.02807012863102909
+},
+"fmt": "dec"
+},
+{
+"key": "stat:N_clust",
+"stat": "N_clust",
+"label": {
+"en": "Clusters",
+"zh": "聚类数"
+},
+"values": {
+"m1": 240.0,
+"m2": 240.0
+},
+"fmt": "int"
+},
+{
+"key": "stat:F",
+"stat": "F",
+"label": {
+"en": "F",
+"zh": "F"
+},
+"values": {
+"m1": 8.719081067435525,
+"m2": 10.123205597719124
+},
+"fmt": "dec"
+},
+{
+"key": "stat:ll",
+"stat": "ll",
+"label": {
+"en": "Log likelihood",
+"zh": "对数似然"
+},
+"values": {
+"m1": 2435.1475321232356,
+"m2": 2350.742144766782
+},
+"fmt": "dec"
+}
+],
+"tests": [],
+"derived": [],
+"sample_check": {
+"n_esample": [
+1920,
+1839
+],
+"same": [
+[
+true,
+false
+],
+[
+false,
+true
+]
+],
+"intersection": [
+[
+1920,
+1839
+],
+[
+1839,
+1839
+]
+],
+"common": 1839,
+"known": [
+0,
+1
+]
+},
+"rerun_code": "* 统一样本：所有模型都用到的观测 / common sample of all models\ncapture drop _tk_common\ngenerate byte _tk_common = 1\nforeach m in baseline controls {\n    estimates restore `m'\n    quietly replace _tk_common = _tk_common * e(sample)\n}\n* 在每个模型的命令里加上 if _tk_common，重新估计并保存 / re-estimate with if _tk_common:\nreghdfe resilience treat_post if _tk_common, absorb(firm year) vce(cluster firm)\nestimates store baseline_common\nreghdfe resilience treat_post size lev roa if _tk_common, absorb(firm year) vce(cluster firm)\nestimates store controls_common",
+"default_stats": [
+"N",
+"r2",
+"r2_within"
+],
+"eform_available": false,
+"eform_default": false,
+"args": {
+"estimates": [
+"baseline",
+"controls"
+],
+"level": 95.0,
+"labels": null
+}
+},
+{
+"spec_version": 1,
+"kind": "table.models",
+"id": "golden-13",
+"recipe": "regression",
+"title": {
+"en": "Regression results",
+"zh": "回归结果"
+},
+"subtitle": {
+"en": "Dependent variable: Resilience",
+"zh": "被解释变量：Resilience"
+},
+"notes": [],
+"warnings": [],
+"provenance": {
+"session_id": "golden",
+"epoch": 1,
+"stata_version": "18",
+"data": {
+"file": null,
+"datasignature": "1920:20(72045):495221053:1957339978",
+"changed": true,
+"frame": "default",
+"N": 1920
+},
+"commands": [
+"reghdfe resilience treat_post size lev roa, absorb(firm year) vce(cluster firm)",
+"reghdfe resilience treat_post size lev roa slack, absorb(firm year) vce(cluster firm)"
+],
+"source": "estimates controls full",
+"sample": {
+"rule": "e(sample)",
+"if": null,
+"n": 1839,
+"n_range": [
+1839,
+1839
+]
+}
+},
+"level": 95.0,
+"models": [
+{
+"key": "m1",
+"estimates_name": "controls",
+"cmd": "reghdfe",
+"cmdline": "reghdfe resilience treat_post size lev roa, absorb(firm year) vce(cluster firm)",
+"title": "HDFE Linear regression",
+"depvar": {
+"name": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+}
+},
+"vce": {
+"vce": "cluster",
+"vcetype": "Robust",
+"clustvar": [
+"firm"
+],
+"n_clust": 240.0
+},
+"se_desc": {
+"en": "standard errors clustered by firm",
+"zh": "聚类到 firm 层面的稳健标准误"
+},
+"dist": "t",
+"df_r": 239.0,
+"weight": null,
+"inference": "r(table)",
+"replay_ok": true,
+"tested": true,
+"eform": null,
+"eform_default": false,
+"eqs": [],
+"N": 1839.0,
+"xtset": null,
+"label": {
+"en": "controls",
+"zh": "controls"
+},
+"group": null
+},
+{
+"key": "m2",
+"estimates_name": "full",
+"cmd": "reghdfe",
+"cmdline": "reghdfe resilience treat_post size lev roa slack, absorb(firm year) vce(cluster firm)",
+"title": "HDFE Linear regression",
+"depvar": {
+"name": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+}
+},
+"vce": {
+"vce": "cluster",
+"vcetype": "Robust",
+"clustvar": [
+"firm"
+],
+"n_clust": 240.0
+},
+"se_desc": {
+"en": "standard errors clustered by firm",
+"zh": "聚类到 firm 层面的稳健标准误"
+},
+"dist": "t",
+"df_r": 239.0,
+"weight": null,
+"inference": "r(table)",
+"replay_ok": true,
+"tested": true,
+"eform": null,
+"eform_default": false,
+"eqs": [],
+"N": 1839.0,
+"xtset": null,
+"label": {
+"en": "full",
+"zh": "full"
+},
+"group": null
+}
+],
+"col_groups": null,
+"rows": [
+{
+"key": "treat_post",
+"eq": "",
+"term": "treat_post",
+"label": {
+"en": "Treat × Post",
+"zh": "Treat × Post"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": {
+"b": 0.02122823817794485,
+"se": 0.006988745247409273,
+"stat": 3.0374891953336194,
+"p": 0.0026502579829855277,
+"ll": 0.007460833517158469,
+"ul": 0.03499564283873123,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": {
+"b": 0.02116389868693837,
+"se": 0.006998254506256982,
+"stat": 3.024168193371105,
+"p": 0.002765215718083206,
+"ll": 0.007377761362426823,
+"ul": 0.03495003601144992,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "size",
+"eq": "",
+"term": "size",
+"label": {
+"en": "Size",
+"zh": "Size"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": {
+"b": 0.012037220414993577,
+"se": 0.007225845708834607,
+"stat": 1.6658562748269579,
+"p": 0.0970521549307705,
+"ll": -0.0021972577879156643,
+"ul": 0.02627169861790282,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": {
+"b": 0.011935525285722098,
+"se": 0.0071910779394621675,
+"stat": 1.6597685891045668,
+"p": 0.09827251404820164,
+"ll": -0.002230462518244542,
+"ul": 0.026101513089688735,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "lev",
+"eq": "",
+"term": "lev",
+"label": {
+"en": "Leverage",
+"zh": "Leverage"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": {
+"b": -0.036793794798409066,
+"se": 0.009989115178078921,
+"stat": -3.6833887829377443,
+"p": 0.000284650229103877,
+"ll": -0.056471746417949914,
+"ul": -0.017115843178868214,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": {
+"b": -0.03499205509733855,
+"se": 0.010553356015436872,
+"stat": -3.3157277216985843,
+"p": 0.0010562323299106026,
+"ll": -0.05578152697681841,
+"ul": -0.014202583217858687,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "roa",
+"eq": "",
+"term": "roa",
+"label": {
+"en": "ROA",
+"zh": "ROA"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": {
+"b": 0.17971646237108177,
+"se": 0.04987208998844411,
+"stat": 3.603547844349895,
+"p": 0.00038189560374462275,
+"ll": 0.08147146704740914,
+"ul": 0.2779614576947544,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": {
+"b": 0.17992110530848682,
+"se": 0.049924506409491275,
+"stat": 3.603863478042951,
+"p": 0.0003814559567388763,
+"ll": 0.08157285281147625,
+"ul": 0.2782693578054974,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "slack",
+"eq": "",
+"term": "slack",
+"label": {
+"en": "Slack",
+"zh": "Slack"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": null,
+"m2": {
+"b": 0.00637377112124674,
+"se": 0.010436648911645877,
+"stat": 0.6107105044162673,
+"p": 0.5419715800072911,
+"ll": -0.014185794835524795,
+"ul": 0.026933337078018274,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "_cons",
+"eq": "",
+"term": "_cons",
+"label": {
+"en": "Constant",
+"zh": "常数项"
+},
+"role": "cons",
+"fe_of": null,
+"est": {
+"m1": {
+"b": -0.12023301080572399,
+"se": 0.16303810608837474,
+"stat": -0.7374534315342925,
+"p": 0.4615700324356453,
+"ll": -0.44140820065528275,
+"ul": 0.2009421790438348,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": {
+"b": -0.12100361662311634,
+"se": 0.16283087122548318,
+"stat": -0.7431245421241668,
+"p": 0.4581361154340714,
+"ll": -0.44177056634998524,
+"ul": 0.19976333310375258,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+}
+}
+}
+],
+"eq_labels": {},
+"indicators": [
+{
+"key": "fe:firm",
+"label": {
+"en": "Firm FE",
+"zh": "Firm 固定效应"
+},
+"values": {
+"m1": true,
+"m2": true
+},
+"source": "absorb"
+},
+{
+"key": "fe:year",
+"label": {
+"en": "Year FE",
+"zh": "Year 固定效应"
+},
+"values": {
+"m1": true,
+"m2": true
+},
+"source": "absorb"
+}
+],
+"stats": [
+{
+"key": "stat:N",
+"stat": "N",
+"label": {
+"en": "Observations",
+"zh": "观测数"
+},
+"values": {
+"m1": 1839.0,
+"m2": 1839.0
+},
+"fmt": "int"
+},
+{
+"key": "stat:r2",
+"stat": "r2",
+"label": {
+"en": "R²",
+"zh": "R²"
+},
+"values": {
+"m1": 0.4288578380155508,
+"m2": 0.4290031201722274
+},
+"fmt": "dec"
+},
+{
+"key": "stat:r2_a",
+"stat": "r2_a",
+"label": {
+"en": "Adjusted R²",
+"zh": "调整 R²"
+},
+"values": {
+"m1": 0.338942510247218,
+"m2": 0.33869422487495526
+},
+"fmt": "dec"
+},
+{
+"key": "stat:r2_within",
+"stat": "r2_within",
+"label": {
+"en": "Within R²",
+"zh": "组内 R²"
+},
+"values": {
+"m1": 0.02807012863102909,
+"m2": 0.028317359666049202
+},
+"fmt": "dec"
+},
+{
+"key": "stat:N_clust",
+"stat": "N_clust",
+"label": {
+"en": "Clusters",
+"zh": "聚类数"
+},
+"values": {
+"m1": 240.0,
+"m2": 240.0
+},
+"fmt": "int"
+},
+{
+"key": "stat:F",
+"stat": "F",
+"label": {
+"en": "F",
+"zh": "F"
+},
+"values": {
+"m1": 10.123205597719124,
+"m2": 8.126142218063242
+},
+"fmt": "dec"
+},
+{
+"key": "stat:ll",
+"stat": "ll",
+"label": {
+"en": "Log likelihood",
+"zh": "对数似然"
+},
+"values": {
+"m1": 2350.742144766782,
+"m2": 2350.976068901926
+},
+"fmt": "dec"
+}
+],
+"tests": [],
+"derived": [],
+"sample_check": {
+"n_esample": [
+1839,
+1839
+],
+"same": [
+[
+true,
+true
+],
+[
+true,
+true
+]
+],
+"intersection": [
+[
+1839,
+1839
+],
+[
+1839,
+1839
+]
+],
+"common": 1839,
+"known": [
+0,
+1
+]
+},
+"rerun_code": null,
+"default_stats": [
+"N",
+"r2",
+"r2_within"
+],
+"eform_available": false,
+"eform_default": false,
+"args": {
+"estimates": [
+"controls",
+"full"
+],
+"level": 95.0,
+"labels": null
+}
+},
+{
+"spec_version": 1,
+"kind": "table.models",
+"id": "golden-14",
+"recipe": "regression",
+"title": {
+"en": "Regression results",
+"zh": "回归结果"
+},
+"subtitle": {
+"en": "Dependent variable: Resilience",
+"zh": "被解释变量：Resilience"
+},
+"notes": [],
+"warnings": [],
+"provenance": {
+"session_id": "golden",
+"epoch": 1,
+"stata_version": "18",
+"data": {
+"file": null,
+"datasignature": "1920:20(103470):931033911:1665724486",
+"changed": true,
+"frame": "default",
+"N": 1920
+},
+"commands": [
+"reghdfe resilience treat_post, absorb(firm year) vce(cluster firm)"
+],
+"source": "estimates baseline",
+"sample": {
+"rule": "e(sample)",
+"if": null,
+"n": 1920,
+"n_range": [
+1920,
+1920
+]
+}
+},
+"level": 95.0,
+"models": [
+{
+"key": "m1",
+"estimates_name": "baseline",
+"cmd": "reghdfe",
+"cmdline": "reghdfe resilience treat_post, absorb(firm year) vce(cluster firm)",
+"title": "HDFE Linear regression",
+"depvar": {
+"name": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+}
+},
+"vce": {
+"vce": "cluster",
+"vcetype": "Robust",
+"clustvar": [
+"firm"
+],
+"n_clust": 240.0
+},
+"se_desc": {
+"en": "standard errors clustered by firm",
+"zh": "聚类到 firm 层面的稳健标准误"
+},
+"dist": "t",
+"df_r": 239.0,
+"weight": null,
+"inference": "r(table)",
+"replay_ok": true,
+"tested": true,
+"eform": null,
+"eform_default": false,
+"eqs": [],
+"N": 1920.0,
+"xtset": null,
+"label": {
+"en": "baseline",
+"zh": "baseline"
+},
+"group": null
+}
+],
+"col_groups": null,
+"rows": [
+{
+"key": "treat_post",
+"eq": "",
+"term": "treat_post",
+"label": {
+"en": "Treat × Post",
+"zh": "Treat × Post"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": {
+"b": 0.020209738398021163,
+"se": 0.0068442416386686996,
+"stat": 2.952809013030732,
+"p": 0.00346289913695179,
+"ll": 0.006726997090390043,
+"ul": 0.033692479705652284,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "_cons",
+"eq": "",
+"term": "_cons",
+"label": {
+"en": "Constant",
+"zh": "常数项"
+},
+"role": "cons",
+"fe_of": null,
+"est": {
+"m1": {
+"b": 0.14411982877296586,
+"se": 0.0016112485524365902,
+"stat": 89.44605632385051,
+"p": 9.691935267139244e-186,
+"ll": 0.14094576675679438,
+"ul": 0.14729389078913735,
+"df": 239.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+}
+}
+}
+],
+"eq_labels": {},
+"indicators": [
+{
+"key": "fe:firm",
+"label": {
+"en": "Firm FE",
+"zh": "Firm 固定效应"
+},
+"values": {
+"m1": true
+},
+"source": "absorb"
+},
+{
+"key": "fe:year",
+"label": {
+"en": "Year FE",
+"zh": "Year 固定效应"
+},
+"values": {
+"m1": true
+},
+"source": "absorb"
+}
+],
+"stats": [
+{
+"key": "stat:N",
+"stat": "N",
+"label": {
+"en": "Observations",
+"zh": "观测数"
+},
+"values": {
+"m1": 1920.0
+},
+"fmt": "int"
+},
+{
+"key": "stat:r2",
+"stat": "r2",
+"label": {
+"en": "R²",
+"zh": "R²"
+},
+"values": {
+"m1": 0.4165487962782799
+},
+"fmt": "dec"
+},
+{
+"key": "stat:r2_a",
+"stat": "r2_a",
+"label": {
+"en": "Adjusted R²",
+"zh": "调整 R²"
+},
+"values": {
+"m1": 0.33035714118302584
+},
+"fmt": "dec"
+},
+{
+"key": "stat:r2_within",
+"stat": "r2_within",
+"label": {
+"en": "Within R²",
+"zh": "组内 R²"
+},
+"values": {
+"m1": 0.005460770715547292
+},
+"fmt": "dec"
+},
+{
+"key": "stat:N_clust",
+"stat": "N_clust",
+"label": {
+"en": "Clusters",
+"zh": "聚类数"
+},
+"values": {
+"m1": 240.0
+},
+"fmt": "int"
+},
+{
+"key": "stat:F",
+"stat": "F",
+"label": {
+"en": "F",
+"zh": "F"
+},
+"values": {
+"m1": 8.719081067435525
+},
+"fmt": "dec"
+},
+{
+"key": "stat:ll",
+"stat": "ll",
+"label": {
+"en": "Log likelihood",
+"zh": "对数似然"
+},
+"values": {
+"m1": 2435.1475321232356
+},
+"fmt": "dec"
+}
+],
+"tests": [],
+"derived": [],
+"sample_check": {
+"n_esample": [
+1920
+],
+"same": [
+[
+true
+]
+],
+"intersection": [
+[
+1920
+]
+],
+"common": 1920,
+"known": [
+0
+]
+},
+"rerun_code": null,
+"default_stats": [
+"N",
+"r2",
+"r2_within"
+],
+"eform_available": false,
+"eform_default": false,
+"args": {
+"estimates": [
+"baseline"
+],
+"level": 95.0,
+"labels": null
+}
+},
+{
+"spec_version": 1,
+"kind": "table.models",
+"id": "golden-15",
+"recipe": "regression",
+"title": {
+"en": "Regression results",
+"zh": "回归结果"
+},
+"subtitle": null,
+"notes": [
+{
+"en": "Column (3) (heckman) has several equations; they are shown as separate blocks.",
+"zh": "第 (3) 列（heckman）有多个方程，分块显示。"
+}
+],
+"warnings": [
+{
+"code": "sample_differs",
+"en": "The columns use different estimation samples (e(sample) compared row by row; common sample: 1,839 observations). Copy the re-estimation code to fit all models on the common sample.",
+"zh": "各列的估计样本不同（逐行比较 e(sample)；共同样本 1,839 个观测）。可以复制重新估计的代码，在统一样本上重跑所有模型。"
+},
+{
+"code": "vce_differs",
+"en": "The columns use different kinds of standard errors (see the notes).",
+"zh": "各列的标准误类型不同（见注释）。"
+}
+],
+"provenance": {
+"session_id": "golden",
+"epoch": 1,
+"stata_version": "18",
+"data": {
+"file": null,
+"datasignature": "1920:20(102557):952434113:2008062190",
+"changed": true,
+"frame": "default",
+"N": 1920
+},
+"commands": [
+"regress resilience treat_post size lev i.year i.soe, vce(robust)",
+"logit high treat_post size lev, or",
+"heckman resilience size lev, select(soe = size roa)"
+],
+"source": "estimates ols lgt hk",
+"sample": {
+"rule": "e(sample)",
+"if": null,
+"n": null,
+"n_range": [
+1854,
+1881
+]
+}
+},
+"level": 95.0,
+"models": [
+{
+"key": "m1",
+"estimates_name": "ols",
+"cmd": "regress",
+"cmdline": "regress resilience treat_post size lev i.year i.soe, vce(robust)",
+"title": "Linear regression",
+"depvar": {
+"name": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+}
+},
+"vce": {
+"vce": "robust",
+"vcetype": "Robust",
+"clustvar": null,
+"n_clust": null
+},
+"se_desc": {
+"en": "robust standard errors",
+"zh": "稳健标准误"
+},
+"dist": "t",
+"df_r": 1842.0,
+"weight": null,
+"inference": "r(table)",
+"replay_ok": true,
+"tested": true,
+"eform": null,
+"eform_default": false,
+"eqs": [],
+"N": 1854.0,
+"xtset": null,
+"label": {
+"en": "ols",
+"zh": "ols"
+},
+"group": null
+},
+{
+"key": "m2",
+"estimates_name": "lgt",
+"cmd": "logit",
+"cmdline": "logit high treat_post size lev, or",
+"title": "Logistic regression",
+"depvar": {
+"name": "high",
+"label": {
+"en": "high",
+"zh": "high"
+}
+},
+"vce": {
+"vce": "oim",
+"vcetype": "",
+"clustvar": null,
+"n_clust": null
+},
+"se_desc": {
+"en": "standard errors",
+"zh": "标准误"
+},
+"dist": "z",
+"df_r": null,
+"weight": null,
+"inference": "r(table)",
+"replay_ok": true,
+"tested": true,
+"eform": "OR",
+"eform_default": true,
+"eqs": [],
+"N": 1854.0,
+"xtset": null,
+"label": {
+"en": "lgt",
+"zh": "lgt"
+},
+"group": null
+},
+{
+"key": "m3",
+"estimates_name": "hk",
+"cmd": "heckman",
+"cmdline": "heckman resilience size lev, select(soe = size roa)",
+"title": "Heckman selection model",
+"depvar": {
+"name": "resilience",
+"label": {
+"en": "Resilience",
+"zh": "Resilience"
+}
+},
+"vce": {
+"vce": "oim",
+"vcetype": "",
+"clustvar": null,
+"n_clust": null
+},
+"se_desc": {
+"en": "standard errors",
+"zh": "标准误"
+},
+"dist": "z",
+"df_r": null,
+"weight": null,
+"inference": "r(table)",
+"replay_ok": true,
+"tested": true,
+"eform": null,
+"eform_default": false,
+"eqs": [
+"soe",
+"/"
+],
+"N": 1881.0,
+"xtset": null,
+"label": {
+"en": "hk",
+"zh": "hk"
+},
+"group": null
+}
+],
+"col_groups": null,
+"rows": [
+{
+"key": "treat_post",
+"eq": "",
+"term": "treat_post",
+"label": {
+"en": "Treat × Post",
+"zh": "Treat × Post"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": {
+"b": 0.02271180976996074,
+"se": 0.005625786355097359,
+"stat": 4.037090699219717,
+"p": 5.633547783206087e-05,
+"ll": 0.011678221120699403,
+"ul": 0.03374539841922208,
+"df": 1842.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": {
+"b": 0.636048371141003,
+"se": 0.11328433622430241,
+"stat": 5.6146188638262435,
+"p": 1.969959736597388e-08,
+"ll": 0.4140151521288441,
+"ul": 0.8580815901531619,
+"df": null,
+"dist": "z",
+"omitted": null,
+"source": "r(table)",
+"eb": 1.8890014783728386,
+"ese": 0.21399427860419296,
+"ell": 1.5128800500641708,
+"eul": 2.3586315287477113
+},
+"m3": null
+}
+},
+{
+"key": "size",
+"eq": "",
+"term": "size",
+"label": {
+"en": "Size",
+"zh": "Size"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": {
+"b": 0.01040525121156209,
+"se": 0.0016065963061746061,
+"stat": 6.476581062443473,
+"p": 1.2003730743113613e-10,
+"ll": 0.007254309876633534,
+"ul": 0.013556192546490646,
+"df": 1842.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": {
+"b": 0.223748258309058,
+"se": 0.038507282324030154,
+"stat": 5.810544001164937,
+"p": 6.227016301579152e-09,
+"ll": 0.14827537181144307,
+"ul": 0.29922114480667295,
+"df": null,
+"dist": "z",
+"omitted": null,
+"source": "r(table)",
+"eb": 1.2507561123337283,
+"ese": 0.048163218736141246,
+"ell": 1.1598322374963923,
+"eul": 1.3488078723497698
+},
+"m3": {
+"b": 0.013853869409336207,
+"se": 0.0029302180547270793,
+"stat": 4.727931215558139,
+"p": 2.268189911829644e-06,
+"ll": 0.008110747555222116,
+"ul": 0.019596991263450297,
+"df": null,
+"dist": "z",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "lev",
+"eq": "",
+"term": "lev",
+"label": {
+"en": "Leverage",
+"zh": "Leverage"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": {
+"b": -0.033481163929302823,
+"se": 0.010530985289382497,
+"stat": -3.179300227782015,
+"p": 0.0015008409862634973,
+"ll": -0.05413508720692398,
+"ul": -0.012827240651681664,
+"df": 1842.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": {
+"b": -0.6539396217290862,
+"se": 0.23910535037315903,
+"stat": -2.734943491262397,
+"p": 0.006239098580261415,
+"ll": -1.1225774969713085,
+"ul": -0.18530174648686376,
+"df": null,
+"dist": "z",
+"omitted": null,
+"source": "r(table)",
+"eb": 0.5199931597973297,
+"ese": 0.1243331466649866,
+"ell": 0.3254398923284,
+"eul": 0.8308535388868646
+},
+"m3": {
+"b": 0.009899492229578631,
+"se": 0.017883468770539063,
+"stat": 0.5535554850458818,
+"p": 0.5798830980811938,
+"ll": -0.025151462479324732,
+"ul": 0.04495044693848199,
+"df": null,
+"dist": "z",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "2015b.year",
+"eq": "",
+"term": "2015b.year",
+"label": {
+"en": "Year = 2015",
+"zh": "Year = 2015"
+},
+"role": "coef",
+"fe_of": "year",
+"est": {
+"m1": {
+"b": 0.0,
+"se": 0.0,
+"stat": null,
+"p": null,
+"ll": null,
+"ul": null,
+"df": 1842.0,
+"dist": "t",
+"omitted": "base",
+"source": "e(b)/e(V)"
+},
+"m2": null,
+"m3": null
+}
+},
+{
+"key": "2016.year",
+"eq": "",
+"term": "2016.year",
+"label": {
+"en": "Year = 2016",
+"zh": "Year = 2016"
+},
+"role": "coef",
+"fe_of": "year",
+"est": {
+"m1": {
+"b": 0.008342130324122048,
+"se": 0.007831535823623578,
+"stat": 1.0651972374254202,
+"p": 0.28692628815715704,
+"ll": -0.00701749041432337,
+"ul": 0.023701751062567465,
+"df": 1842.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": null,
+"m3": null
+}
+},
+{
+"key": "2017.year",
+"eq": "",
+"term": "2017.year",
+"label": {
+"en": "Year = 2017",
+"zh": "Year = 2017"
+},
+"role": "coef",
+"fe_of": "year",
+"est": {
+"m1": {
+"b": 0.0039803932500911765,
+"se": 0.007926069884910543,
+"stat": 0.502190027073689,
+"p": 0.6155938822359193,
+"ll": -0.011564632670802977,
+"ul": 0.019525419170985332,
+"df": 1842.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": null,
+"m3": null
+}
+},
+{
+"key": "2018.year",
+"eq": "",
+"term": "2018.year",
+"label": {
+"en": "Year = 2018",
+"zh": "Year = 2018"
+},
+"role": "coef",
+"fe_of": "year",
+"est": {
+"m1": {
+"b": 0.02217762310541146,
+"se": 0.008215045336186265,
+"stat": 2.6996349013098877,
+"p": 0.007005043896850348,
+"ll": 0.00606584330197393,
+"ul": 0.038289402908848996,
+"df": 1842.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": null,
+"m3": null
+}
+},
+{
+"key": "2019.year",
+"eq": "",
+"term": "2019.year",
+"label": {
+"en": "Year = 2019",
+"zh": "Year = 2019"
+},
+"role": "coef",
+"fe_of": "year",
+"est": {
+"m1": {
+"b": 0.020913308883247998,
+"se": 0.008180204182607774,
+"stat": 2.5565754125933107,
+"p": 0.0106503870382888,
+"ll": 0.004869861386155961,
+"ul": 0.03695675638034003,
+"df": 1842.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": null,
+"m3": null
+}
+},
+{
+"key": "2020.year",
+"eq": "",
+"term": "2020.year",
+"label": {
+"en": "Year = 2020",
+"zh": "Year = 2020"
+},
+"role": "coef",
+"fe_of": "year",
+"est": {
+"m1": {
+"b": 0.029519674944316114,
+"se": 0.008101821780175935,
+"stat": 3.6435848313211205,
+"p": 0.0002763118796210805,
+"ll": 0.01362995514521783,
+"ul": 0.0454093947434144,
+"df": 1842.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": null,
+"m3": null
+}
+},
+{
+"key": "2021.year",
+"eq": "",
+"term": "2021.year",
+"label": {
+"en": "Year = 2021",
+"zh": "Year = 2021"
+},
+"role": "coef",
+"fe_of": "year",
+"est": {
+"m1": {
+"b": 0.026409596666131654,
+"se": 0.00806075786288177,
+"stat": 3.2763168321607496,
+"p": 0.0010712438443562832,
+"ll": 0.010600413585485285,
+"ul": 0.042218779746778026,
+"df": 1842.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": null,
+"m3": null
+}
+},
+{
+"key": "2022.year",
+"eq": "",
+"term": "2022.year",
+"label": {
+"en": "Year = 2022",
+"zh": "Year = 2022"
+},
+"role": "coef",
+"fe_of": "year",
+"est": {
+"m1": {
+"b": 0.03814708041912811,
+"se": 0.008625331269185016,
+"stat": 4.422680037277283,
+"p": 1.031760637774927e-05,
+"ll": 0.021230626223961338,
+"ul": 0.055063534614294876,
+"df": 1842.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": null,
+"m3": null
+}
+},
+{
+"key": "0b.soe",
+"eq": "",
+"term": "0b.soe",
+"label": {
+"en": "SOE = Non-SOE",
+"zh": "SOE = Non-SOE"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": {
+"b": 0.0,
+"se": 0.0,
+"stat": null,
+"p": null,
+"ll": null,
+"ul": null,
+"df": 1842.0,
+"dist": "t",
+"omitted": "base",
+"source": "e(b)/e(V)"
+},
+"m2": null,
+"m3": null
+}
+},
+{
+"key": "1.soe",
+"eq": "",
+"term": "1.soe",
+"label": {
+"en": "SOE = SOE",
+"zh": "SOE = SOE"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": {
+"b": 0.0015636373671536422,
+"se": 0.004171406065581379,
+"stat": 0.37484659670400955,
+"p": 0.7078177093102787,
+"ll": -0.006617544020041444,
+"ul": 0.009744818754348728,
+"df": 1842.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": null,
+"m3": null
+}
+},
+{
+"key": "_cons",
+"eq": "",
+"term": "_cons",
+"label": {
+"en": "Constant",
+"zh": "常数项"
+},
+"role": "cons",
+"fe_of": null,
+"est": {
+"m1": {
+"b": -0.09564257318896094,
+"se": 0.03599789209041892,
+"stat": -2.6568937133520896,
+"p": 0.007954538982881149,
+"ll": -0.16624353605814318,
+"ul": -0.02504161031977871,
+"df": 1842.0,
+"dist": "t",
+"omitted": null,
+"source": "r(table)"
+},
+"m2": {
+"b": -4.9540256810815135,
+"se": 0.8581427127391551,
+"stat": -5.772962477614561,
+"p": 7.78897916420492e-09,
+"ll": -6.635954491645759,
+"ul": -3.2720968705172684,
+"df": null,
+"dist": "z",
+"omitted": null,
+"source": "r(table)",
+"eb": 0.007054950704035921,
+"ese": 0.006054154535402397,
+"ell": 0.00131232554340207,
+"eul": 0.03792681601498608
+},
+"m3": {
+"b": -0.09392414031488945,
+"se": 0.06419874349437964,
+"stat": -1.4630214736696858,
+"p": 0.14346150318554077,
+"ll": -0.21975136541659862,
+"ul": 0.03190308478681973,
+"df": null,
+"dist": "z",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "soe:size",
+"eq": "soe",
+"term": "size",
+"label": {
+"en": "Size",
+"zh": "Size"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": null,
+"m2": null,
+"m3": {
+"b": -0.04496540040616117,
+"se": 0.023359880949271376,
+"stat": -1.9248985259731684,
+"p": 0.054242054366517196,
+"ll": -0.09074992574987639,
+"ul": 0.0008191249375540527,
+"df": null,
+"dist": "z",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "soe:roa",
+"eq": "soe",
+"term": "roa",
+"label": {
+"en": "ROA",
+"zh": "ROA"
+},
+"role": "coef",
+"fe_of": null,
+"est": {
+"m1": null,
+"m2": null,
+"m3": {
+"b": 1.7121233747604532,
+"se": 0.7877028311732768,
+"stat": 2.1735650895278105,
+"p": 0.02973781259729152,
+"ll": 0.16825419514059625,
+"ul": 3.25599255438031,
+"df": null,
+"dist": "z",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "soe:_cons",
+"eq": "soe",
+"term": "_cons",
+"label": {
+"en": "Constant",
+"zh": "常数项"
+},
+"role": "cons",
+"fe_of": null,
+"est": {
+"m1": null,
+"m2": null,
+"m3": {
+"b": 0.508575744950409,
+"se": 0.5315388565574491,
+"stat": 0.9567988091110358,
+"p": 0.3386688134636218,
+"ll": -0.5332212702857931,
+"ul": 1.5503727601866113,
+"df": null,
+"dist": "z",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "/:athrho",
+"eq": "/",
+"term": "athrho",
+"label": {
+"en": "athrho",
+"zh": "athrho"
+},
+"role": "aux",
+"fe_of": null,
+"est": {
+"m1": null,
+"m2": null,
+"m3": {
+"b": -0.7869580628723352,
+"se": 0.2750656891119889,
+"stat": -2.8609822817702897,
+"p": 0.004223306541697935,
+"ll": -1.3260769069145246,
+"ul": -0.2478392188301457,
+"df": null,
+"dist": "z",
+"omitted": null,
+"source": "r(table)"
+}
+}
+},
+{
+"key": "/:lnsigma",
+"eq": "/",
+"term": "lnsigma",
+"label": {
+"en": "lnsigma",
+"zh": "lnsigma"
+},
+"role": "aux",
+"fe_of": null,
+"est": {
+"m1": null,
+"m2": null,
+"m3": {
+"b": -2.270241942461424,
+"se": 0.11249418200691196,
+"stat": -20.180972046376,
+"p": 1.4388871391921463e-90,
+"ll": -2.490726487665265,
+"ul": -2.049757397257583,
+"df": null,
+"dist": "z",
+"omitted": null,
+"source": "r(table)"
+}
+}
+}
+],
+"eq_labels": {
+"soe": {
+"en": "soe",
+"zh": "soe"
+},
+"/": {
+"en": "Ancillary parameters",
+"zh": "辅助参数"
+}
+},
+"indicators": [
+{
+"key": "fe:year",
+"label": {
+"en": "Year FE",
+"zh": "Year 固定效应"
+},
+"values": {
+"m1": true,
+"m2": false,
+"m3": false
+},
+"source": "factor"
+}
+],
+"stats": [
+{
+"key": "stat:N",
+"stat": "N",
+"label": {
+"en": "Observations",
+"zh": "观测数"
+},
+"values": {
+"m1": 1854.0,
+"m2": 1854.0,
+"m3": 1881.0
+},
+"fmt": "int"
+},
+{
+"key": "stat:r2",
+"stat": "r2",
+"label": {
+"en": "R²",
+"zh": "R²"
+},
+"values": {
+"m1": 0.07374110420110636,
+"m2": null,
+"m3": null
+},
+"fmt": "dec"
+},
+{
+"key": "stat:r2_a",
+"stat": "r2_a",
+"label": {
+"en": "Adjusted R²",
+"zh": "调整 R²"
+},
+"values": {
+"m1": 0.06820969928591214,
+"m2": null,
+"m3": null
+},
+"fmt": "dec"
+},
+{
+"key": "stat:r2_p",
+"stat": "r2_p",
+"label": {
+"en": "Pseudo R²",
+"zh": "伪 R²"
+},
+"values": {
+"m1": null,
+"m2": 0.027771828680754007,
+"m3": null
+},
+"fmt": "dec"
+},
+{
+"key": "stat:F",
+"stat": "F",
+"label": {
+"en": "F",
+"zh": "F"
+},
+"values": {
+"m1": 13.576629564728536,
+"m2": null,
+"m3": null
+},
+"fmt": "dec"
+},
+{
+"key": "stat:chi2",
+"stat": "chi2",
+"label": {
+"en": "χ²",
+"zh": "χ²"
+},
+"values": {
+"m1": null,
+"m2": 71.35244334732079,
+"m3": 24.248505837294683
+},
+"fmt": "dec"
+},
+{
+"key": "stat:ll",
+"stat": "ll",
+"label": {
+"en": "Log likelihood",
+"zh": "对数似然"
+},
+"values": {
+"m1": 1925.8261024173542,
+"m2": -1248.9428822308737,
+"m3": -541.2992569896126
+},
+"fmt": "dec"
+}
+],
+"tests": [],
+"derived": [
+{
+"model": "m3",
+"key": "_diparm1:rho",
+"label": {
+"en": "rho",
+"zh": "rho"
+},
+"expr": "_diparm1:rho",
+"source": "r(table)",
+"est": {
+"b": -0.6566823330696692,
+"se": 0.15644864807983536,
+"stat": null,
+"p": null,
+"ll": -0.8682872312697856,
+"ul": -0.24288642368934868,
+"df": null,
+"dist": "z",
+"omitted": null,
+"source": "r(table)"
+}
+},
+{
+"model": "m3",
+"key": "_diparm1:sigma",
+"label": {
+"en": "sigma",
+"zh": "sigma"
+},
+"expr": "_diparm1:sigma",
+"source": "r(table)",
+"est": {
+"b": 0.10328718750346084,
+"se": 0.011619207669996367,
+"stat": null,
+"p": null,
+"ll": 0.08284975538112138,
+"ul": 0.12876613881718238,
+"df": null,
+"dist": "z",
+"omitted": null,
+"source": "r(table)"
+}
+},
+{
+"model": "m3",
+"key": "_diparm1:lambda",
+"label": {
+"en": "lambda",
+"zh": "lambda"
+},
+"expr": "_diparm1:lambda",
+"source": "r(table)",
+"est": {
+"b": -0.06782687126597704,
+"se": 0.023621536943784566,
+"stat": null,
+"p": null,
+"ll": -0.11412423293527713,
+"ul": -0.02152950959667696,
+"df": null,
+"dist": "z",
+"omitted": null,
+"source": "r(table)"
+}
+}
+],
+"sample_check": {
+"n_esample": [
+1854,
+1854,
+1881
+],
+"same": [
+[
+true,
+true,
+false
+],
+[
+true,
+true,
+false
+],
+[
+false,
+false,
+true
+]
+],
+"intersection": [
+[
+1854,
+1854,
+1839
+],
+[
+1854,
+1854,
+1839
+],
+[
+1839,
+1839,
+1881
+]
+],
+"common": 1839,
+"known": [
+0,
+1,
+2
+]
+},
+"rerun_code": "* 统一样本：所有模型都用到的观测 / common sample of all models\ncapture drop _tk_common\ngenerate byte _tk_common = 1\nforeach m in ols lgt hk {\n    estimates restore `m'\n    quietly replace _tk_common = _tk_common * e(sample)\n}\n* 在每个模型的命令里加上 if _tk_common，重新估计并保存 / re-estimate with if _tk_common:\nregress resilience treat_post size lev i.year i.soe if _tk_common, vce(robust)\nestimates store ols_common\nlogit high treat_post size lev if _tk_common, or\nestimates store lgt_common\nheckman resilience size lev if _tk_common, select(soe = size roa)\nestimates store hk_common",
+"default_stats": [
+"N",
+"r2",
+"r2_p"
+],
+"eform_available": true,
+"eform_default": false,
+"args": {
+"estimates": [
+"ols",
+"lgt",
+"hk"
+],
+"level": 95.0,
+"labels": null
+}
+}
+]

@@ -1,0 +1,23 @@
+/* stata-apps Design System: base (reset, type, focus). Tokens: ./tokens.css. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); }
+body { font: var(--fs-body)/var(--lh) var(--font); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+.num, table, .kv dd { font-variant-numeric: tabular-nums; }
+.mono { font-family: var(--font-mono); font-size: 0.94em; letter-spacing: -0.01em; }
+.hint, .muted { color: var(--text-3); font-size: var(--fs-sm); }
+.small { font-size: var(--fs-sm); }
+.warn-text { color: var(--warn); }
+.ok { color: var(--ok); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+h1, h2, h3 { margin: 0; }
+p { margin: 0 0 var(--sp-1); }
+ul { margin: 0; padding-left: 18px; }
+.icon { flex: none; display: inline-block; vertical-align: -3px; }
+
+/* focus: always visible for keyboard users (2 px ring in the accent colour) */
+:focus { outline: none; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: var(--r-sm); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0ms !important; transition-duration: 0ms !important; }
+}

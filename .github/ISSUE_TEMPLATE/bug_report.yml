@@ -1,0 +1,46 @@
+name: Bug report
+description: Something does not work as documented
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do not report security vulnerabilities here; see SECURITY.md.
+        Remove any personal data (paths, names, licence details) from logs before pasting.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Ideally with one of the datasets in tests/data or sysuse auto.
+  - type: input
+    id: client
+    attributes:
+      label: MCP client
+      placeholder: Claude Desktop 1.x / Claude Code / Codex / other
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Panel mode
+      options: [Embedded card (MCP Apps), Companion browser, Mock demo, Not panel-related]
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Output of `stata-apps doctor`
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs (optional)
+      description: Server stderr or STATA_APPS_LOG_FILE excerpt.
+      render: text

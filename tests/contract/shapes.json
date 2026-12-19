@@ -1,0 +1,2350 @@
+{
+ "critical_value": {
+  "df": "number",
+  "dist": "string",
+  "engine": "string",
+  "epoch": "number",
+  "level": "number",
+  "session_id": "string",
+  "status": "string",
+  "t_crit": "number",
+  "worker_alive": "bool"
+ },
+ "es_estimate": {
+  "N": "number",
+  "N_clust": "number",
+  "coefficients": {
+   "[]": [
+    {
+     "binned": "bool",
+     "ci_high": "number",
+     "ci_low": "number",
+     "coef": "number",
+     "definition": "string",
+     "n_obs_in_sample": "number",
+     "n_obs_with_dummy": "number",
+     "omitted": "bool",
+     "rel_time": "number",
+     "se": "number",
+     "var": "string"
+    }
+   ]
+  },
+  "command": "string",
+  "construction": {
+   "base": "number",
+   "cohorts": {
+    "[]": [
+     "number"
+    ]
+   },
+   "dropped_missing_id_or_time": "number",
+   "dummies": {
+    "-2": "string",
+    "-3": "string",
+    "-4": "string",
+    "-5": "string",
+    "0": "string",
+    "1": "string",
+    "2": "string",
+    "3": "string",
+    "4": "string",
+    "5": "string"
+   },
+   "endpoint_rule": "string",
+   "endpoints": "string",
+   "n_trimmed": "number",
+   "never_treated_rule": "string",
+   "rel_range_in_data": {
+    "[]": [
+     "number"
+    ]
+   },
+   "rel_time": "string"
+  },
+  "controls": {
+   "x": {
+    "coef": "number",
+    "omitted": "bool",
+    "se": "number"
+   }
+  },
+  "df_r": "number",
+  "epoch": "number",
+  "identification": {
+   "extra_normalized_periods": {
+    "[]": []
+   },
+   "never_treated_in_sample": "bool",
+   "status": "string"
+  },
+  "inference": {
+   "N_clust": "number",
+   "N_clust_by_var": "null",
+   "clustvar": "string",
+   "df_r": "number",
+   "dist": "string",
+   "level": "number",
+   "note": "string",
+   "t_crit": "number",
+   "vce": "string",
+   "vcetype": "string"
+  },
+  "label": "null",
+  "level": "number",
+  "n_base_period_obs": "number",
+  "n_trimmed": "number",
+  "n_units_never_treated": "number",
+  "n_units_never_treated_in_sample": "number",
+  "n_units_treated": "number",
+  "num_singletons": "number",
+  "omitted_periods": {
+   "[]": []
+  },
+  "omitted_reasons": {},
+  "plot_allowed": "bool",
+  "pretrend_status": "string",
+  "pretrend_test": {
+   "F": "number",
+   "alpha": "number",
+   "df": "number",
+   "df_r": "number",
+   "note": "string",
+   "p": "number",
+   "rel_times": {
+    "[]": [
+     "number"
+    ]
+   },
+   "significant": "bool",
+   "vars": {
+    "[]": [
+     "string"
+    ]
+   }
+  },
+  "pretrend_unavailable_reason": "null",
+  "r2": "number",
+  "reghdfe_output": "string",
+  "sample": {
+   "compare": {},
+   "hash": "string",
+   "key": "string",
+   "n": "number",
+   "token": "null"
+  },
+  "sample_composition": {
+   "base_period_obs": "number",
+   "never_treated_obs": "number",
+   "never_treated_obs_available": "number",
+   "reference_other_treated": "number",
+   "treated_obs": "number"
+  },
+  "sample_mode": "string",
+  "session_id": "string",
+  "spec": {
+   "absorb": {
+    "[]": [
+     "string"
+    ]
+   },
+   "base": "number",
+   "cluster": {
+    "[]": [
+     "string"
+    ]
+   },
+   "controls": {
+    "[]": [
+     "string"
+    ]
+   },
+   "endpoints": "string",
+   "first_treat": "string",
+   "id": "string",
+   "label": "null",
+   "lag_max": "number",
+   "lead_min": "number",
+   "level": "number",
+   "outcome": "string",
+   "time": "string",
+   "treat": "null"
+  },
+  "stata_command": "string",
+  "status": "string",
+  "t_crit": "number",
+  "warnings": {
+   "[]": [
+    "{\"code\": \"string\", \"detail\": {\"alpha\": \"number\", \"p\": \"number\"}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+    "{\"code\": \"string\", \"detail\": {\"cohorts\": {\"[]\": [\"number\"]}}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+    "{\"code\": \"string\", \"detail\": {\"n_obs\": \"number\"}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+    "{\"code\": \"string\", \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}"
+   ]
+  },
+  "withheld": "bool"
+ },
+ "history": {
+  "baseline": {
+   "args": {
+    "absorb": {
+     "[]": [
+      "string"
+     ]
+    },
+    "allow_underidentified": "bool",
+    "base": "number",
+    "cluster": {
+     "[]": [
+      "string"
+     ]
+    },
+    "compare_to": {
+     "[]": []
+    },
+    "controls": {
+     "[]": []
+    },
+    "endpoints": "string",
+    "first_treat": "string",
+    "id": "string",
+    "lag_max": "number",
+    "lead_min": "number",
+    "level": "number",
+    "outcome": "string",
+    "sample_token": "string",
+    "time": "string",
+    "treat": "null"
+   },
+   "entry": {
+    "N": "number",
+    "N_clust": "number",
+    "allow_underidentified": "bool",
+    "at": "string",
+    "epoch": "number",
+    "identification": "string",
+    "job_id": "string",
+    "kind": "string",
+    "open_id": "string",
+    "pretrend_p": "number",
+    "roles": {
+     "first_treat": "string",
+     "id": "string",
+     "outcome": "string",
+     "time": "string",
+     "treat": "null"
+    },
+    "sample_hash": "string",
+    "seq": "number",
+    "spec": {
+     "absorb": {
+      "[]": [
+       "string"
+      ]
+     },
+     "base": "number",
+     "cluster": {
+      "[]": [
+       "string"
+      ]
+     },
+     "controls": {
+      "[]": []
+     },
+     "endpoints": "string",
+     "lag_max": "number",
+     "lead_min": "number"
+    },
+    "withheld": "bool"
+   },
+   "epoch": "number",
+   "job_id": "string",
+   "pinned_at": "string",
+   "result": {
+    "N": "number",
+    "N_clust": "number",
+    "coefficients": {
+     "[]": [
+      {
+       "binned": "bool",
+       "ci_high": "number",
+       "ci_low": "number",
+       "coef": "number",
+       "definition": "string",
+       "n_obs_in_sample": "number",
+       "n_obs_with_dummy": "number",
+       "omitted": "bool",
+       "rel_time": "number",
+       "se": "number",
+       "var": "string"
+      }
+     ]
+    },
+    "command": "string",
+    "construction": {
+     "base": "number",
+     "cohorts": {
+      "[]": [
+       "number"
+      ]
+     },
+     "dropped_missing_id_or_time": "number",
+     "dummies": {
+      "-2": "string",
+      "-3": "string",
+      "-4": "string",
+      "-5": "string",
+      "0": "string",
+      "1": "string",
+      "2": "string",
+      "3": "string",
+      "4": "string",
+      "5": "string"
+     },
+     "endpoint_rule": "string",
+     "endpoints": "string",
+     "n_trimmed": "number",
+     "never_treated_rule": "string",
+     "rel_range_in_data": {
+      "[]": [
+       "number"
+      ]
+     },
+     "rel_time": "string"
+    },
+    "controls": {},
+    "df_r": "number",
+    "identification": {
+     "extra_normalized_periods": {
+      "[]": []
+     },
+     "never_treated_in_sample": "bool",
+     "status": "string"
+    },
+    "inference": {
+     "N_clust": "number",
+     "N_clust_by_var": "null",
+     "clustvar": "string",
+     "df_r": "number",
+     "dist": "string",
+     "level": "number",
+     "note": "string",
+     "t_crit": "number",
+     "vce": "string",
+     "vcetype": "string"
+    },
+    "label": "null",
+    "level": "number",
+    "n_base_period_obs": "number",
+    "n_trimmed": "number",
+    "n_units_never_treated": "number",
+    "n_units_never_treated_in_sample": "number",
+    "n_units_treated": "number",
+    "num_singletons": "number",
+    "omitted_periods": {
+     "[]": []
+    },
+    "omitted_reasons": {},
+    "plot_allowed": "bool",
+    "pretrend_status": "string",
+    "pretrend_test": {
+     "F": "number",
+     "alpha": "number",
+     "df": "number",
+     "df_r": "number",
+     "note": "string",
+     "p": "number",
+     "rel_times": {
+      "[]": [
+       "number"
+      ]
+     },
+     "significant": "bool",
+     "vars": {
+      "[]": [
+       "string"
+      ]
+     }
+    },
+    "pretrend_unavailable_reason": "null",
+    "r2": "number",
+    "sample": {
+     "compare": {},
+     "hash": "string",
+     "key": "string",
+     "n": "number",
+     "token": "string"
+    },
+    "sample_composition": {
+     "base_period_obs": "number",
+     "never_treated_obs": "number",
+     "never_treated_obs_available": "number",
+     "reference_other_treated": "number",
+     "treated_obs": "number"
+    },
+    "sample_mode": "string",
+    "spec": {
+     "absorb": {
+      "[]": [
+       "string"
+      ]
+     },
+     "base": "number",
+     "cluster": {
+      "[]": [
+       "string"
+      ]
+     },
+     "controls": {
+      "[]": []
+     },
+     "endpoints": "string",
+     "first_treat": "string",
+     "id": "string",
+     "label": "null",
+     "lag_max": "number",
+     "lead_min": "number",
+     "level": "number",
+     "outcome": "string",
+     "time": "string",
+     "treat": "null"
+    },
+    "stata_command": "string",
+    "t_crit": "number",
+    "warnings": {
+     "[]": [
+      "{\"code\": \"string\", \"detail\": {\"alpha\": \"number\", \"p\": \"number\"}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+      "{\"code\": \"string\", \"detail\": {\"cohorts\": {\"[]\": [\"number\"]}}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+      "{\"code\": \"string\", \"detail\": {\"n_obs\": \"number\"}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+      "{\"code\": \"string\", \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}"
+     ]
+    },
+    "withheld": "bool"
+   },
+   "spec": {
+    "absorb": {
+     "[]": [
+      "string"
+     ]
+    },
+    "base": "number",
+    "cluster": {
+     "[]": [
+      "string"
+     ]
+    },
+    "controls": {
+     "[]": []
+    },
+    "endpoints": "string",
+    "lag_max": "number",
+    "lead_min": "number"
+   }
+  },
+  "counters": {
+   "job_done": "number",
+   "job_superseded": "number",
+   "pin": "number",
+   "stata_runs": "number",
+   "status": "number",
+   "submit_estimate": "number",
+   "submit_fixed": "number"
+  },
+  "engine": "string",
+  "epoch": "number",
+  "history": {
+   "[]": [
+    "{\"N\": \"number\", \"N_clust\": \"number\", \"allow_underidentified\": \"bool\", \"at\": \"string\", \"epoch\": \"number\", \"identification\": \"string\", \"job_id\": \"string\", \"kind\": \"string\", \"open_id\": \"string\", \"pretrend_p\": \"number\", \"roles\": {\"first_treat\": \"string\", \"id\": \"string\", \"outcome\": \"string\", \"time\": \"string\", \"treat\": \"null\"}, \"sample_hash\": \"string\", \"seq\": \"number\", \"spec\": {\"absorb\": {\"[]\": [\"string\"]}, \"base\": \"number\", \"cluster\": {\"[]\": [\"string\"]}, \"controls\": {\"[]\": [\"string\"]}, \"endpoints\": \"string\", \"lag_max\": \"number\", \"lead_min\": \"number\"}, \"withheld\": \"bool\"}",
+    "{\"N\": \"number\", \"N_clust\": \"number\", \"allow_underidentified\": \"bool\", \"at\": \"string\", \"epoch\": \"number\", \"identification\": \"string\", \"job_id\": \"string\", \"kind\": \"string\", \"open_id\": \"string\", \"pretrend_p\": \"number\", \"roles\": {\"first_treat\": \"string\", \"id\": \"string\", \"outcome\": \"string\", \"time\": \"string\", \"treat\": \"null\"}, \"sample_hash\": \"string\", \"seq\": \"number\", \"spec\": {\"absorb\": {\"[]\": [\"string\"]}, \"base\": \"number\", \"cluster\": {\"[]\": [\"string\"]}, \"controls\": {\"[]\": []}, \"endpoints\": \"string\", \"lag_max\": \"number\", \"lead_min\": \"number\"}, \"withheld\": \"bool\"}"
+   ]
+  },
+  "open_config": {
+   "N": "number",
+   "cluster_candidates": {
+    "[]": [
+     "string"
+    ]
+   },
+   "control_candidates": {
+    "[]": [
+     "string"
+    ]
+   },
+   "control_candidates_auto": "bool",
+   "defaults": {
+    "absorb": {
+     "[]": [
+      "string"
+     ]
+    },
+    "allow_underidentified": "bool",
+    "base": "number",
+    "cluster": {
+     "[]": [
+      "string"
+     ]
+    },
+    "endpoints": "string",
+    "lag_max": "number",
+    "lead_min": "number",
+    "level": "number"
+   },
+   "engine": "string",
+   "epoch": "number",
+   "fe_candidates": {
+    "[]": [
+     "string"
+    ]
+   },
+   "frame": "string",
+   "mock": "MockInfo|null",
+   "open_id": "string",
+   "panel": {
+    "cohorts": {
+     "[]": [
+      "number"
+     ]
+    },
+    "dropped_missing_id_or_time": "number",
+    "n_units_never_treated": "number",
+    "n_units_treated": "number",
+    "rel_range": {
+     "[]": [
+      "number"
+     ]
+    }
+   },
+   "roles": {
+    "first_treat": "string",
+    "id": "string",
+    "outcome": "string",
+    "time": "string",
+    "treat": "null"
+   },
+   "session_id": "string",
+   "status": "string",
+   "unit_time_unique": "bool",
+   "warnings": {
+    "[]": [
+     {
+      "code": "string",
+      "en": "string",
+      "severity": "string",
+      "zh": "string"
+     }
+    ]
+   }
+  },
+  "session_id": "string",
+  "status": "string",
+  "worker_alive": "bool"
+ },
+ "job_binning": {
+  "engine": "string",
+  "epoch": "number",
+  "history_seq": "number",
+  "job_id": "string",
+  "kind": "string",
+  "open_id": "string",
+  "panel_id": "string",
+  "queued_ms": "number",
+  "req_version": "number",
+  "request_epoch": "number",
+  "request_session_id": "string",
+  "result": {
+   "N": "number",
+   "N_clust": "number",
+   "coefficients": {
+    "[]": [
+     {
+      "binned": "bool",
+      "ci_high": "number",
+      "ci_low": "number",
+      "coef": "number",
+      "definition": "string",
+      "n_obs_in_sample": "number",
+      "n_obs_with_dummy": "number",
+      "omitted": "bool",
+      "rel_time": "number",
+      "se": "number",
+      "var": "string"
+     }
+    ]
+   },
+   "command": "string",
+   "construction": {
+    "base": "number",
+    "cohorts": {
+     "[]": [
+      "number"
+     ]
+    },
+    "dropped_missing_id_or_time": "number",
+    "dummies": {
+     "-2": "string",
+     "-3": "string",
+     "-4": "string",
+     "-5": "string",
+     "0": "string",
+     "1": "string",
+     "2": "string",
+     "3": "string",
+     "4": "string",
+     "5": "string"
+    },
+    "endpoint_rule": "string",
+    "endpoints": "string",
+    "n_trimmed": "number",
+    "never_treated_rule": "string",
+    "rel_range_in_data": {
+     "[]": [
+      "number"
+     ]
+    },
+    "rel_time": "string"
+   },
+   "controls": {},
+   "df_r": "number",
+   "identification": {
+    "extra_normalized_periods": {
+     "[]": []
+    },
+    "never_treated_in_sample": "bool",
+    "status": "string"
+   },
+   "inference": {
+    "N_clust": "number",
+    "N_clust_by_var": "null",
+    "clustvar": "string",
+    "df_r": "number",
+    "dist": "string",
+    "level": "number",
+    "note": "string",
+    "t_crit": "number",
+    "vce": "string",
+    "vcetype": "string"
+   },
+   "label": "null",
+   "level": "number",
+   "n_base_period_obs": "number",
+   "n_trimmed": "number",
+   "n_units_never_treated": "number",
+   "n_units_never_treated_in_sample": "number",
+   "n_units_treated": "number",
+   "num_singletons": "number",
+   "omitted_periods": {
+    "[]": []
+   },
+   "omitted_reasons": {},
+   "plot_allowed": "bool",
+   "pretrend_status": "string",
+   "pretrend_test": {
+    "F": "number",
+    "alpha": "number",
+    "df": "number",
+    "df_r": "number",
+    "note": "string",
+    "p": "number",
+    "rel_times": {
+     "[]": [
+      "number"
+     ]
+    },
+    "significant": "bool",
+    "vars": {
+     "[]": [
+      "string"
+     ]
+    }
+   },
+   "pretrend_unavailable_reason": "null",
+   "r2": "number",
+   "sample": {
+    "compare": {
+     "<id>": {
+      "available": "bool",
+      "n_ref": "number",
+      "only_here": "number",
+      "only_ref": "number",
+      "same": "bool"
+     }
+    },
+    "hash": "string",
+    "key": "string",
+    "n": "number",
+    "token": "string"
+   },
+   "sample_composition": {
+    "base_period_obs": "number",
+    "never_treated_obs": "number",
+    "never_treated_obs_available": "number",
+    "reference_other_treated": "number",
+    "treated_obs": "number"
+   },
+   "sample_mode": "string",
+   "spec": {
+    "absorb": {
+     "[]": [
+      "string"
+     ]
+    },
+    "base": "number",
+    "cluster": {
+     "[]": [
+      "string"
+     ]
+    },
+    "controls": {
+     "[]": []
+    },
+    "endpoints": "string",
+    "first_treat": "string",
+    "id": "string",
+    "label": "null",
+    "lag_max": "number",
+    "lead_min": "number",
+    "level": "number",
+    "outcome": "string",
+    "time": "string",
+    "treat": "null"
+   },
+   "stata_command": "string",
+   "t_crit": "number",
+   "warnings": {
+    "[]": [
+     "{\"code\": \"string\", \"detail\": {\"alpha\": \"number\", \"p\": \"number\"}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+     "{\"code\": \"string\", \"detail\": {\"cohorts\": {\"[]\": [\"number\"]}}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+     "{\"code\": \"string\", \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}"
+    ]
+   },
+   "withheld": "bool"
+  },
+  "run_ms": "number",
+  "session_id": "string",
+  "spec": {
+   "absorb": {
+    "[]": [
+     "string"
+    ]
+   },
+   "base": "number",
+   "cluster": {
+    "[]": [
+     "string"
+    ]
+   },
+   "controls": {
+    "[]": []
+   },
+   "endpoints": "string",
+   "lag_max": "number",
+   "lead_min": "number"
+  },
+  "state": "string",
+  "status": "string",
+  "superseded_by": "null",
+  "worker_alive": "bool"
+ },
+ "job_compare": {
+  "engine": "string",
+  "epoch": "number",
+  "history_seq": "number",
+  "job_id": "string",
+  "kind": "string",
+  "open_id": "string",
+  "panel_id": "string",
+  "queued_ms": "number",
+  "req_version": "number",
+  "request_epoch": "number",
+  "request_session_id": "string",
+  "result": {
+   "N": "number",
+   "N_clust": "number",
+   "coefficients": {
+    "[]": [
+     {
+      "binned": "bool",
+      "ci_high": "number",
+      "ci_low": "number",
+      "coef": "number",
+      "definition": "string",
+      "n_obs_in_sample": "number",
+      "n_obs_with_dummy": "number",
+      "omitted": "bool",
+      "rel_time": "number",
+      "se": "number",
+      "var": "string"
+     }
+    ]
+   },
+   "command": "string",
+   "construction": {
+    "base": "number",
+    "cohorts": {
+     "[]": [
+      "number"
+     ]
+    },
+    "dropped_missing_id_or_time": "number",
+    "dummies": {
+     "-2": "string",
+     "-3": "string",
+     "-4": "string",
+     "-5": "string",
+     "0": "string",
+     "1": "string",
+     "2": "string",
+     "3": "string",
+     "4": "string",
+     "5": "string"
+    },
+    "endpoint_rule": "string",
+    "endpoints": "string",
+    "n_trimmed": "number",
+    "never_treated_rule": "string",
+    "rel_range_in_data": {
+     "[]": [
+      "number"
+     ]
+    },
+    "rel_time": "string"
+   },
+   "controls": {
+    "x": {
+     "coef": "number",
+     "omitted": "bool",
+     "se": "number"
+    }
+   },
+   "df_r": "number",
+   "identification": {
+    "extra_normalized_periods": {
+     "[]": []
+    },
+    "never_treated_in_sample": "bool",
+    "status": "string"
+   },
+   "inference": {
+    "N_clust": "number",
+    "N_clust_by_var": "null",
+    "clustvar": "string",
+    "df_r": "number",
+    "dist": "string",
+    "level": "number",
+    "note": "string",
+    "t_crit": "number",
+    "vce": "string",
+    "vcetype": "string"
+   },
+   "label": "null",
+   "level": "number",
+   "n_base_period_obs": "number",
+   "n_trimmed": "number",
+   "n_units_never_treated": "number",
+   "n_units_never_treated_in_sample": "number",
+   "n_units_treated": "number",
+   "num_singletons": "number",
+   "omitted_periods": {
+    "[]": []
+   },
+   "omitted_reasons": {},
+   "plot_allowed": "bool",
+   "pretrend_status": "string",
+   "pretrend_test": {
+    "F": "number",
+    "alpha": "number",
+    "df": "number",
+    "df_r": "number",
+    "note": "string",
+    "p": "number",
+    "rel_times": {
+     "[]": [
+      "number"
+     ]
+    },
+    "significant": "bool",
+    "vars": {
+     "[]": [
+      "string"
+     ]
+    }
+   },
+   "pretrend_unavailable_reason": "null",
+   "r2": "number",
+   "sample": {
+    "compare": {
+     "<id>": {
+      "available": "bool",
+      "n_ref": "number",
+      "only_here": "number",
+      "only_ref": "number",
+      "same": "bool"
+     }
+    },
+    "hash": "string",
+    "key": "string",
+    "n": "number",
+    "token": "string"
+   },
+   "sample_composition": {
+    "base_period_obs": "number",
+    "never_treated_obs": "number",
+    "never_treated_obs_available": "number",
+    "reference_other_treated": "number",
+    "treated_obs": "number"
+   },
+   "sample_mode": "string",
+   "spec": {
+    "absorb": {
+     "[]": [
+      "string"
+     ]
+    },
+    "base": "number",
+    "cluster": {
+     "[]": [
+      "string"
+     ]
+    },
+    "controls": {
+     "[]": [
+      "string"
+     ]
+    },
+    "endpoints": "string",
+    "first_treat": "string",
+    "id": "string",
+    "label": "null",
+    "lag_max": "number",
+    "lead_min": "number",
+    "level": "number",
+    "outcome": "string",
+    "time": "string",
+    "treat": "null"
+   },
+   "stata_command": "string",
+   "t_crit": "number",
+   "warnings": {
+    "[]": [
+     "{\"code\": \"string\", \"detail\": {\"alpha\": \"number\", \"p\": \"number\"}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+     "{\"code\": \"string\", \"detail\": {\"cohorts\": {\"[]\": [\"number\"]}}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+     "{\"code\": \"string\", \"detail\": {\"n_obs\": \"number\"}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+     "{\"code\": \"string\", \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}"
+    ]
+   },
+   "withheld": "bool"
+  },
+  "run_ms": "number",
+  "session_id": "string",
+  "spec": {
+   "absorb": {
+    "[]": [
+     "string"
+    ]
+   },
+   "base": "number",
+   "cluster": {
+    "[]": [
+     "string"
+    ]
+   },
+   "controls": {
+    "[]": [
+     "string"
+    ]
+   },
+   "endpoints": "string",
+   "lag_max": "number",
+   "lead_min": "number"
+  },
+  "state": "string",
+  "status": "string",
+  "superseded_by": "null",
+  "worker_alive": "bool"
+ },
+ "job_done": {
+  "engine": "string",
+  "epoch": "number",
+  "history_seq": "number",
+  "job_id": "string",
+  "kind": "string",
+  "open_id": "string",
+  "panel_id": "string",
+  "queued_ms": "number",
+  "req_version": "number",
+  "request_epoch": "number",
+  "request_session_id": "string",
+  "result": {
+   "N": "number",
+   "N_clust": "number",
+   "coefficients": {
+    "[]": [
+     {
+      "binned": "bool",
+      "ci_high": "number",
+      "ci_low": "number",
+      "coef": "number",
+      "definition": "string",
+      "n_obs_in_sample": "number",
+      "n_obs_with_dummy": "number",
+      "omitted": "bool",
+      "rel_time": "number",
+      "se": "number",
+      "var": "string"
+     }
+    ]
+   },
+   "command": "string",
+   "construction": {
+    "base": "number",
+    "cohorts": {
+     "[]": [
+      "number"
+     ]
+    },
+    "dropped_missing_id_or_time": "number",
+    "dummies": {
+     "-2": "string",
+     "-3": "string",
+     "-4": "string",
+     "-5": "string",
+     "0": "string",
+     "1": "string",
+     "2": "string",
+     "3": "string",
+     "4": "string",
+     "5": "string"
+    },
+    "endpoint_rule": "string",
+    "endpoints": "string",
+    "n_trimmed": "number",
+    "never_treated_rule": "string",
+    "rel_range_in_data": {
+     "[]": [
+      "number"
+     ]
+    },
+    "rel_time": "string"
+   },
+   "controls": {},
+   "df_r": "number",
+   "identification": {
+    "extra_normalized_periods": {
+     "[]": []
+    },
+    "never_treated_in_sample": "bool",
+    "status": "string"
+   },
+   "inference": {
+    "N_clust": "number",
+    "N_clust_by_var": "null",
+    "clustvar": "string",
+    "df_r": "number",
+    "dist": "string",
+    "level": "number",
+    "note": "string",
+    "t_crit": "number",
+    "vce": "string",
+    "vcetype": "string"
+   },
+   "label": "null",
+   "level": "number",
+   "n_base_period_obs": "number",
+   "n_trimmed": "number",
+   "n_units_never_treated": "number",
+   "n_units_never_treated_in_sample": "number",
+   "n_units_treated": "number",
+   "num_singletons": "number",
+   "omitted_periods": {
+    "[]": []
+   },
+   "omitted_reasons": {},
+   "plot_allowed": "bool",
+   "pretrend_status": "string",
+   "pretrend_test": {
+    "F": "number",
+    "alpha": "number",
+    "df": "number",
+    "df_r": "number",
+    "note": "string",
+    "p": "number",
+    "rel_times": {
+     "[]": [
+      "number"
+     ]
+    },
+    "significant": "bool",
+    "vars": {
+     "[]": [
+      "string"
+     ]
+    }
+   },
+   "pretrend_unavailable_reason": "null",
+   "r2": "number",
+   "sample": {
+    "compare": {},
+    "hash": "string",
+    "key": "string",
+    "n": "number",
+    "token": "string"
+   },
+   "sample_composition": {
+    "base_period_obs": "number",
+    "never_treated_obs": "number",
+    "never_treated_obs_available": "number",
+    "reference_other_treated": "number",
+    "treated_obs": "number"
+   },
+   "sample_mode": "string",
+   "spec": {
+    "absorb": {
+     "[]": [
+      "string"
+     ]
+    },
+    "base": "number",
+    "cluster": {
+     "[]": [
+      "string"
+     ]
+    },
+    "controls": {
+     "[]": []
+    },
+    "endpoints": "string",
+    "first_treat": "string",
+    "id": "string",
+    "label": "null",
+    "lag_max": "number",
+    "lead_min": "number",
+    "level": "number",
+    "outcome": "string",
+    "time": "string",
+    "treat": "null"
+   },
+   "stata_command": "string",
+   "t_crit": "number",
+   "warnings": {
+    "[]": [
+     "{\"code\": \"string\", \"detail\": {\"alpha\": \"number\", \"p\": \"number\"}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+     "{\"code\": \"string\", \"detail\": {\"cohorts\": {\"[]\": [\"number\"]}}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+     "{\"code\": \"string\", \"detail\": {\"n_obs\": \"number\"}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+     "{\"code\": \"string\", \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}"
+    ]
+   },
+   "withheld": "bool"
+  },
+  "run_ms": "number",
+  "session_id": "string",
+  "spec": {
+   "absorb": {
+    "[]": [
+     "string"
+    ]
+   },
+   "base": "number",
+   "cluster": {
+    "[]": [
+     "string"
+    ]
+   },
+   "controls": {
+    "[]": []
+   },
+   "endpoints": "string",
+   "lag_max": "number",
+   "lead_min": "number"
+  },
+  "state": "string",
+  "status": "string",
+  "superseded_by": "null",
+  "worker_alive": "bool"
+ },
+ "job_error": {
+  "engine": "string",
+  "epoch": "number",
+  "error": {
+   "kind": "string",
+   "message": "string"
+  },
+  "history_seq": "null",
+  "job_id": "string",
+  "kind": "string",
+  "open_id": "string",
+  "panel_id": "string",
+  "queued_ms": "number",
+  "req_version": "number",
+  "request_epoch": "number",
+  "request_session_id": "string",
+  "run_ms": "number",
+  "session_id": "string",
+  "spec": {
+   "absorb": {
+    "[]": [
+     "string"
+    ]
+   },
+   "base": "number",
+   "cluster": {
+    "[]": [
+     "string"
+    ]
+   },
+   "controls": {
+    "[]": [
+     "string"
+    ]
+   },
+   "endpoints": "string",
+   "lag_max": "number",
+   "lead_min": "number"
+  },
+  "state": "string",
+  "status": "string",
+  "superseded_by": "null",
+  "worker_alive": "bool"
+ },
+ "job_exploratory": {
+  "engine": "string",
+  "epoch": "number",
+  "history_seq": "number",
+  "job_id": "string",
+  "kind": "string",
+  "open_id": "string",
+  "panel_id": "string",
+  "queued_ms": "number",
+  "req_version": "number",
+  "request_epoch": "number",
+  "request_session_id": "string",
+  "result": {
+   "N": "number",
+   "N_clust": "number",
+   "coefficients": {
+    "[]": [
+     "{\"binned\": \"bool\", \"ci_high\": \"null\", \"ci_low\": \"null\", \"coef\": \"null\", \"definition\": \"string\", \"n_obs_in_sample\": \"number\", \"n_obs_with_dummy\": \"number\", \"omitted\": \"bool\", \"omitted_reason\": \"string\", \"rel_time\": \"number\", \"se\": \"null\", \"var\": \"string\"}",
+     "{\"binned\": \"bool\", \"ci_high\": \"number\", \"ci_low\": \"number\", \"coef\": \"number\", \"definition\": \"string\", \"n_obs_in_sample\": \"number\", \"n_obs_with_dummy\": \"number\", \"omitted\": \"bool\", \"rel_time\": \"number\", \"se\": \"number\", \"var\": \"string\"}"
+    ]
+   },
+   "command": "string",
+   "construction": {
+    "base": "number",
+    "cohorts": {
+     "[]": [
+      "number"
+     ]
+    },
+    "dropped_missing_id_or_time": "number",
+    "dummies": {
+     "-2": "string",
+     "-3": "string",
+     "-4": "string",
+     "-5": "string",
+     "-6": "string",
+     "-7": "string",
+     "-8": "string",
+     "-9": "string",
+     "0": "string",
+     "1": "string",
+     "2": "string",
+     "3": "string",
+     "4": "string",
+     "5": "string",
+     "6": "string",
+     "7": "string",
+     "8": "string"
+    },
+    "endpoint_rule": "string",
+    "endpoints": "string",
+    "n_trimmed": "number",
+    "never_treated_rule": "string",
+    "rel_range_in_data": {
+     "[]": [
+      "number"
+     ]
+    },
+    "rel_time": "string"
+   },
+   "controls": {},
+   "df_r": "number",
+   "exploratory": "bool",
+   "exploratory_pretrend_test": {
+    "F": "number",
+    "alpha": "number",
+    "df": "number",
+    "df_r": "number",
+    "note": "string",
+    "p": "number",
+    "rel_times": {
+     "[]": [
+      "number"
+     ]
+    },
+    "significant": "bool",
+    "vars": {
+     "[]": [
+      "string"
+     ]
+    }
+   },
+   "identification": {
+    "extra_normalized_periods": {
+     "[]": [
+      "number"
+     ]
+    },
+    "never_treated_in_sample": "bool",
+    "remedies": {
+     "[]": [
+      {
+       "code": "string",
+       "en": "string",
+       "zh": "string"
+      }
+     ]
+    },
+    "status": "string"
+   },
+   "inference": {
+    "N_clust": "number",
+    "N_clust_by_var": "null",
+    "clustvar": "string",
+    "df_r": "number",
+    "dist": "string",
+    "level": "number",
+    "note": "string",
+    "t_crit": "number",
+    "vce": "string",
+    "vcetype": "string"
+   },
+   "label": "null",
+   "level": "number",
+   "n_base_period_obs": "number",
+   "n_trimmed": "number",
+   "n_units_never_treated": "number",
+   "n_units_never_treated_in_sample": "number",
+   "n_units_treated": "number",
+   "num_singletons": "number",
+   "omitted_periods": {
+    "[]": [
+     "number"
+    ]
+   },
+   "omitted_reasons": {
+    "6": "string",
+    "7": "string",
+    "8": "string"
+   },
+   "plot_allowed": "bool",
+   "pretrend_status": "string",
+   "pretrend_test": "null",
+   "pretrend_unavailable_reason": {
+    "code": "string",
+    "en": "string",
+    "zh": "string"
+   },
+   "pretrend_withheld": "bool",
+   "r2": "number",
+   "sample": {
+    "compare": {
+     "<id>": {
+      "available": "bool",
+      "n_ref": "number",
+      "only_here": "number",
+      "only_ref": "number",
+      "same": "bool"
+     }
+    },
+    "hash": "string",
+    "key": "string",
+    "n": "number",
+    "token": "string"
+   },
+   "sample_composition": {
+    "base_period_obs": "number",
+    "never_treated_obs": "number",
+    "never_treated_obs_available": "number",
+    "reference_other_treated": "number",
+    "treated_obs": "number"
+   },
+   "sample_mode": "string",
+   "spec": {
+    "absorb": {
+     "[]": [
+      "string"
+     ]
+    },
+    "base": "number",
+    "cluster": {
+     "[]": [
+      "string"
+     ]
+    },
+    "controls": {
+     "[]": []
+    },
+    "endpoints": "string",
+    "first_treat": "string",
+    "id": "string",
+    "label": "null",
+    "lag_max": "number",
+    "lead_min": "number",
+    "level": "number",
+    "outcome": "string",
+    "time": "string",
+    "treat": "null"
+   },
+   "stata_command": "string",
+   "t_crit": "number",
+   "warnings": {
+    "[]": [
+     "{\"code\": \"string\", \"detail\": {\"cohorts\": {\"[]\": [\"number\"]}}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+     "{\"code\": \"string\", \"detail\": {\"extra_normalized_periods\": {\"[]\": [\"number\"]}}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+     "{\"code\": \"string\", \"detail\": {\"periods\": {\"[]\": [\"number\"]}, \"reasons\": {\"6\": \"string\", \"7\": \"string\", \"8\": \"string\"}}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+     "{\"code\": \"string\", \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}"
+    ]
+   },
+   "withheld": "bool"
+  },
+  "run_ms": "number",
+  "session_id": "string",
+  "spec": {
+   "absorb": {
+    "[]": [
+     "string"
+    ]
+   },
+   "base": "number",
+   "cluster": {
+    "[]": [
+     "string"
+    ]
+   },
+   "controls": {
+    "[]": []
+   },
+   "endpoints": "string",
+   "lag_max": "number",
+   "lead_min": "number"
+  },
+  "state": "string",
+  "status": "string",
+  "superseded_by": "null",
+  "worker_alive": "bool"
+ },
+ "job_fixed": {
+  "engine": "string",
+  "epoch": "number",
+  "history_seq": "number",
+  "job_id": "string",
+  "kind": "string",
+  "open_id": "string",
+  "panel_id": "string",
+  "queued_ms": "number",
+  "req_version": "number",
+  "request_epoch": "number",
+  "request_session_id": "string",
+  "result": {
+   "achieved": "bool",
+   "candidate_N": "number",
+   "dynamic": {
+    "[]": [
+     {
+      "N": "number",
+      "coefficients": {
+       "[]": [
+        {
+         "binned": "bool",
+         "ci_high": "number",
+         "ci_low": "number",
+         "coef": "number",
+         "definition": "string",
+         "n_obs_in_sample": "number",
+         "n_obs_with_dummy": "number",
+         "omitted": "bool",
+         "rel_time": "number",
+         "se": "number",
+         "var": "string"
+        }
+       ]
+      },
+      "command": "string",
+      "label": "string",
+      "num_singletons": "number"
+     }
+    ]
+   },
+   "e_N": {
+    "baseline": "number",
+    "current": "number"
+   },
+   "final_common_N": "number",
+   "iterations": {
+    "[]": [
+     {
+      "common_N": "number",
+      "e_N": {
+       "baseline": "number",
+       "current": "number"
+      },
+      "iteration": "number",
+      "mismatch_obs": {
+       "baseline": "number",
+       "current": "number"
+      },
+      "num_singletons": {
+       "baseline": "number",
+       "current": "number"
+      }
+     }
+    ]
+   },
+   "n_units_never_treated": "number",
+   "n_units_treated": "number",
+   "obs_id_rule": "string",
+   "same_obs_ids_in_all_specs": "bool",
+   "sample": {
+    "compare": {
+     "<id>": {
+      "available": "bool",
+      "n_ref": "number",
+      "only_here": "number",
+      "only_ref": "number",
+      "same": "bool"
+     }
+    },
+    "hash": "string",
+    "key": "string",
+    "n": "number",
+    "token": "string"
+   },
+   "sample_differences": {
+    "dropped_from_candidate_by_iteration": "number",
+    "dynamic_N": {
+     "baseline": "number",
+     "current": "number"
+    },
+    "dynamic_not_in_final": {
+     "baseline": "number",
+     "current": "number"
+    },
+    "not_in_candidate": {
+     "baseline": "number",
+     "current": "number"
+    },
+    "pairwise_only_in_first": {
+     "[]": [
+      "{\"example_obs_ids\": {\"[]\": []}, \"first\": \"string\", \"n\": \"number\", \"second\": \"string\"}",
+      "{\"example_obs_ids\": {\"[]\": [{\"[]\": [\"number\"]}]}, \"first\": \"string\", \"n\": \"number\", \"second\": \"string\"}"
+     ]
+    }
+   },
+   "sample_mode": "string",
+   "singletons_removed_by_iteration": "number",
+   "specs": {
+    "[]": [
+     "{\"N\": \"number\", \"N_clust\": \"number\", \"coefficients\": {\"[]\": [{\"binned\": \"bool\", \"ci_high\": \"number\", \"ci_low\": \"number\", \"coef\": \"number\", \"definition\": \"string\", \"n_obs_in_sample\": \"number\", \"n_obs_with_dummy\": \"number\", \"omitted\": \"bool\", \"rel_time\": \"number\", \"se\": \"number\", \"var\": \"string\"}]}, \"command\": \"string\", \"construction\": {\"base\": \"number\", \"cohorts\": {\"[]\": [\"number\"]}, \"dropped_missing_id_or_time\": \"number\", \"dummies\": {\"-2\": \"string\", \"-3\": \"string\", \"-4\": \"string\", \"-5\": \"string\", \"0\": \"string\", \"1\": \"string\", \"2\": \"string\", \"3\": \"string\", \"4\": \"string\", \"5\": \"string\"}, \"endpoint_rule\": \"string\", \"endpoints\": \"string\", \"n_trimmed\": \"number\", \"never_treated_rule\": \"string\", \"rel_range_in_data\": {\"[]\": [\"number\"]}, \"rel_time\": \"string\"}, \"controls\": {\"x\": {\"coef\": \"number\", \"omitted\": \"bool\", \"se\": \"number\"}, \"z\": {\"coef\": \"number\", \"omitted\": \"bool\", \"se\": \"number\"}}, \"df_r\": \"number\", \"identification\": {\"extra_normalized_periods\": {\"[]\": []}, \"never_treated_in_sample\": \"bool\", \"status\": \"string\"}, \"inference\": {\"N_clust\": \"number\", \"N_clust_by_var\": \"null\", \"clustvar\": \"string\", \"df_r\": \"number\", \"dist\": \"string\", \"level\": \"number\", \"note\": \"string\", \"t_crit\": \"number\", \"vce\": \"string\", \"vcetype\": \"string\"}, \"label\": \"string\", \"level\": \"number\", \"n_base_period_obs\": \"number\", \"n_trimmed\": \"number\", \"n_units_never_treated_in_sample\": \"number\", \"num_singletons\": \"number\", \"omitted_periods\": {\"[]\": []}, \"omitted_reasons\": {}, \"plot_allowed\": \"bool\", \"pretrend_status\": \"string\", \"pretrend_test\": {\"F\": \"number\", \"alpha\": \"number\", \"df\": \"number\", \"df_r\": \"number\", \"note\": \"string\", \"p\": \"number\", \"rel_times\": {\"[]\": [\"number\"]}, \"significant\": \"bool\", \"vars\": {\"[]\": [\"string\"]}}, \"pretrend_unavailable_reason\": \"null\", \"r2\": \"number\", \"sample_composition\": {\"base_period_obs\": \"number\", \"never_treated_obs\": \"number\", \"never_treated_obs_available\": \"number\", \"reference_other_treated\": \"number\", \"treated_obs\": \"number\"}, \"spec\": {\"absorb\": {\"[]\": [\"string\"]}, \"base\": \"number\", \"cluster\": {\"[]\": [\"string\"]}, \"controls\": {\"[]\": [\"string\"]}, \"endpoints\": \"string\", \"first_treat\": \"string\", \"id\": \"string\", \"label\": \"string\", \"lag_max\": \"number\", \"lead_min\": \"number\", \"level\": \"number\", \"outcome\": \"string\", \"time\": \"string\", \"treat\": \"null\"}, \"stata_command\": \"string\", \"t_crit\": \"number\", \"warnings\": {\"[]\": [\"{\\\"code\\\": \\\"string\\\", \\\"detail\\\": {\\\"alpha\\\": \\\"number\\\", \\\"p\\\": \\\"number\\\"}, \\\"en\\\": \\\"string\\\", \\\"severity\\\": \\\"string\\\", \\\"zh\\\": \\\"string\\\"}\", \"{\\\"code\\\": \\\"string\\\", \\\"detail\\\": {\\\"cohorts\\\": {\\\"[]\\\": [\\\"number\\\"]}}, \\\"en\\\": \\\"string\\\", \\\"severity\\\": \\\"string\\\", \\\"zh\\\": \\\"string\\\"}\"]}, \"withheld\": \"bool\"}",
+     "{\"N\": \"number\", \"N_clust\": \"number\", \"coefficients\": {\"[]\": [{\"binned\": \"bool\", \"ci_high\": \"number\", \"ci_low\": \"number\", \"coef\": \"number\", \"definition\": \"string\", \"n_obs_in_sample\": \"number\", \"n_obs_with_dummy\": \"number\", \"omitted\": \"bool\", \"rel_time\": \"number\", \"se\": \"number\", \"var\": \"string\"}]}, \"command\": \"string\", \"construction\": {\"base\": \"number\", \"cohorts\": {\"[]\": [\"number\"]}, \"dropped_missing_id_or_time\": \"number\", \"dummies\": {\"-2\": \"string\", \"-3\": \"string\", \"-4\": \"string\", \"-5\": \"string\", \"0\": \"string\", \"1\": \"string\", \"2\": \"string\", \"3\": \"string\", \"4\": \"string\", \"5\": \"string\"}, \"endpoint_rule\": \"string\", \"endpoints\": \"string\", \"n_trimmed\": \"number\", \"never_treated_rule\": \"string\", \"rel_range_in_data\": {\"[]\": [\"number\"]}, \"rel_time\": \"string\"}, \"controls\": {}, \"df_r\": \"number\", \"identification\": {\"extra_normalized_periods\": {\"[]\": []}, \"never_treated_in_sample\": \"bool\", \"status\": \"string\"}, \"inference\": {\"N_clust\": \"number\", \"N_clust_by_var\": \"null\", \"clustvar\": \"string\", \"df_r\": \"number\", \"dist\": \"string\", \"level\": \"number\", \"note\": \"string\", \"t_crit\": \"number\", \"vce\": \"string\", \"vcetype\": \"string\"}, \"label\": \"string\", \"level\": \"number\", \"n_base_period_obs\": \"number\", \"n_trimmed\": \"number\", \"n_units_never_treated_in_sample\": \"number\", \"num_singletons\": \"number\", \"omitted_periods\": {\"[]\": []}, \"omitted_reasons\": {}, \"plot_allowed\": \"bool\", \"pretrend_status\": \"string\", \"pretrend_test\": {\"F\": \"number\", \"alpha\": \"number\", \"df\": \"number\", \"df_r\": \"number\", \"note\": \"string\", \"p\": \"number\", \"rel_times\": {\"[]\": [\"number\"]}, \"significant\": \"bool\", \"vars\": {\"[]\": [\"string\"]}}, \"pretrend_unavailable_reason\": \"null\", \"r2\": \"number\", \"sample_composition\": {\"base_period_obs\": \"number\", \"never_treated_obs\": \"number\", \"never_treated_obs_available\": \"number\", \"reference_other_treated\": \"number\", \"treated_obs\": \"number\"}, \"spec\": {\"absorb\": {\"[]\": [\"string\"]}, \"base\": \"number\", \"cluster\": {\"[]\": [\"string\"]}, \"controls\": {\"[]\": []}, \"endpoints\": \"string\", \"first_treat\": \"string\", \"id\": \"string\", \"label\": \"string\", \"lag_max\": \"number\", \"lead_min\": \"number\", \"level\": \"number\", \"outcome\": \"string\", \"time\": \"string\", \"treat\": \"null\"}, \"stata_command\": \"string\", \"t_crit\": \"number\", \"warnings\": {\"[]\": [\"{\\\"code\\\": \\\"string\\\", \\\"detail\\\": {\\\"alpha\\\": \\\"number\\\", \\\"p\\\": \\\"number\\\"}, \\\"en\\\": \\\"string\\\", \\\"severity\\\": \\\"string\\\", \\\"zh\\\": \\\"string\\\"}\", \"{\\\"code\\\": \\\"string\\\", \\\"detail\\\": {\\\"cohorts\\\": {\\\"[]\\\": [\\\"number\\\"]}}, \\\"en\\\": \\\"string\\\", \\\"severity\\\": \\\"string\\\", \\\"zh\\\": \\\"string\\\"}\"]}, \"withheld\": \"bool\"}"
+    ]
+   },
+   "status_text": "string",
+   "warnings": {
+    "[]": [
+     {
+      "code": "string",
+      "en": "string",
+      "severity": "string",
+      "zh": "string"
+     }
+    ]
+   }
+  },
+  "run_ms": "number",
+  "session_id": "string",
+  "spec": {
+   "absorb": {
+    "[]": [
+     "string"
+    ]
+   },
+   "base": "number",
+   "cluster": {
+    "[]": [
+     "string"
+    ]
+   },
+   "controls": {
+    "[]": [
+     "string"
+    ]
+   },
+   "endpoints": "string",
+   "lag_max": "number",
+   "lead_min": "number"
+  },
+  "state": "string",
+  "status": "string",
+  "superseded_by": "null",
+  "worker_alive": "bool"
+ },
+ "job_stale": {
+  "engine": "string",
+  "epoch": "number",
+  "error": {
+   "epoch": "number",
+   "kind": "string",
+   "message": "string"
+  },
+  "history_seq": "null",
+  "job_id": "string",
+  "kind": "string",
+  "open_id": "string",
+  "panel_id": "string",
+  "queued_ms": "number",
+  "req_version": "number",
+  "request_epoch": "number",
+  "request_session_id": "string",
+  "run_ms": "number",
+  "session_id": "string",
+  "spec": {
+   "absorb": {
+    "[]": [
+     "string"
+    ]
+   },
+   "base": "number",
+   "cluster": {
+    "[]": [
+     "string"
+    ]
+   },
+   "controls": {
+    "[]": []
+   },
+   "endpoints": "string",
+   "lag_max": "number",
+   "lead_min": "number"
+  },
+  "state": "string",
+  "status": "string",
+  "superseded_by": "null",
+  "worker_alive": "bool"
+ },
+ "job_superseded": {
+  "engine": "string",
+  "epoch": "number",
+  "history_seq": "null",
+  "job_id": "string",
+  "kind": "string",
+  "open_id": "string",
+  "panel_id": "string",
+  "queued_ms": "null",
+  "req_version": "number",
+  "request_epoch": "number",
+  "request_session_id": "string",
+  "run_ms": "null",
+  "session_id": "string",
+  "spec": {
+   "absorb": {
+    "[]": [
+     "string"
+    ]
+   },
+   "base": "number",
+   "cluster": {
+    "[]": [
+     "string"
+    ]
+   },
+   "controls": {
+    "[]": [
+     "string"
+    ]
+   },
+   "endpoints": "string",
+   "lag_max": "number",
+   "lead_min": "number"
+  },
+  "state": "string",
+  "status": "string",
+  "superseded_by": "string",
+  "worker_alive": "bool"
+ },
+ "job_withheld": {
+  "engine": "string",
+  "epoch": "number",
+  "history_seq": "number",
+  "job_id": "string",
+  "kind": "string",
+  "open_id": "string",
+  "panel_id": "string",
+  "queued_ms": "number",
+  "req_version": "number",
+  "request_epoch": "number",
+  "request_session_id": "string",
+  "result": {
+   "N": "number",
+   "N_clust": "number",
+   "coefficients": {
+    "[]": [
+     "{\"binned\": \"bool\", \"ci_high\": \"null\", \"ci_low\": \"null\", \"coef\": \"null\", \"definition\": \"string\", \"n_obs_in_sample\": \"number\", \"n_obs_with_dummy\": \"number\", \"omitted\": \"bool\", \"omitted_reason\": \"string\", \"rel_time\": \"number\", \"se\": \"null\", \"var\": \"string\", \"withheld\": \"bool\"}",
+     "{\"binned\": \"bool\", \"ci_high\": \"null\", \"ci_low\": \"null\", \"coef\": \"null\", \"definition\": \"string\", \"n_obs_in_sample\": \"number\", \"n_obs_with_dummy\": \"number\", \"omitted\": \"bool\", \"rel_time\": \"number\", \"se\": \"null\", \"var\": \"string\", \"withheld\": \"bool\"}"
+    ]
+   },
+   "command": "string",
+   "construction": {
+    "base": "number",
+    "cohorts": {
+     "[]": [
+      "number"
+     ]
+    },
+    "dropped_missing_id_or_time": "number",
+    "dummies": {
+     "-2": "string",
+     "-3": "string",
+     "-4": "string",
+     "-5": "string",
+     "-6": "string",
+     "-7": "string",
+     "-8": "string",
+     "-9": "string",
+     "0": "string",
+     "1": "string",
+     "2": "string",
+     "3": "string",
+     "4": "string",
+     "5": "string",
+     "6": "string",
+     "7": "string",
+     "8": "string"
+    },
+    "endpoint_rule": "string",
+    "endpoints": "string",
+    "n_trimmed": "number",
+    "never_treated_rule": "string",
+    "rel_range_in_data": {
+     "[]": [
+      "number"
+     ]
+    },
+    "rel_time": "string"
+   },
+   "controls": {},
+   "df_r": "number",
+   "identification": {
+    "extra_normalized_periods": {
+     "[]": [
+      "number"
+     ]
+    },
+    "never_treated_in_sample": "bool",
+    "remedies": {
+     "[]": [
+      {
+       "code": "string",
+       "en": "string",
+       "zh": "string"
+      }
+     ]
+    },
+    "status": "string"
+   },
+   "inference": {
+    "N_clust": "number",
+    "N_clust_by_var": "null",
+    "clustvar": "string",
+    "df_r": "number",
+    "dist": "string",
+    "level": "number",
+    "note": "string",
+    "t_crit": "number",
+    "vce": "string",
+    "vcetype": "string"
+   },
+   "label": "null",
+   "level": "number",
+   "n_base_period_obs": "number",
+   "n_trimmed": "number",
+   "n_units_never_treated": "number",
+   "n_units_never_treated_in_sample": "number",
+   "n_units_treated": "number",
+   "num_singletons": "number",
+   "omitted_periods": {
+    "[]": [
+     "number"
+    ]
+   },
+   "omitted_reasons": {
+    "6": "string",
+    "7": "string",
+    "8": "string"
+   },
+   "plot_allowed": "bool",
+   "pretrend_status": "string",
+   "pretrend_test": "null",
+   "pretrend_unavailable_reason": {
+    "code": "string",
+    "en": "string",
+    "zh": "string"
+   },
+   "pretrend_withheld": "bool",
+   "r2": "number",
+   "sample": {
+    "compare": {},
+    "hash": "string",
+    "key": "string",
+    "n": "number",
+    "token": "string"
+   },
+   "sample_composition": {
+    "base_period_obs": "number",
+    "never_treated_obs": "number",
+    "never_treated_obs_available": "number",
+    "reference_other_treated": "number",
+    "treated_obs": "number"
+   },
+   "sample_mode": "string",
+   "spec": {
+    "absorb": {
+     "[]": [
+      "string"
+     ]
+    },
+    "base": "number",
+    "cluster": {
+     "[]": [
+      "string"
+     ]
+    },
+    "controls": {
+     "[]": []
+    },
+    "endpoints": "string",
+    "first_treat": "string",
+    "id": "string",
+    "label": "null",
+    "lag_max": "number",
+    "lead_min": "number",
+    "level": "number",
+    "outcome": "string",
+    "time": "string",
+    "treat": "null"
+   },
+   "stata_command": "string",
+   "t_crit": "number",
+   "warnings": {
+    "[]": [
+     "{\"code\": \"string\", \"detail\": {\"cohorts\": {\"[]\": [\"number\"]}}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+     "{\"code\": \"string\", \"detail\": {\"extra_normalized_periods\": {\"[]\": [\"number\"]}}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+     "{\"code\": \"string\", \"detail\": {\"periods\": {\"[]\": [\"number\"]}, \"reasons\": {\"6\": \"string\", \"7\": \"string\", \"8\": \"string\"}}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+     "{\"code\": \"string\", \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}"
+    ]
+   },
+   "withheld": "bool"
+  },
+  "run_ms": "number",
+  "session_id": "string",
+  "spec": {
+   "absorb": {
+    "[]": [
+     "string"
+    ]
+   },
+   "base": "number",
+   "cluster": {
+    "[]": [
+     "string"
+    ]
+   },
+   "controls": {
+    "[]": []
+   },
+   "endpoints": "string",
+   "lag_max": "number",
+   "lead_min": "number"
+  },
+  "state": "string",
+  "status": "string",
+  "superseded_by": "null",
+  "worker_alive": "bool"
+ },
+ "open": {
+  "N": "number",
+  "cluster_candidates": {
+   "[]": [
+    "string"
+   ]
+  },
+  "control_candidates": {
+   "[]": [
+    "string"
+   ]
+  },
+  "control_candidates_auto": "bool",
+  "defaults": {
+   "absorb": {
+    "[]": [
+     "string"
+    ]
+   },
+   "allow_underidentified": "bool",
+   "base": "number",
+   "cluster": {
+    "[]": [
+     "string"
+    ]
+   },
+   "endpoints": "string",
+   "lag_max": "number",
+   "lead_min": "number",
+   "level": "number"
+  },
+  "engine": "string",
+  "epoch": "number",
+  "fe_candidates": {
+   "[]": [
+    "string"
+   ]
+  },
+  "frame": "string",
+  "mock": "MockInfo|null",
+  "open_id": "string",
+  "panel": {
+   "cohorts": {
+    "[]": [
+     "number"
+    ]
+   },
+   "dropped_missing_id_or_time": "number",
+   "n_units_never_treated": "number",
+   "n_units_treated": "number",
+   "rel_range": {
+    "[]": [
+     "number"
+    ]
+   }
+  },
+  "roles": {
+   "first_treat": "string",
+   "id": "string",
+   "outcome": "string",
+   "time": "string",
+   "treat": "null"
+  },
+  "session_id": "string",
+  "status": "string",
+  "unit_time_unique": "bool",
+  "warnings": {
+   "[]": [
+    {
+     "code": "string",
+     "en": "string",
+     "severity": "string",
+     "zh": "string"
+    }
+   ]
+  }
+ },
+ "pin": {
+  "baseline": {
+   "args": {
+    "absorb": {
+     "[]": [
+      "string"
+     ]
+    },
+    "allow_underidentified": "bool",
+    "base": "number",
+    "cluster": {
+     "[]": [
+      "string"
+     ]
+    },
+    "compare_to": {
+     "[]": []
+    },
+    "controls": {
+     "[]": []
+    },
+    "endpoints": "string",
+    "first_treat": "string",
+    "id": "string",
+    "lag_max": "number",
+    "lead_min": "number",
+    "level": "number",
+    "outcome": "string",
+    "sample_token": "string",
+    "time": "string",
+    "treat": "null"
+   },
+   "entry": {
+    "N": "number",
+    "N_clust": "number",
+    "allow_underidentified": "bool",
+    "at": "string",
+    "epoch": "number",
+    "identification": "string",
+    "job_id": "string",
+    "kind": "string",
+    "open_id": "string",
+    "pretrend_p": "number",
+    "roles": {
+     "first_treat": "string",
+     "id": "string",
+     "outcome": "string",
+     "time": "string",
+     "treat": "null"
+    },
+    "sample_hash": "string",
+    "seq": "number",
+    "spec": {
+     "absorb": {
+      "[]": [
+       "string"
+      ]
+     },
+     "base": "number",
+     "cluster": {
+      "[]": [
+       "string"
+      ]
+     },
+     "controls": {
+      "[]": []
+     },
+     "endpoints": "string",
+     "lag_max": "number",
+     "lead_min": "number"
+    },
+    "withheld": "bool"
+   },
+   "epoch": "number",
+   "job_id": "string",
+   "pinned_at": "string",
+   "result": {
+    "N": "number",
+    "N_clust": "number",
+    "coefficients": {
+     "[]": [
+      {
+       "binned": "bool",
+       "ci_high": "number",
+       "ci_low": "number",
+       "coef": "number",
+       "definition": "string",
+       "n_obs_in_sample": "number",
+       "n_obs_with_dummy": "number",
+       "omitted": "bool",
+       "rel_time": "number",
+       "se": "number",
+       "var": "string"
+      }
+     ]
+    },
+    "command": "string",
+    "construction": {
+     "base": "number",
+     "cohorts": {
+      "[]": [
+       "number"
+      ]
+     },
+     "dropped_missing_id_or_time": "number",
+     "dummies": {
+      "-2": "string",
+      "-3": "string",
+      "-4": "string",
+      "-5": "string",
+      "0": "string",
+      "1": "string",
+      "2": "string",
+      "3": "string",
+      "4": "string",
+      "5": "string"
+     },
+     "endpoint_rule": "string",
+     "endpoints": "string",
+     "n_trimmed": "number",
+     "never_treated_rule": "string",
+     "rel_range_in_data": {
+      "[]": [
+       "number"
+      ]
+     },
+     "rel_time": "string"
+    },
+    "controls": {},
+    "df_r": "number",
+    "identification": {
+     "extra_normalized_periods": {
+      "[]": []
+     },
+     "never_treated_in_sample": "bool",
+     "status": "string"
+    },
+    "inference": {
+     "N_clust": "number",
+     "N_clust_by_var": "null",
+     "clustvar": "string",
+     "df_r": "number",
+     "dist": "string",
+     "level": "number",
+     "note": "string",
+     "t_crit": "number",
+     "vce": "string",
+     "vcetype": "string"
+    },
+    "label": "null",
+    "level": "number",
+    "n_base_period_obs": "number",
+    "n_trimmed": "number",
+    "n_units_never_treated": "number",
+    "n_units_never_treated_in_sample": "number",
+    "n_units_treated": "number",
+    "num_singletons": "number",
+    "omitted_periods": {
+     "[]": []
+    },
+    "omitted_reasons": {},
+    "plot_allowed": "bool",
+    "pretrend_status": "string",
+    "pretrend_test": {
+     "F": "number",
+     "alpha": "number",
+     "df": "number",
+     "df_r": "number",
+     "note": "string",
+     "p": "number",
+     "rel_times": {
+      "[]": [
+       "number"
+      ]
+     },
+     "significant": "bool",
+     "vars": {
+      "[]": [
+       "string"
+      ]
+     }
+    },
+    "pretrend_unavailable_reason": "null",
+    "r2": "number",
+    "sample": {
+     "compare": {},
+     "hash": "string",
+     "key": "string",
+     "n": "number",
+     "token": "string"
+    },
+    "sample_composition": {
+     "base_period_obs": "number",
+     "never_treated_obs": "number",
+     "never_treated_obs_available": "number",
+     "reference_other_treated": "number",
+     "treated_obs": "number"
+    },
+    "sample_mode": "string",
+    "spec": {
+     "absorb": {
+      "[]": [
+       "string"
+      ]
+     },
+     "base": "number",
+     "cluster": {
+      "[]": [
+       "string"
+      ]
+     },
+     "controls": {
+      "[]": []
+     },
+     "endpoints": "string",
+     "first_treat": "string",
+     "id": "string",
+     "label": "null",
+     "lag_max": "number",
+     "lead_min": "number",
+     "level": "number",
+     "outcome": "string",
+     "time": "string",
+     "treat": "null"
+    },
+    "stata_command": "string",
+    "t_crit": "number",
+    "warnings": {
+     "[]": [
+      "{\"code\": \"string\", \"detail\": {\"alpha\": \"number\", \"p\": \"number\"}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+      "{\"code\": \"string\", \"detail\": {\"cohorts\": {\"[]\": [\"number\"]}}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+      "{\"code\": \"string\", \"detail\": {\"n_obs\": \"number\"}, \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}",
+      "{\"code\": \"string\", \"en\": \"string\", \"severity\": \"string\", \"zh\": \"string\"}"
+     ]
+    },
+    "withheld": "bool"
+   },
+   "spec": {
+    "absorb": {
+     "[]": [
+      "string"
+     ]
+    },
+    "base": "number",
+    "cluster": {
+     "[]": [
+      "string"
+     ]
+    },
+    "controls": {
+     "[]": []
+    },
+    "endpoints": "string",
+    "lag_max": "number",
+    "lead_min": "number"
+   }
+  },
+  "engine": "string",
+  "epoch": "number",
+  "session_id": "string",
+  "status": "string",
+  "worker_alive": "bool"
+ },
+ "status": {
+  "baseline": "null",
+  "engine": "string",
+  "epoch": "number",
+  "history": {
+   "[]": [
+    "{\"N\": \"number\", \"N_clust\": \"number\", \"allow_underidentified\": \"bool\", \"at\": \"string\", \"epoch\": \"number\", \"identification\": \"string\", \"job_id\": \"string\", \"kind\": \"string\", \"open_id\": \"string\", \"pretrend_p\": \"null\", \"roles\": {\"first_treat\": \"string\", \"id\": \"string\", \"outcome\": \"string\", \"time\": \"string\", \"treat\": \"null\"}, \"sample_hash\": \"string\", \"seq\": \"number\", \"spec\": {\"absorb\": {\"[]\": [\"string\"]}, \"base\": \"number\", \"cluster\": {\"[]\": [\"string\"]}, \"controls\": {\"[]\": []}, \"endpoints\": \"string\", \"lag_max\": \"number\", \"lead_min\": \"number\"}, \"withheld\": \"bool\"}",
+    "{\"N\": \"number\", \"N_clust\": \"number\", \"allow_underidentified\": \"bool\", \"at\": \"string\", \"epoch\": \"number\", \"identification\": \"string\", \"job_id\": \"string\", \"kind\": \"string\", \"open_id\": \"string\", \"pretrend_p\": \"number\", \"roles\": {\"first_treat\": \"string\", \"id\": \"string\", \"outcome\": \"string\", \"time\": \"string\", \"treat\": \"null\"}, \"sample_hash\": \"string\", \"seq\": \"number\", \"spec\": {\"absorb\": {\"[]\": [\"string\"]}, \"base\": \"number\", \"cluster\": {\"[]\": [\"string\"]}, \"controls\": {\"[]\": [\"string\"]}, \"endpoints\": \"string\", \"lag_max\": \"number\", \"lead_min\": \"number\"}, \"withheld\": \"bool\"}",
+    "{\"N\": \"number\", \"N_clust\": \"number\", \"allow_underidentified\": \"bool\", \"at\": \"string\", \"epoch\": \"number\", \"identification\": \"string\", \"job_id\": \"string\", \"kind\": \"string\", \"open_id\": \"string\", \"pretrend_p\": \"number\", \"roles\": {\"first_treat\": \"string\", \"id\": \"string\", \"outcome\": \"string\", \"time\": \"string\", \"treat\": \"null\"}, \"sample_hash\": \"string\", \"seq\": \"number\", \"spec\": {\"absorb\": {\"[]\": [\"string\"]}, \"base\": \"number\", \"cluster\": {\"[]\": [\"string\"]}, \"controls\": {\"[]\": []}, \"endpoints\": \"string\", \"lag_max\": \"number\", \"lead_min\": \"number\"}, \"withheld\": \"bool\"}"
+   ]
+  },
+  "open_config": {
+   "N": "number",
+   "cluster_candidates": {
+    "[]": [
+     "string"
+    ]
+   },
+   "control_candidates": {
+    "[]": [
+     "string"
+    ]
+   },
+   "control_candidates_auto": "bool",
+   "defaults": {
+    "absorb": {
+     "[]": [
+      "string"
+     ]
+    },
+    "allow_underidentified": "bool",
+    "base": "number",
+    "cluster": {
+     "[]": [
+      "string"
+     ]
+    },
+    "endpoints": "string",
+    "lag_max": "number",
+    "lead_min": "number",
+    "level": "number"
+   },
+   "engine": "string",
+   "epoch": "number",
+   "fe_candidates": {
+    "[]": [
+     "string"
+    ]
+   },
+   "frame": "string",
+   "mock": "MockInfo|null",
+   "open_id": "string",
+   "panel": {
+    "cohorts": {
+     "[]": [
+      "number"
+     ]
+    },
+    "dropped_missing_id_or_time": "number",
+    "n_units_never_treated": "number",
+    "n_units_treated": "number",
+    "rel_range": {
+     "[]": [
+      "number"
+     ]
+    }
+   },
+   "roles": {
+    "first_treat": "string",
+    "id": "string",
+    "outcome": "string",
+    "time": "string",
+    "treat": "null"
+   },
+   "session_id": "string",
+   "status": "string",
+   "unit_time_unique": "bool",
+   "warnings": {
+    "[]": [
+     {
+      "code": "string",
+      "en": "string",
+      "severity": "string",
+      "zh": "string"
+     }
+    ]
+   }
+  },
+  "panel_context": "null",
+  "session_id": "string",
+  "status": "string",
+  "worker_alive": "bool"
+ },
+ "submit_ack": {
+  "engine": "string",
+  "epoch": "number",
+  "history_seq": "null",
+  "job_id": "string",
+  "kind": "string",
+  "open_id": "string",
+  "panel_id": "string",
+  "queued_ms": "null",
+  "req_version": "number",
+  "request_epoch": "number",
+  "request_session_id": "string",
+  "run_ms": "null",
+  "session_id": "string",
+  "spec": {
+   "absorb": {
+    "[]": [
+     "string"
+    ]
+   },
+   "base": "number",
+   "cluster": {
+    "[]": [
+     "string"
+    ]
+   },
+   "controls": {
+    "[]": []
+   },
+   "endpoints": "string",
+   "lag_max": "number",
+   "lead_min": "number"
+  },
+  "state": "string",
+  "status": "string",
+  "superseded_by": "null",
+  "worker_alive": "bool"
+ },
+ "submit_invalid": {
+  "engine": "string",
+  "epoch": "number",
+  "message": "string",
+  "session_id": "string",
+  "status": "string",
+  "worker_alive": "bool"
+ }
+}

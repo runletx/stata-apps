@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="64" viewBox="0 0 320 64" role="img" aria-label="stata-apps">
+  <rect width="64" height="64" rx="15" fill="#4A4FD6"/>
+  <path d="M10 45H54" fill="none" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M32 26V39M47 14V33" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="17" cy="45" r="4.6" fill="#4A4FD6" stroke="#FFFFFF" stroke-width="3.5"/>
+  <circle cx="32" cy="32.5" r="5.2" fill="#FFFFFF"/>
+  <circle cx="47" cy="23.5" r="5.2" fill="#FFFFFF"/>
+  <text x="80" y="37" fill="#EDEDF0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="-0.6">stata-apps</text>
+  <text x="81" y="55" fill="#9A9AA4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" letter-spacing="1.3">INTERACTIVE ECONOMETRICS</text>
+</svg>

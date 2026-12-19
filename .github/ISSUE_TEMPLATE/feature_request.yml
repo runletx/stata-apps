@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest an improvement or a new Lab
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Research workflow problem
+      description: What are you trying to do, and where does the current workflow get in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Which Stata commands are involved? How should results be displayed (keep the display rules in the README in mind)?

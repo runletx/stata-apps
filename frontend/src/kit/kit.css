@@ -1,0 +1,203 @@
+/* Kit panel (Table Kit): layout A chat card + the two table modes. Tokens only (design/tokens.css).
+ * Browse (references tk-1 / tk-3 / tk-5): quiet hairlines between row pairs, centred numbers, the focus row in
+ * accent indigo. Paper (tk-2): a white sheet with black text and exactly three rules (+ short rules under grouped
+ * headers), the same in light and dark (like the paper figures). Heatmap (tk-4): rounded cells, legend −1 … +1. */
+.kit .chat { gap: 0; }
+.kit-empty { padding: var(--sp-6) 0 var(--sp-4); color: var(--text-2); }
+.kit-problem { margin-top: var(--sp-4); }
+.kit .chat-title { margin-top: 18px; }
+.kit .chat-title h1 { font-size: 22px; letter-spacing: -0.015em; }
+.kit .chat-title .subtitle { margin-top: 4px; }
+.kit .notice-row + .tk-controls, .kit .chat-title + .tk-controls { margin-top: var(--sp-3); }
+
+/* ----------------------------------------------------------------------- controls ---- */
+.tk-controls { display: flex; flex-direction: column; gap: 10px; margin-top: var(--sp-3); }
+.tk-modes:empty { display: none; }
+.tk-fields { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: flex-end; }
+.tk-field { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.tk-field.wide { flex: 1 1 100%; }
+.tk-label { font-size: var(--fs-xs); color: var(--text-3); font-weight: var(--fw-medium); }
+.tk-switches { flex-direction: row; flex-wrap: wrap; gap: 6px 18px; }
+.tk-stars { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.tk-custom { display: inline-flex; align-items: center; gap: 8px; }
+.tk-custom input { width: 150px; height: var(--control-h); }
+.tk-more-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; font-size: var(--fs-sm); }
+.tk-extra { padding: var(--sp-3) var(--sp-4); border-radius: 14px; background: var(--bg-well); border: 1px solid var(--border); }
+.tk-tnum { display: inline-flex; align-items: center; gap: 6px; color: var(--text-3); font-size: var(--fs-xs); }
+.tk-tnum input { width: 64px; height: 26px; }
+
+/* ------------------------------------------------------------------------- tables ---- */
+.tk-sheet { margin-top: var(--sp-4); min-width: 0; }
+.tk-scroll { overflow-x: auto; }
+table.tk { width: 100%; margin: 0; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+table.tk th, table.tk td { white-space: nowrap; text-align: center; vertical-align: top; }
+table.tk .a-l { text-align: left; }
+table.tk .a-r { text-align: right; }
+table.tk .a-c { text-align: center; }
+table.tk tbody tr:hover { background: transparent; }
+
+/* browse */
+.tk-browse { font-size: var(--fs-sm); color: var(--text); }
+.tk-browse thead th { font-size: var(--fs-xs); font-weight: var(--fw-medium); color: var(--text-2); padding: 6px 10px 2px; border-bottom: 0; }
+.tk-browse thead tr.tk-head-last th { padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+.tk-browse thead th.cmid { box-shadow: inset 0 -1px 0 var(--border-strong); }
+.tk-browse tbody th, .tk-browse tbody td { border-bottom: 0; padding: 7px 10px 1px; }
+.tk-browse tbody th.lab { font-weight: var(--fw-regular, 400); color: var(--text); font-size: var(--fs-sm); padding-left: 0; }
+.tk-browse tbody tr.k-paren td, .tk-browse tbody tr.k-matrix_p td, .tk-browse tbody tr.k-matrix_n td { padding-top: 0; color: var(--text-2); font-size: var(--fs-xs); }
+.tk-browse tbody tr.pair-end th, .tk-browse tbody tr.pair-end td { padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+.tk-browse tbody tr.k-group th { padding-top: 12px; font-style: italic; color: var(--text-2); }
+.tk-browse tbody tr.focus.selected th.lab, .tk-browse tbody tr.focus.selected td { color: var(--accent); }
+.tk-browse tbody tr.k-paren.focus.selected td { color: color-mix(in srgb, var(--accent) 80%, var(--text-2)); }
+.tk-browse tbody tr:last-child th, .tk-browse tbody tr:last-child td { border-bottom: 0; }
+.tk-grid.tk-browse thead th { text-align: right; }
+.tk-grid.tk-browse thead th:first-child { text-align: left; padding-left: 0; }
+.tk-grid.tk-browse tbody td { padding-top: 9px; padding-bottom: 9px; }
+.tk-matrix.tk-browse tbody td, .tk-matrix.tk-browse thead th { min-width: 58px; }
+table.tk th, table.tk td { font-family: var(--font); font-variant-numeric: tabular-nums; }
+
+/* heatmap (browse only) */
+table.tk.tk-heat { border-collapse: separate; border-spacing: 3px; }
+.tk-heat tbody th, .tk-heat tbody td { border-bottom: 0 !important; padding: 11px 10px; }
+.tk-heat tbody td.hc { border-radius: 6px; font-weight: var(--fw-medium); }
+.tk-heat tbody tr.k-matrix_p td, .tk-heat tbody tr.k-matrix_n td { padding: 0 10px 4px; }
+.tk-legend { display: flex; align-items: center; justify-content: center; gap: 0; margin-top: 10px; font-size: var(--fs-xs); color: var(--text-2); }
+.tk-legend i { display: inline-block; width: 36px; height: 12px; }
+.tk-legend i:first-of-type { border-radius: 3px 0 0 3px; }
+.tk-legend i:last-of-type { border-radius: 0 3px 3px 0; }
+.tk-legend span { padding: 0 8px; }
+
+/* paper: a white sheet, black only, three rules; on a grey desk under a short tag (as Chart Kit's paper
+ * figure), in light and dark, so the white table in the dark theme reads as the paper version */
+.tk-paper-desk { margin-top: var(--sp-4); display: flex; flex-direction: column; gap: 10px; padding: 14px 16px 18px; min-width: 0;
+  border-radius: var(--r-lg, 8px); background: color-mix(in srgb, var(--text) 9%, var(--bg)); }
+.tk-paper-tag { margin: 0; font-size: var(--fs-xs, 12px); color: var(--text-2); }
+.tk-paper-desk .tk-sheet { margin-top: 0; }
+.tk-sheet.paper { background: #ffffff; color: #000000; border-radius: 2px; padding: 18px 18px 14px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .18), 0 6px 18px rgba(0, 0, 0, .14); }
+.tk-caption { text-align: center; font-size: var(--fs-sm); color: #000; margin-bottom: 10px; }
+.tk-paper { font-size: 13px; color: #000; }
+.tk-paper th, .tk-paper td { border: 0; padding: 3px 10px; color: #000; font-weight: 400; font-size: 13px; }
+.tk-paper thead tr:first-child th { border-top: 2px solid #000; padding-top: 7px; }
+.tk-paper thead tr.tk-head-last th { border-bottom: 1px solid #000; padding-bottom: 6px; }
+.tk-paper thead th.cmid { box-shadow: inset 0 -1px 0 #000; }
+.tk-paper tbody tr:first-child th, .tk-paper tbody tr:first-child td { padding-top: 7px; }
+.tk-paper tbody tr:last-child th, .tk-paper tbody tr:last-child td { border-bottom: 2px solid #000; padding-bottom: 7px; }
+.tk-paper tbody tr.k-coef th, .tk-paper tbody tr.k-coef td, .tk-paper tbody tr.k-matrix th, .tk-paper tbody tr.k-matrix td { padding-top: 7px; }
+.tk-paper tbody tr.tk-sep th, .tk-paper tbody tr.tk-sep td { padding-top: 12px; }
+.tk-paper tbody tr.k-group th { font-style: italic; padding-top: 10px; }
+.tk-paper tbody th.lab { padding-left: 2px; }
+.tk-sheet.paper .tk-notes { color: #000; }
+
+.tk-notes { margin-top: 10px; font-size: var(--fs-xs); color: var(--text-2); line-height: 1.55; }
+.tk-notes p { margin: 0 0 2px; }
+.tk-notes-label { font-weight: var(--fw-medium); }
+
+/* row editing */
+.tk-rowedit { display: inline-flex; align-items: center; gap: 6px; }
+.tk-rowtools { display: inline-flex; gap: 1px; }
+.icon-mini { width: 22px; height: 22px; padding: 0; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px;
+  font-size: 12px; color: var(--text-3); }
+.icon-mini:hover { background: var(--bg-hover); color: var(--text); }
+.tk-rename input { height: 26px; width: 200px; font-size: var(--fs-sm); }
+
+/* footer */
+.kit-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: var(--sp-4); padding-top: var(--sp-3); border-top: 1px solid var(--border); }
+.kit-prov { margin-right: auto; min-width: 0; font-size: var(--fs-xs); }
+.kit-buttons { display: inline-flex; gap: var(--sp-2); }
+.kit-toast { margin-top: var(--sp-2); }
+.kit .xd { margin-top: var(--sp-4); }
+
+@media (max-width: 560px) {
+  .kit .chat-title h1 { font-size: 19px; }
+  .tk-fields { gap: 10px 14px; }
+  .tk-field .seg { max-width: 100%; }
+  .tk-sheet.paper { padding: 12px 10px 10px; }
+  .tk-paper-desk { padding: 10px 8px 12px; }
+  table.tk th, table.tk td { padding-left: 6px; padding-right: 6px; }
+  .tk-paper th, .tk-paper td { font-size: 12px; }
+  .kit-buttons { flex: 1 1 100%; }
+  .kit-buttons .btn { flex: 1 1 0; }
+}
+
+/* warnings with an action: the text keeps its width, the action wraps under it on narrow cards */
+.kit .notice-row { flex-wrap: wrap; }
+.kit .notice-row > span { flex: 1 1 220px; min-width: 0; }
+.kit .notice-row > .link { margin-left: 25px; text-align: left; white-space: normal; }
+
+/* -------------------------------------------------------------------- Chart Kit ---- */
+/* The chart sits on the card surface; the sampling label of a scatter is drawn over the plot (top right) and is
+ * always visible (rule: sampling is never hidden in a tooltip or a folded section). */
+.ck-sheet { margin-top: var(--sp-4); min-width: 0; }
+.ck-plot { position: relative; }
+/* a panel re-run keeps the old chart and only shows this corner label; hidden rows keep their place */
+.ck-updating { position: absolute; top: 0; left: 4px; z-index: 3; padding: 2px 8px; border-radius: 999px; font-size: var(--fs-xs);
+  color: var(--text-2); background: var(--surface); border: 1px solid var(--border); opacity: 0; pointer-events: none;
+  transition: opacity var(--dur, .15s) var(--ease, ease); }
+.ck-updating.on { opacity: 1; transition-delay: .15s; }
+.ck-reserve { visibility: hidden; }
+/* paper preview = the exported SVG on its own white sheet (light and dark), single column at its print
+ * proportions (3.5 in, shown up to 420 px), double column / facets across the card */
+.ck-modebar { margin-top: var(--sp-3); gap: var(--sp-3); }
+.ck-paper-desk { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 14px 16px 18px; border-radius: var(--r-lg, 8px);
+  background: color-mix(in srgb, var(--text) 9%, var(--bg)); }
+.ck-paper-tag { margin: 0; align-self: stretch; font-size: var(--fs-xs, 12px); color: var(--text-2); }
+.ck-paper-sheet { background: #ffffff; max-width: 100%; box-sizing: border-box; padding: 0; border-radius: 2px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .18), 0 6px 18px rgba(0, 0, 0, .14); }
+.ck-paper-sheet img { display: block; width: 100%; height: auto; margin: 0; }
+/* mediation variables folded into one line */
+.tk-field.ck-med-summary { flex-direction: row; align-items: baseline; gap: var(--sp-3); flex-wrap: wrap; }
+.ck-med-line { font-size: var(--fs-sm); color: var(--text); }
+.ck-paper-note { margin-top: 6px; }
+/* a failed re-run keeps the old chart; the message sits over the top of the plot (nothing moves) */
+.ck-rerun-error { position: absolute; top: 26px; left: 4px; right: 4px; z-index: 4; margin: 0; box-shadow: var(--shadow-1);
+  background: var(--bg-raised); }
+.ck-canvas { width: 100%; }
+.ck-sampled { position: absolute; top: 0; right: 4px; z-index: 2; padding: 3px 9px; border-radius: 999px; font-size: var(--fs-xs);
+  font-variant-numeric: tabular-nums; color: var(--text); background: color-mix(in srgb, var(--bg-raised) 88%, transparent);
+  border: 1px solid var(--border-strong); pointer-events: none; }
+.ck-legend { margin: 0 0 4px; }
+.ck-key-band, .ck-key-bar { display: inline-block; width: 18px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.ck-fit { margin: 6px 0 0; font-size: var(--fs-sm); color: var(--text-2); font-variant-numeric: tabular-nums; }
+.ck-fit b { color: var(--text); font-weight: var(--fw-medium); }
+.ck-notes { margin-top: var(--sp-3); }
+.ck-notes p { margin: 6px 0 0; }
+.ck-cmds { white-space: pre-wrap; word-break: break-all; font-size: 11px; }
+.ck-view:empty { display: none; }
+.ck-xd { display: flex; flex-direction: column; gap: 6px; }
+@media (max-width: 420px) { .ck-sampled { position: static; display: inline-block; margin-bottom: 4px; } }
+.ck-key-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin: 0 8px 0 6px; vertical-align: 0; }
+
+/* ---------------------------------------------------------------- Graph Viewer ---- */
+/* A Stata graph as Stata exported it (an <img>, never inline SVG). Fit: the card width; 100 % / 200 % / free zoom:
+ * the scroll box pans (drag or scroll). Stata graphs have their own white background: a hairline frame only. */
+.gv { margin-top: var(--sp-3); min-width: 0; }
+.gv-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-bottom: 8px; }
+.gv-bar .gv-pick { flex: 1 1 100%; }
+.gv-box { position: relative; overflow: auto; max-height: 70vh; border: 1px solid var(--card-border); border-radius: var(--r-md, 8px);
+  background: #fff; touch-action: pan-x pan-y; overscroll-behavior: contain; }
+.gv-box.fit img { display: block; width: 100%; height: auto; }
+.gv-box.zoomed { cursor: grab; }
+.gv-box.zoomed:active { cursor: grabbing; }
+.gv-box.zoomed img { display: block; height: auto; }
+.gv-box:fullscreen, .gv:fullscreen .gv-box { max-height: none; height: 100vh; }
+.gv:fullscreen { background: var(--bg); padding: 12px; }
+.gv-loading { padding: 40px 12px; text-align: center; color: #555; }
+.gv-asis { margin: 6px 0 0; }
+/* Chart Kit B batch */
+.ck-key-outline { background: transparent !important; border: 1.5px dashed; box-sizing: border-box; }
+.ck-heat-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+.ck-heat-ramp { display: inline-block; width: 120px; height: 10px; border-radius: 5px; }
+.ck-effects { margin-top: 6px; }
+.ck-effects .ck-fit { margin-top: 2px; }
+.ck-edge-table { border-collapse: collapse; width: 100%; margin-top: 6px; font-size: var(--fs-sm); }
+.ck-edge-table th, .ck-edge-table td { text-align: left; padding: 3px 8px 3px 0; border-bottom: 1px solid var(--border); }
+.ck-edge-table td.num, .ck-edge-table th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+.ck-facets { display: grid; grid-template-columns: repeat(var(--ck-cols, 3), minmax(0, 1fr)); gap: 10px 12px; }
+.ck-facet { margin: 0; min-width: 0; }
+.ck-facet-plot { position: relative; }
+.ck-facet-note { position: absolute; top: 4px; right: 6px; z-index: 2; padding: 1px 6px; border-radius: 999px; font-size: var(--fs-xs);
+  color: var(--text-2); background: var(--bg-raised); border: 1px solid var(--border); pointer-events: none; }
+.ck-facet figcaption { font-size: var(--fs-sm); color: var(--text); font-weight: var(--fw-medium); margin-bottom: 2px; }
+.ck-sampled-static { position: static; display: inline-block; margin-bottom: 6px; }
+@media (max-width: 520px) { .ck-facets:not(.is-matrix) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 420px) { .ck-facets:not(.is-matrix) { grid-template-columns: minmax(0, 1fr); } .ck-facets.is-matrix { gap: 6px; } }

@@ -1,0 +1,71 @@
+# CI without Stata: Mock engine, companion-browser security, frontend unit tests, build, Mock end-to-end.
+# Tests that need a local Stata are marked `real_stata` and run only on a machine with a licensed Stata.
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_call:   # release.yml runs this same workflow on the tagged commit before building
+
+permissions:
+  contents: read
+
+jobs:
+  mock-and-frontend:
+    # the baseline environment is Windows (Stata 18 on Windows); the Mock path is the same code
+    runs-on: windows-latest
+    timeout-minutes: 30
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v6
+
+      - name: Python environment (3.11, locked)
+        run: uv sync --frozen
+
+      - name: Python tests without Stata (Mock engine, browser security, contract vs reference schema)
+        run: uv run pytest -q -m "not real_stata"
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Frontend dependencies
+        working-directory: frontend
+        run: npm ci
+
+      - name: Frontend unit tests
+        working-directory: frontend
+        run: npm test
+
+      - name: Build the panel (single file, copied into the Python package)
+        working-directory: frontend
+        run: npm run build
+
+      - name: Committed panels and license notices match the build
+        # the build is reproducible: a difference means the committed HTML is not what this source builds
+        run: git diff --exit-code -- src/stata_apps/ui src/stata_apps/licenses
+
+      - name: Playwright browser
+        working-directory: frontend
+        run: npx playwright install chromium
+
+      - name: End-to-end with the Mock engine (stata-apps demo + Playwright)
+        working-directory: frontend
+        run: npm run e2e:mock
+
+      - name: Logs on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-logs
+          path: |
+            tests/_artifacts/
+            frontend/e2e/_out/
+          if-no-files-found: ignore

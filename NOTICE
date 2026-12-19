@@ -1,0 +1,35 @@
+stata-apps
+Copyright (c) the stata-apps authors. Licensed under the MIT License (see LICENSE).
+
+Third-party material
+====================
+
+The two single-file panels shipped in the package (stata_apps/ui/chart.html and stata_apps/ui/event_study.html)
+contain the following third-party software and font, inlined by the frontend build. The full copyright,
+license and notice texts of the libraries (taken from the versions used for the build) are in
+stata_apps/licenses/THIRD_PARTY_NOTICES.txt in the package (src/stata_apps/licenses/ in the repository).
+
+Font
+----
+Inter (variable font, https://github.com/rsms/inter)
+  Copyright (c) 2016 The Inter Project Authors.
+  License: SIL Open Font License, Version 1.1. Full text: stata_apps/licenses/OFL-1.1-Inter.txt (in the package)
+  and frontend/src/design/fonts/OFL-Inter.txt (in the repository).
+  Embedded as a subset of Inter 4.001 (the Google Fonts variable font, the build that @fontsource-variable/inter
+  5.2.5 is cut from), made with fontTools by frontend/scripts/make-inter-subset.py: optical size pinned at 14,
+  weight axis 400-700, 1,574 characters (Latin incl. Latin-1, Extended-A/B and Vietnamese, Greek, Cyrillic, general punctuation, super- and subscripts, currency, letterlike symbols, number forms, arrows, the mathematical operators Inter has and geometric shapes),
+  about 106 KB as woff2; renamed "stata-apps Inter" in the panels' CSS.
+
+JavaScript libraries
+--------------------
+Apache ECharts 6.1.0        Apache License 2.0
+  Apache ECharts
+  Copyright 2017-2026 The Apache Software Foundation
+  This product includes software developed at The Apache Software Foundation (https://www.apache.org/).
+ZRender 6.1.0               BSD 3-Clause License
+@modelcontextprotocol/client 2.5.0, @modelcontextprotocol/core 2.5.0, @modelcontextprotocol/ext-apps 2.0.4
+                            Apache License 2.0 and MIT License (the MCP project's licensing transition;
+                            see each package's LICENSE text in THIRD_PARTY_NOTICES.txt)
+Preact 10.29.8              MIT License
+Zod 4.6.7                   MIT License
+tslib 2.3.0                 0BSD License

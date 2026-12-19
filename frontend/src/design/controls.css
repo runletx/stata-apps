@@ -1,0 +1,167 @@
+/* stata-apps Design System: controls. Native elements underneath
+ * (keyboard, screen readers, Playwright), custom look on top: buttons (secondary outline / primary indigo),
+ * pills, choice pills, select, number / text input, checkbox, switch, segmented control, chip, toolbar,
+ * "…" menu, disclosure. States: hover, active (pressed), selected / checked, focus-visible, disabled. */
+
+/* ---------------------------------------------------------------- buttons ---- */
+button, select, input[type=number], input[type=text], textarea {
+  font: inherit; font-size: var(--fs-sm); color: var(--text); background: var(--bg-raised);
+  border: 1px solid var(--control-border); border-radius: var(--r-md);
+  transition: background-color var(--dur) var(--ease), border-color var(--dur) var(--ease), box-shadow var(--dur) var(--ease), color var(--dur) var(--ease);
+}
+button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; height: var(--control-h); padding: 0 12px;
+  cursor: pointer; white-space: nowrap; font-weight: var(--fw-medium); border-color: var(--pill-border); }
+button:hover:not(:disabled) { background: var(--bg-hover); }
+button:active:not(:disabled) { background: var(--bg-active); }
+button:disabled, select:disabled, input:disabled { opacity: .45; cursor: not-allowed; box-shadow: none; }
+button.primary { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+button.primary:hover:not(:disabled) { background: var(--primary-hover); border-color: var(--primary-hover); }
+button.ghost { border-color: transparent; background: transparent; color: var(--text-2); }
+button.ghost:hover:not(:disabled) { background: var(--bg-hover); color: var(--text); }
+button.link { border: none; background: none; color: var(--accent); padding: 0 2px; height: auto; font-weight: var(--fw-medium); }
+button.link:hover:not(:disabled) { background: none; text-decoration: underline; text-underline-offset: 2px; }
+
+/* action buttons of a card (ref-1 bottom row): 36 px, 10 px radius, icon + label */
+.btn { height: var(--btn-h); padding: 0 16px 0 13px; border-radius: 10px; font-size: var(--fs-body); gap: 8px; }
+.btn.secondary { background: var(--bg-raised); border: 1px solid var(--pill-border); color: var(--text); }
+.btn.secondary .icon { color: var(--text-2); }
+.btn.primary { box-shadow: 0 1px 2px rgba(40, 36, 160, .18); }
+.btn.primary .icon { color: var(--on-primary); }
+
+/* icon-only button (header: theme toggle, "…") */
+.icon-btn { width: 32px; height: 32px; padding: 0; border: 1px solid transparent; background: transparent; color: var(--text-2); border-radius: 9px; }
+.icon-btn:hover:not(:disabled) { background: var(--bg-hover); color: var(--text); }
+.icon-btn[aria-expanded="true"], .icon-btn[aria-pressed="true"] { background: var(--bg-active); color: var(--text); }
+
+/* ------------------------------------------------------------------ pills ---- */
+/* specification pills (ref-1): fully rounded, hairline border, "Key: value ⌄" */
+.pills { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.pill { display: inline-flex; align-items: center; height: var(--pill-h); padding: 0 13px 0 15px; border-radius: var(--r-pill); border: 1px solid var(--pill-border); background: var(--bg-raised);
+  color: var(--text); font-size: var(--fs-body); font-weight: var(--fw-medium); gap: 6px; max-width: 100%; }
+.pill .pill-k { color: var(--text); }
+.pill .pill-k::after { content: ":"; }
+.pill .pill-v { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.pill .icon { color: var(--text-2); }
+.pill > .icon:first-child { margin-left: -2px; }
+.pill:hover:not(:disabled) { background: var(--bg-hover); border-color: var(--border-strong); }
+.pill[aria-expanded="true"] { border-color: var(--accent); background: var(--accent-weak); }
+.pill.is-changed { border-color: var(--accent); }
+.pill.is-changed::after { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); margin-left: 2px; }
+:lang(zh) .pill .pill-k::after { content: "："; margin-right: -4px; }
+
+/* --------------------------------------------------------- choice pills ---- */
+.choice { display: flex; flex-wrap: wrap; gap: 6px; }
+.choice-item { position: relative; display: inline-flex; }
+.choice-item input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: pointer; }
+.choice-item span { display: inline-flex; align-items: center; height: 28px; padding: 0 12px; border-radius: var(--r-pill); border: 1px solid var(--pill-border);
+  font-size: var(--fs-sm); color: var(--text-2); background: var(--bg-raised); white-space: nowrap;
+  transition: background-color var(--dur) var(--ease), border-color var(--dur) var(--ease), color var(--dur) var(--ease); }
+.choice-item:hover input:not(:disabled):not(:checked) + span { background: var(--bg-hover); color: var(--text); }
+/* MultiPills: a checkbox under the pill, sized like the radio (the global checkbox look does not apply) */
+.choice-item input[type=checkbox] { appearance: none; -webkit-appearance: none; position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: none; opacity: 0; }
+.choice-item input:checked + span { border-color: var(--accent); background: var(--accent-weak); color: var(--text); font-weight: var(--fw-medium); }
+.choice-item input:focus-visible + span { outline: 2px solid var(--focus); outline-offset: 2px; }
+.choice-item input:disabled { cursor: not-allowed; }
+.choice-item input:disabled + span { opacity: .45; }
+
+/* --------------------------------------------------------- select, inputs ---- */
+select, input[type=number], input[type=text] { height: var(--control-h); padding: 0 var(--sp-2); border-color: var(--control-border); }
+select { appearance: none; -webkit-appearance: none; padding-right: 26px; cursor: pointer; min-width: 64px; border-radius: var(--r-md);
+  background: var(--bg-raised) var(--chevron) no-repeat right 6px center / 14px 14px; }
+input[type=number] { width: 56px; text-align: center; font-variant-numeric: tabular-nums; -moz-appearance: textfield; appearance: textfield; }
+input[type=number]::-webkit-inner-spin-button, input[type=number]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+select:hover:not(:disabled), input[type=number]:hover:not(:disabled), input[type=text]:hover:not(:disabled) { border-color: var(--text-3); }
+select:focus-visible, input[type=number]:focus-visible, input[type=text]:focus-visible, textarea:focus-visible {
+  outline: none; border-color: var(--focus); box-shadow: 0 0 0 3px color-mix(in srgb, var(--focus) 26%, transparent); border-radius: var(--r-md); }
+
+/* --------------------------------------------------------------- checkbox ---- */
+input[type=checkbox] { appearance: none; -webkit-appearance: none; flex: none; width: 15px; height: 15px; margin: 0;
+  border: 1px solid var(--control-border); border-radius: 4px; background: var(--bg-raised); cursor: pointer;
+  transition: background-color var(--dur) var(--ease), border-color var(--dur) var(--ease); }
+input[type=checkbox]:checked { background: var(--accent) var(--tick) no-repeat center / 13px 13px; border-color: var(--accent); }
+input[type=checkbox]:hover:not(:disabled):not(:checked) { border-color: var(--text-3); }
+input[type=checkbox]:disabled { cursor: not-allowed; }
+input[type=radio] { accent-color: var(--accent); margin: 0; }
+
+/* ------------------------------------------------- switch (macOS style) ---- */
+input[type=checkbox].switch { width: 30px; height: 18px; border-radius: var(--r-pill); border: none; background: var(--switch-off); position: relative; }
+input[type=checkbox].switch::before { content: ""; position: absolute; top: 2px; left: 2px; width: 14px; height: 14px; border-radius: 50%;
+  background: #fff; box-shadow: 0 1px 2px rgba(0, 0, 0, .3); transition: transform var(--dur) var(--ease); }
+input[type=checkbox].switch:checked { background: var(--primary); background-image: none; }
+input[type=checkbox].switch:checked::before { transform: translateX(12px); }
+.check { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; font-size: var(--fs-sm); color: var(--text-2); user-select: none; }
+.check:hover { color: var(--text); }
+
+/* -------------------------------------------- segmented control (macOS) ---- */
+.seg { display: inline-flex; padding: 2px; gap: 2px; border-radius: var(--r-pill); background: var(--seg-track); align-self: flex-start; max-width: 100%; }
+.seg.block { display: flex; align-self: stretch; }
+.seg.block .seg-item { flex: 1 1 0; }
+.seg-item { position: relative; display: inline-flex; min-width: 0; }
+.seg-item input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: pointer; }
+.seg-item span { flex: 1; display: inline-flex; align-items: center; justify-content: center; height: 26px; padding: 0 12px; border-radius: var(--r-pill);
+  font-size: var(--fs-sm); color: var(--text-2); white-space: nowrap; transition: background-color var(--dur) var(--ease), color var(--dur) var(--ease), box-shadow var(--dur) var(--ease); }
+.seg-item:hover input:not(:disabled):not(:checked) + span { color: var(--text); }
+.seg-item input:checked + span { background: var(--seg-thumb); color: var(--text); box-shadow: var(--shadow-thumb); font-weight: var(--fw-medium); }
+.seg-item input:focus-visible + span { outline: 2px solid var(--focus); outline-offset: 1px; }
+.seg-item input:disabled { cursor: not-allowed; }
+.seg-item input:disabled + span { opacity: .45; }
+.seg-item span, .choice-item span { gap: 6px; }
+/* colour preview (series colour): current colour + band, 10 px squares with a hairline so white / light tints show */
+.swatch { display: inline-flex; gap: 2px; flex: none; font-style: normal; }
+.swatch b { width: 10px; height: 10px; border-radius: 3px; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--text) 18%, transparent); }
+
+/* ------------------------------------------------------- chips (toggles) ---- */
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { display: inline-flex; align-items: center; gap: 7px; height: 28px; padding: 0 12px 0 9px; border: 1px solid var(--pill-border);
+  border-radius: var(--r-pill); background: var(--bg-raised); cursor: pointer; font-size: var(--fs-sm); user-select: none; color: var(--text-2);
+  transition: background-color var(--dur) var(--ease), border-color var(--dur) var(--ease), color var(--dur) var(--ease); }
+.chip:hover { background: var(--bg-hover); color: var(--text); }
+.chip:has(input:checked) { background: var(--accent-weak); border-color: var(--accent); color: var(--text); }
+.chip:has(input:disabled) { opacity: .45; cursor: not-allowed; }
+.chip:has(input:focus-visible) { outline: 2px solid var(--focus); outline-offset: 2px; }
+.chip input { border-radius: 50%; width: 14px; height: 14px; }
+.chip input:focus-visible { outline: none; }
+
+/* -------------------------------------------------------------- toolbar ---- */
+.toolbar { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 2px; max-width: 100%; }
+.tool { height: 32px; padding: 0 11px 0 9px; border: 1px solid transparent; border-radius: 9px; background: transparent; color: var(--text-2);
+  font-weight: var(--fw-medium); gap: 7px; font-size: var(--fs-sm); }
+.tool .icon { color: var(--text-3); transition: color var(--dur) var(--ease); }
+.tool:hover:not(:disabled) { background: var(--bg-hover); color: var(--text); }
+.tool:hover:not(:disabled) .icon, .tool[aria-expanded="true"] .icon, .tool[aria-pressed="true"] .icon { color: var(--accent); }
+.tool[aria-expanded="true"], .tool[aria-pressed="true"] { background: var(--bg-active); color: var(--text); }
+.tool.btn { height: var(--btn-h); font-size: var(--fs-body); }
+.tool.btn.secondary { border-color: var(--pill-border); color: var(--text); background: var(--bg-raised); }
+.tool.btn.secondary[aria-expanded="true"] { background: var(--accent-weak); border-color: var(--accent); }
+.tool.btn.primary { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+.tool.btn.primary .icon { color: var(--on-primary); }
+.tool.btn.primary:hover:not(:disabled) { background: var(--primary-hover); color: var(--on-primary); }
+.tool-sep { width: 1px; height: 18px; background: var(--border); margin: 0 4px; }
+
+/* ------------------------------------------------------------ "…" menu ---- */
+.menu-wrap { position: relative; display: inline-flex; }
+.menu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 30; min-width: 220px; padding: 6px; border: 1px solid var(--border);
+  border-radius: var(--r-lg); background: var(--bg-raised); box-shadow: var(--shadow-2); display: flex; flex-direction: column; gap: 1px; }
+.menu-item { justify-content: flex-start; width: 100%; height: 34px; padding: 0 10px; border: none; border-radius: 8px; background: transparent;
+  color: var(--text); font-size: var(--fs-sm); font-weight: 400; }
+.menu-item .icon { color: var(--text-3); }
+.menu-item:hover:not(:disabled) { background: var(--bg-hover); }
+.menu-check { margin-left: auto; color: var(--accent); }
+/* single-choice menu (language): icon + short value in the header; radio items with an optional hint line */
+.icon-btn.choice-btn { width: auto; min-width: 32px; padding: 0 8px; gap: 4px; }
+.choice-short { font-size: var(--fs-xs); font-weight: var(--fw-medium); letter-spacing: .02em; }
+.menu.menu-narrow { min-width: 184px; }
+.menu-narrow .menu-item { height: auto; min-height: 34px; padding: 6px 10px; }
+.menu-text { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; text-align: left; }
+.menu-hint { font-size: var(--fs-xs); color: var(--text-3); }
+.menu-item[aria-checked="true"] { font-weight: var(--fw-medium); }
+
+/* ------------------------------------------------- disclosure (details) ---- */
+details > summary { cursor: pointer; list-style: none; color: var(--text-2); font-size: var(--fs-sm); padding: 4px 0;
+  display: flex; align-items: center; gap: 8px; user-select: none; }
+details > summary::-webkit-details-marker { display: none; }
+details > summary::before { content: ""; flex: none; width: 14px; height: 14px; background: currentColor; opacity: .8;
+  -webkit-mask: var(--chevron) center / 16px 16px no-repeat; mask: var(--chevron) center / 16px 16px no-repeat;
+  transform: rotate(-90deg); transition: transform var(--dur) var(--ease); }
+details[open] > summary::before { transform: none; }
+details > summary:hover { color: var(--text); }

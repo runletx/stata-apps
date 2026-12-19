@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+tests/_artifacts/
+
+# editors / OS / local secrets
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.env
+.env.*

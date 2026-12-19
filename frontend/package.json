@@ -1,0 +1,33 @@
+{
+  "name": "stata-apps-event-study-lab",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc --noEmit && vite build && vite build --mode kit && node scripts/copy-to-package.mjs",
+    "test": "vitest run",
+    "e2e": "node e2e/run-e2e.mjs",
+    "e2e:browser": "playwright test -c e2e/playwright.config.ts e2e/browser.spec.ts",
+    "e2e:mock": "playwright test -c e2e/playwright.config.ts e2e/mock.spec.ts",
+    "e2e:kit": "playwright test -c e2e/playwright.config.ts e2e/kit.spec.ts",
+    "screens": "playwright test -c e2e/playwright.config.ts e2e/screens.spec.ts",
+    "e2e:client": "playwright test -c e2e/playwright.config.ts e2e/client.spec.ts",
+    "e2e:chart": "playwright test -c e2e/playwright.config.ts e2e/chartkit.spec.ts e2e/chartkit_b.spec.ts e2e/chartkit_details.spec.ts e2e/chartkit_paper.spec.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "echarts": "^6.1.0",
+    "preact": "^10.29.8"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,63 @@
+[project]
+name = "stata-apps"
+version = "0.1.0"
+description = "A general-purpose Stata MCP server with interactive econometrics built in (not affiliated with StataCorp)."
+readme = "README.pypi.md"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE", "src/stata_apps/licenses/OFL-1.1-Inter.txt", "src/stata_apps/licenses/THIRD_PARTY_NOTICES.txt"]
+authors = [{ name = "runletx" }]
+# Only what the clean-venv smoke test (scripts/smoke_wheel.ps1, real Stata 18) has verified: 3.11 and 3.12.
+requires-python = ">=3.11,<3.13"
+keywords = ["stata", "mcp", "model-context-protocol", "econometrics", "event-study", "reghdfe"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = [
+    "mcp>=2.3.0,<3",
+    "python-docx>=1.1,<2",
+    "stata-setup>=0.1.3",
+    "xlsxwriter>=3.2,<4",
+]
+
+[project.urls]
+Homepage = "https://github.com/runletx/stata-apps"
+Repository = "https://github.com/runletx/stata-apps"
+Issues = "https://github.com/runletx/stata-apps/issues"
+Changelog = "https://github.com/runletx/stata-apps/blob/main/CHANGELOG.md"
+
+[project.scripts]
+stata-apps = "stata_apps.cli:main"
+
+[dependency-groups]
+dev = [
+    "openpyxl>=3.1",
+    "pytest>=8",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/stata_apps"]
+exclude = ["**/__pycache__", "**/*.pyc", "src/stata_apps/dev_tools.py"]  # developer-only tools stay out of the wheel
+
+[tool.hatch.build.targets.sdist]
+# source + tests (with their small CSV data); no frontend build tree, spikes, docs images or local artifacts
+include = ["/src/stata_apps", "/tests", "/scripts/smoke_wheel.ps1", "/scripts/smoke_client.py", "/README.md", "/README.pypi.md", "/LICENSE", "/NOTICE", "/pyproject.toml"]
+exclude = ["**/__pycache__", "**/*.pyc", "/tests/_artifacts"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "real_stata: needs a local Stata 18 installation (runs only on a machine with a licensed Stata)",
+    "mock: Mock engine (recorded snapshots, no Stata); runs in CI",
+]

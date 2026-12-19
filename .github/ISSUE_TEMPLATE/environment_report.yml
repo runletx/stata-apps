@@ -1,0 +1,48 @@
+name: Environment report
+description: Tell us stata-apps works (or not) on an OS / Stata / client combination we have not verified
+labels: [compatibility]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Before you paste anything (doctor output, logs, configs), remove your user name, local paths and the names
+        of other MCP servers you have installed. Never paste a Stata license or serial number.
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: macOS 15 / Ubuntu 24.04 / Windows 10 ...
+    validations:
+      required: true
+  - type: input
+    id: stata
+    attributes:
+      label: Stata version and edition
+      placeholder: Stata 19 SE
+    validations:
+      required: true
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+  - type: input
+    id: client
+    attributes:
+      label: MCP client and version
+  - type: checkboxes
+    id: works
+    attributes:
+      label: What did you try?
+      options:
+        - label: stata-apps doctor
+        - label: stata_run / stata_inspect / stata_graph
+        - label: Event Study Lab, embedded card
+        - label: Event Study Lab, companion browser
+        - label: do-file export re-run in a fresh Stata
+  - type: textarea
+    id: result
+    attributes:
+      label: Result and doctor output
+      render: text
+    validations:
+      required: true
