@@ -12,3 +12,6 @@ frontend/**/*.json text eol=lf
 frontend/**/*.txt text eol=lf
 src/stata_apps/ui/*.html text eol=lf
 src/stata_apps/licenses/*.txt text eol=lf
+
+# The two panels are single-file builds generated from frontend/, so GitHub language stats should not count them.
+src/stata_apps/ui/*.html linguist-generated=true
