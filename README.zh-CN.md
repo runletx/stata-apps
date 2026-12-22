@@ -247,7 +247,7 @@ flowchart TD
 
 **运行要求**　已授权且带 PyStata 的 Stata，Python 3.11 或 3.12。
 
-**实测环境**　Windows 11 + Stata 18 MP，Python 3.11（完整测试）和 3.12（wheel 安装冒烟测试）。预计 Stata 17 及以上版本可用，除 18 外尚未实测。
+**实测环境**　Windows 11 + Stata 18 MP，Python 3.11（完整测试）和 3.12（wheel 安装冒烟测试）。预计 Stata 17 及以上版本可用，除 18 外尚未实测。无需 Stata 的演示（`stata-apps demo`）另在 Ubuntu 24.04、Python 3.11 和 3.12 上手动验证过。
 
 Claude Desktop、**Codex（桌面应用）** 和 Antigravity 已实测可内嵌面板。其他 MCP 客户端（如 OpenCode 和命令行客户端）默认自动打开配套浏览器工作台。两种模式共用同一个 Stata 会话。`setup` 支持写入客户端配置，并不表示已在该客户端验证所有交互。
 

@@ -3,6 +3,12 @@
 All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Documentation
+- The demo that needs no Stata (`stata-apps demo`) has been checked by hand on Ubuntu 24.04 with Python 3.11 and
+  3.12. Real Stata features are verified on Windows 11 with Stata 18 MP.
+
 ## [0.1.0] - 2026-12-19
 
 First public release. Verified on Windows 11 with Stata 18 MP: the full test suite on Python 3.11, and a
@@ -79,4 +85,5 @@ yet verified (see [VALIDATION.md](VALIDATION.md)).
   included.
 - Contour and geographic maps are not part of this release.
 
+[Unreleased]: https://github.com/runletx/stata-apps/compare/v0.1.0...HEAD
 [0.1.0]: https://github.com/runletx/stata-apps/releases/tag/v0.1.0

@@ -289,6 +289,8 @@ Panel-only tools (`kit_*`, `es_*`, `gv_*`) are hidden from the model.
 
 **Tested on** — Windows 11 + Stata 18 MP with Python 3.11 (full suite) and 3.12 (wheel smoke test).
 Stata 17+ is expected to work. Versions other than 18 have yet to be tested.
+The demo that needs no Stata (`stata-apps demo`) has also been checked by hand on Ubuntu 24.04 with
+Python 3.11 and 3.12.
 
 Claude Desktop, **Codex (desktop app)** and Antigravity have been tested with embedded panels.
 In other MCP clients, including OpenCode and command-line clients, panels open automatically in the

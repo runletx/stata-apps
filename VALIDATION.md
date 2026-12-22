@@ -42,6 +42,12 @@ environment. They covered installation, wheel contents, version, doctor (10 OK, 
 demo, MCP over stdio (regression N = 74 and event study N = 3,388) and setup preview with temporary
 client configurations. The full numerical suite ran on Python 3.11 only.
 
+### Demo without Stata on Linux
+
+On 2026-12-22 the maintainer ran `stata-apps demo` by hand on Ubuntu 24.04.5 LTS (x86_64) with Python 3.12.3
+and 3.11.18, and it worked on both. This check covers only the demo, which needs no Stata. It is a manual check,
+not part of the automated tests, and compares no numbers. Every real Stata test on this page ran on Windows 11.
+
 ## Two kinds of tests
 
 | | Real Stata tests | Public CI |

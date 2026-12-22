@@ -13,7 +13,8 @@ results directly inside your AI chat or browser.
 
 ## Install
 
-Python 3.11 or 3.12; tested on Windows 11 with Stata 18 MP.
+Python 3.11 or 3.12; tested on Windows 11 with Stata 18 MP. The demo below, which needs no Stata, has
+also been checked on Ubuntu 24.04.
 
 ```bash
 uv tool install --python 3.11 stata-apps
